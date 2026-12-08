@@ -1,0 +1,14 @@
+---
+source: tui/src/chatwidget/realtime_settings_tests.rs
+expression: "render_bottom_popup(&chat, 80)"
+---
+  输入设备
+  对下一次语音对话生效。
+
+
+› 1. 系统默认 （当前）
+     USB microphone （已禁用）  设备名称相同；请使用系统默认。
+     USB microphone （已禁用）  设备名称相同；请使用系统默认。
+  2. 返回
+
+  enter 选择 · esc 返回

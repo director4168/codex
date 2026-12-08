@@ -1,0 +1,16 @@
+---
+source: tui/src/app/statusline_picker_tests.rs
+expression: warning
+---
+  警告 · 1 / 1 · 状态栏提供程序发现
+
+  全局提供程序清单：请求失败。
+  beta: 在 5 秒发现期限内未返回结果.
+  mail: 在 5 秒发现期限内未返回结果.
+  chat: 在 5 秒发现期限内未返回结果.
+  docs: 在 5 秒发现期限内未返回结果.
+  其他受影响的服务器：1。
+
+
+
+  k 保留并查看下一条 · ⌃c 忽略并关闭

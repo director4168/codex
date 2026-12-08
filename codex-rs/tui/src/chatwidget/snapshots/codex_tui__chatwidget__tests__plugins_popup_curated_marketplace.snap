@@ -1,0 +1,22 @@
+---
+source: tui/src/chatwidget/tests/popups_and_settings.rs
+expression: popup
+---
+  插件
+  浏览可用市场中的插件。
+  已安装 1 / 4 个可用插件。
+
+   全部插件   已安装（1）   OpenAI 精选   工作区   Repo Marketplace   添加插件市场
+
+  输入以搜索插件
+
+› [ ] Alpha Sync          已禁用       Tab 启用；Enter 查看详情
+  [-] Bravo Search        可用       · OpenAI 精选 · Search docs and tickets.
+  [-] Hidden Repo Plugin  可用       · Repo Marketplace · Should not be shown in /plugins.
+  [-] Starter             管理员分配 · OpenAI 精选 · Included by default.
+
+
+
+
+
+  ←/→ 标签页 · enter 详情 · tab 切换 · esc 关闭

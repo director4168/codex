@@ -1,0 +1,28 @@
+---
+source: tui/src/app/turn_tips_tests.rs
+expression: "crate::chatwidget::tests::helpers::normalize_working_snapshot(buffer_text(crate::custom_terminal::test_support::last_rendered_buffer(&tui.terminal),))"
+---
+Response row 0
+Response row 1
+Response row 2
+Response row 3
+Response row 4
+Response row 5
+Response row 6
+Response row 7
+Response row 8
+Response row 9
+
+
+
+
+
+
+• 工作中 （0s • esc 中断）
+  └ 提示： Try /help.
+                                                             正在复制 5 个字符…
+
+› 让 Codex 帮你完成任务
+
+  gpt-test 默认 · /tmp/project
+  ? 查看快捷键

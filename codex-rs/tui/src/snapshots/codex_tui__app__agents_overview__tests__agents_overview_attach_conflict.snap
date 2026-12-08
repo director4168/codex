@@ -1,0 +1,8 @@
+---
+source: tui/src/app/agents_overview_tests.rs
+expression: "render_bottom_popup(&app.chat_widget, 96)"
+---
+  🔒  此对话已在另一个应用中打开                                                        r 重试
+      在另一处关闭后按 R，即可在此继续。
+
+   r 重试   f 创建分支   ←/esc 控制中心   ⌃c/q 退出   ⌃t 对话记录

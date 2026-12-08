@@ -1,0 +1,54 @@
+---
+source: tui/src/app/remote_control_tests.rs
+expression: "views.join(\"\\n\\n\")"
+---
+  远程控制
+  Remote control requires the local background server
+
+
+›    启用（不可用）
+
+  enter 选择 · esc 返回
+
+  远程控制
+  适用于本地会话；不影响云端会话。
+
+
+› 1. 启用
+     添加设备 （已禁用）  请先启用远程控制
+
+  enter 选择 · esc 返回
+
+  远程控制
+  适用于本地会话；不影响云端会话。
+
+
+› 1. 禁用
+  2. 添加设备
+
+  enter 选择 · esc 返回
+
+  远程控制
+  远程控制当前已关闭，但重启后可能恢复。请选择“禁用”以保存偏好设置。
+
+
+› 1. 禁用
+     添加设备 （已禁用）  请先启用远程控制
+
+  enter 选择 · esc 返回
+
+  添加设备
+  请在另一台设备上输入配对码：ABCD-EFGH。如已过期，请重新选择“添加设备”。
+
+
+› 1. 完成
+
+  enter 选择 · esc 返回
+
+  远程控制
+  请联系管理员更新后台服务，以使用持久远程控制。
+
+
+›    启用（不可用）
+
+  enter 选择 · esc 返回

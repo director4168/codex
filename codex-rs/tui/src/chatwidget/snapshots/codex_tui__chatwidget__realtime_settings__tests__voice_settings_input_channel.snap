@@ -1,0 +1,13 @@
+---
+source: tui/src/chatwidget/realtime_settings_tests.rs
+expression: "render_bottom_popup(&chat, 90)"
+---
+  音频设备
+  对下一次语音对话生效。
+
+
+› 1. 输入设备  Zen Go Synergy Core Playback
+  2. 输出设备  系统默认
+  3. 返回
+
+  enter 选择 · esc 返回

@@ -1,0 +1,10 @@
+---
+source: tui/src/bottom_pane/chat_composer/snapshot_tests.rs
+expression: rows
+---
+                                                            
+ 语音 ● listening                 /voice mute   /voice stop 
+                                                            
+› Ask Codex to do anything                                  
+                                                            
+  ? 查看快捷键                             上下文剩余 100%

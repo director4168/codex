@@ -1,0 +1,39 @@
+---
+source: tui/src/keymap_setup.rs
+expression: "render_picker(params, 120)"
+---
+
+  快捷键配置
+  内联编辑器的移动和编辑快捷键。
+  17 个操作。
+
+   全部   常用   已自定义（0）   未绑定（7）   应用   输入框   编辑器   Vim   导航   智能体   审批   调试
+
+  输入以搜索快捷键
+
+› 编辑器         插入换行          ctrl-j, ctrl-m, enter, shift-enter, alt-enter
+  编辑器         向左移动          left, ctrl-b
+  编辑器         向右移动          right, ctrl-f
+  编辑器         向上移动          up, ctrl-p
+  编辑器         向下移动          down, ctrl-n
+  编辑器         移至前一个单词    alt-b, alt-left, ctrl-left
+  编辑器         移至后一个单词    alt-f, alt-right, ctrl-right
+  编辑器         移至行首          home, ctrl-a, super-left
+  编辑器         移至行尾          end, ctrl-e, super-right
+  编辑器         向后删除          backspace, shift-backspace, ctrl-h
+  编辑器         向前删除          delete, shift-delete, ctrl-d
+  编辑器         删除前一个单词    alt-backspace, ctrl-backspace, ctrl-shift-backspace, ctrl-w, ctrl-alt-h
+  编辑器         删除后一个单词    alt-delete, ctrl-delete, ctrl-shift-delete, alt-d
+  编辑器         删除至行首        ctrl-u, super-backspace
+  编辑器       - 删除整行          未绑定
+  编辑器         删除至行尾        ctrl-k
+  编辑器         粘贴删除内容      ctrl-y
+
+
+
+
+
+
+
+
+  left/right 分组 · enter 编辑快捷键 · * 自定义 · - 未绑定 · esc 关闭

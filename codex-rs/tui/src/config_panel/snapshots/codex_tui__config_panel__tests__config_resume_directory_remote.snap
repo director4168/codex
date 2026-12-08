@@ -1,0 +1,14 @@
+---
+source: tui/src/config_panel/config_panel_tests.rs
+expression: "render(&picker, 100)"
+---
+
+  恢复会话目录
+  选择恢复会话时的工作目录，本次会话优先使用 --cd
+
+
+› 1. 询问 （当前）
+     当前目录 （已禁用）  远程会话需要 --cd
+  2. 会话目录
+
+  enter 选择 · esc 返回

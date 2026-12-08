@@ -1,0 +1,31 @@
+---
+source: tui/src/chatwidget/tests/app_server.rs
+expression: "warnings.join(\"\\n\\n\")"
+---
+local daemon: false
+  警告 · 1 / 2 · 启动
+
+  Codex is ignoring 1 unrecognized configuration setting. Check for typos or
+  deprecated settings.
+
+
+
+
+
+
+
+  k 保留并查看下一条 · ⌃c 忽略并关闭 · ←/→ 警告
+
+local daemon: true
+  警告 · 1 / 2 · 启动
+
+  Codex is ignoring 1 unrecognized configuration setting. Check for typos or
+  deprecated settings.
+
+  这些警告可能反映后台服务启动时的设置。如果你已修复，请使用 /daemon 重启服
+  务。
+
+
+
+
+  k 保留并查看下一条 · ⌃c 忽略并关闭 · ←/→ 警告

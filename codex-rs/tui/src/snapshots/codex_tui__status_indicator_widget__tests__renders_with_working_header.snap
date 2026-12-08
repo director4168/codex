@@ -1,0 +1,6 @@
+---
+source: tui/src/status_indicator_widget.rs
+expression: terminal.backend()
+---
+"• 工作中 （0s • esc 中断）                                                      " Hidden by multi-width symbols: [(3, " "), (5, " "), (7, " "), (10, " "), (21, " "), (23, " "), (25, " ")]
+"                                                                                "

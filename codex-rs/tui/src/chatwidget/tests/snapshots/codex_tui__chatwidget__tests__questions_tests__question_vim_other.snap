@@ -1,0 +1,26 @@
+---
+source: tui/src/chatwidget/tests/questions_tests.rs
+expression: "format!(\"NORMAL\\n{normal}\\n\\nSEARCH\\n{search}\")"
+---
+NORMAL
+• 排队中的后续输入
+
+  Which way?
+
+    1. Named
+  › 2. alpha beta
+       alpha gamma
+                                                                     Vim：普通
+  enter 提交   ⌃] 跳过   ⇧→ 主输入框
+
+SEARCH
+• 排队中的后续输入
+
+  Which way?
+
+    1. Named
+  › 2. alpha beta
+       alpha gamma
+       /gamma
+                                                                     Vim：普通
+  enter 提交   ⌃] 跳过   ⇧→ 主输入框

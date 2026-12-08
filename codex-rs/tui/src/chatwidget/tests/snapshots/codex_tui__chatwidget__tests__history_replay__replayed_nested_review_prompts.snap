@@ -1,0 +1,23 @@
+---
+source: tui/src/chatwidget/tests/history_replay.rs
+expression: rendered
+---
+>> 代码审查已开始：current changes <<
+
+<< 代码审查已完成 >>
+
+
+› current changes
+
+
+
+› current changes
+
+
+■ 对话已中断。如遇到问题，请使用 /feedback 反馈
+
+>> 代码审查已开始：current changes <<
+
+<< 代码审查已完成 >>
+
+• review result is retained

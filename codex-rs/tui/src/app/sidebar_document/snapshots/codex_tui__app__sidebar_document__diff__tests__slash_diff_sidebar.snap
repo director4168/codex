@@ -1,0 +1,61 @@
+---
+source: tui/src/app/sidebar_document/diff_tests.rs
+expression: "format!(\"Focused at 42 columns\\n{small}\\n\\nRefreshing at 42 columns\\n{refreshing}\\n\\nRefreshed beside chat\\n{sidebar}\\n\\nRefreshing a clean tree beside chat\\n{refreshing_clean}\")"
+---
+Focused at 42 columns
+ 差异       ×                       +  ›
+ diff --git a/fees.rs b/fees.rs
+ @@ -1 +1 @@
+ -const FEE: u32 = 5;
+ +const FEE: u32 = 7;
+
+
+
+
+
+
+ esc 关闭 · ↑/↓ 阅读 · f3 查找 …
+
+Refreshing at 42 columns
+ 差异       ×                       +  ›
+ diff --git a/fees.rs b/fees.rs
+ @@ -1 +1 @@
+ -const FEE: u32 = 5;
+ +const FEE: u32 = 7;
+
+
+
+
+
+ 正在刷新…
+ esc 关闭 · ↑/↓ 阅读 · f3 查找 …
+
+Refreshed beside chat
+ 差异       ×                 +  ›
+ 已暂存
+ diff --git a/fees.rs b/fees.rs
+ @@ -1 +1 @@
+ -const FEE: u32 = 5;
+ +const FEE: u32 = 7;
+
+ 未暂存和未跟踪
+ diff --git a/fees.rs b/fees.rs
+ @@ -1 +1 @@
+ -const FEE: u32 = 7;
+ +const FEE: u32 = 8;
+
+ ⌃x s 聚焦侧栏
+
+Refreshing a clean tree beside chat
+ 差异       ×                 +  ›
+ 未检测到更改。
+
+
+
+
+
+
+
+
+ 正在刷新…
+ ⌃x s 聚焦侧栏

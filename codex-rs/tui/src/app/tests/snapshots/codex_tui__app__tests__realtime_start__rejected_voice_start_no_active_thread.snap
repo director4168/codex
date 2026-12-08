@@ -1,0 +1,5 @@
+---
+source: tui/src/app/tests/realtime_start.rs
+expression: rendered
+---
+■ 没有可用的活动会话。

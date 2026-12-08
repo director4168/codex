@@ -1,0 +1,84 @@
+---
+source: tui/src/bottom_pane/skill_popup.rs
+expression: "render_popup(&popup, 72)"
+---
+Buffer {
+    area: Rect { x: 0, y: 0, width: 72, height: 11 },
+    content: [
+        "↑                                                                       ",
+        "  Mention 01  [技能] Description 01                                     ", // hidden by multi-width symbols: [(16, " "), (18, " ")]
+        "  Mention 02  [技能] Description 02                                     ", // hidden by multi-width symbols: [(16, " "), (18, " ")]
+        "  Mention 03  [技能] Description 03                                     ", // hidden by multi-width symbols: [(16, " "), (18, " ")]
+        "  Mention 04  [技能] Description 04                                     ", // hidden by multi-width symbols: [(16, " "), (18, " ")]
+        "  Mention 05  [技能] Description 05                                     ", // hidden by multi-width symbols: [(16, " "), (18, " ")]
+        "  Mention 06  [技能] Description 06                                     ", // hidden by multi-width symbols: [(16, " "), (18, " ")]
+        "  Mention 07  [技能] Description 07                                     ", // hidden by multi-width symbols: [(16, " "), (18, " ")]
+        "› Mention 08  [技能] Description 08                                     ", // hidden by multi-width symbols: [(16, " "), (18, " ")]
+        "↓                                                                       ",
+        "  enter 插入 · esc 关闭                                                 ", // hidden by multi-width symbols: [(9, " "), (11, " "), (20, " "), (22, " ")]
+    ],
+    styles: [
+        x: 0, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 14, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 16, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 17, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 18, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 19, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 35, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 14, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 16, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 17, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 18, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 19, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 35, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 14, y: 3, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 16, y: 3, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 17, y: 3, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 18, y: 3, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 19, y: 3, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 35, y: 3, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 14, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 16, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 17, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 18, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 19, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 35, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 14, y: 5, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 16, y: 5, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 17, y: 5, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 18, y: 5, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 19, y: 5, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 35, y: 5, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 14, y: 6, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 16, y: 6, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 17, y: 6, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 18, y: 6, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 19, y: 6, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 35, y: 6, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 14, y: 7, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 16, y: 7, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 17, y: 7, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 18, y: 7, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 19, y: 7, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 35, y: 7, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 0, y: 8, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD | REVERSED,
+        x: 14, y: 8, fg: Reset, bg: Reset, underline: Reset, modifier: REVERSED,
+        x: 16, y: 8, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 17, y: 8, fg: Reset, bg: Reset, underline: Reset, modifier: REVERSED,
+        x: 18, y: 8, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 19, y: 8, fg: Reset, bg: Reset, underline: Reset, modifier: REVERSED,
+        x: 35, y: 8, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD | REVERSED,
+        x: 0, y: 9, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 2, y: 10, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD,
+        x: 7, y: 10, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 9, y: 10, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 10, y: 10, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 11, y: 10, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 12, y: 10, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 15, y: 10, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD,
+        x: 18, y: 10, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 20, y: 10, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 21, y: 10, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 22, y: 10, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+    ]
+}

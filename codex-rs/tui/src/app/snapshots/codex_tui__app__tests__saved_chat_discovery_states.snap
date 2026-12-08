@@ -1,0 +1,86 @@
+---
+source: tui/src/app/tests.rs
+expression: "states.join(\"\\n\\n\")"
+---
+Loading
+
+ 在侧栏打开
+ ◌ 正在加载旁支对话…
+ › + 新旁支对话                                       从此对话开始
+
+Empty result
+
+ 在侧栏打开
+
+ › + 新旁支对话                                       从此对话开始
+
+Initial failure
+
+ 在侧栏打开
+ Permission denied by storage
+   + 新旁支对话
+     从此对话开始
+
+
+ ›   重试加载旁支对话
+
+Retry in progress
+
+ 在侧栏打开
+ ◌ 正在加载旁支对话…
+   + 新旁支对话                                       从此对话开始
+
+
+ ›   正在重试…
+
+Refreshing cached chats
+
+ 在侧栏打开
+ ◌ 正在刷新旁支对话…
+   + 新旁支对话                                       从此对话开始
+
+ 旁支对话  2
+
+ › ○ 旁支对话 1
+   ○ Child-only prompt
+     Child-only prompt
+
+Cached chats after failure
+
+ 在侧栏打开
+ Refresh failed
+   + 新旁支对话                                       从此对话开始
+
+ 旁支对话  2
+
+ › ○ 旁支对话 1
+   ○ Child-only prompt
+     Child-only prompt
+     重试加载旁支对话
+
+Refreshed chats
+
+ 在侧栏打开
+
+   + 新旁支对话
+     从此对话开始
+
+ 旁支对话  2
+
+ › ○ Named sibling
+     Latest request with 界界界 …
+   ○ Child-only prompt
+
+Readable reply
+
+ 在侧栏打开
+
+   + 新旁支对话
+     从此对话开始
+
+ 旁支对话  2
+
+ › ○ Named sibling
+     > Which branch? Keep ## My …
+   ○ Child-only prompt
+                                  ↓

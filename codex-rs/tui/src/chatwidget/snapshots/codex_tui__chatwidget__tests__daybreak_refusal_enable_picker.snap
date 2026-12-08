@@ -1,0 +1,11 @@
+---
+source: tui/src/chatwidget/tests/status_and_layout.rs
+expression: "render_bottom_popup(&chat, 80)"
+---
+  为下一次请求开启 Daybreak？
+
+
+› 1. 启用 Daybreak
+  2. 暂不
+
+  enter 选择 · esc 返回

@@ -1,0 +1,9 @@
+---
+source: tui/src/chatwidget/tests/goal_menu.rs
+expression: "render_bottom_popup(&chat, 100)"
+---
+  编辑目标
+
+› Keep improving the bare goal command until it feels calm and useful.
+
+  enter 提交 · esc 返回

@@ -1,0 +1,22 @@
+---
+source: tui/src/chatwidget/tests/questions_tests.rs
+expression: "format!(\"OPEN\\n{open}\\n\\nONLY QUESTIONS\\n{completed}\")"
+---
+OPEN
+• 工作中 （0s • esc 中断）
+
+• 排队中的后续输入
+  ↳ queued follow-up
+
+  第 1 / 2 项
+
+  Which way?
+
+  输入你的回答
+
+  enter 提交   ⌃] 跳过   ⇧→ 主输入框   ⇧← 下一问题
+
+ONLY QUESTIONS
+• 排队中的后续输入
+  ? 2 个问题
+    ⇧← 回答

@@ -1,0 +1,7 @@
+---
+source: tui/src/chatwidget/rendering_tests.rs
+expression: "rows.iter().map(|row| row.trim_end()).collect::<Vec<_>>().join(\"\\n\")"
+---
+
+
+  正在创建对话分支…

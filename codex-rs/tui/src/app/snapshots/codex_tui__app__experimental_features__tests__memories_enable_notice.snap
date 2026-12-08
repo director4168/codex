@@ -1,0 +1,5 @@
+---
+source: tui/src/app/experimental_features_tests.rs
+expression: notice_text(&app)
+---
+⚠ 记忆设置已保存到服务器，适用于新会话。此会话保持不变。项目或任务设置可能覆盖它。

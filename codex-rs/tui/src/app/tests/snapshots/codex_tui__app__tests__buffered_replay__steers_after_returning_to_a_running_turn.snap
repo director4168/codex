@@ -1,0 +1,18 @@
+---
+source: tui/src/app/tests/buffered_replay.rs
+expression: "normalize_snapshot_paths(render_bottom_popup(&app.chat_widget, 80))"
+---
+• Working
+
+• 将在下次工具调用后提交的消息 （按 esc 中断并立即发送）
+  ↳ first steer
+  ↳ second steer
+
+• 排队中的后续输入
+  ↳ follow-up
+    ⇧← 编辑最后一条排队消息
+
+› 让 Codex 帮你完成任务
+
+  gpt-test 默认 · /tmp/project
+  ? 查看快捷键

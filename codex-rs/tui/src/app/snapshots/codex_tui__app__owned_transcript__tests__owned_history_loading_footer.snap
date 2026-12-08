@@ -1,0 +1,39 @@
+---
+source: tui/src/app/owned_transcript_tests.rs
+expression: "snapshots.join(\"\\n\\n\")"
+---
+80 columns · LoadingOlder
+  ↑ 正在加载更早的消息… · esc 最新
+
+80 columns · LoadingBeginning
+  ↑ 正在加载更早的消息… · esc 最新
+
+80 columns · Failed
+  重试历史：⌥</⌃home.  esc 最新
+
+80 columns · Complete
+  esc 最新
+
+40 columns · LoadingOlder
+  ↑ 正在加载更早的消息… · esc 最新
+
+40 columns · LoadingBeginning
+  ↑ 正在加载更早的消息… · esc 最新
+
+40 columns · Failed
+  重试历史：⌥</⌃home.  esc 最新
+
+40 columns · Complete
+  esc 最新
+
+28 columns · LoadingOlder
+  ↑ 正在加载… · esc 最新
+
+28 columns · LoadingBeginning
+  ↑ 正在加载… · esc 最新
+
+28 columns · Failed
+  重试：⌥</⌃home
+
+28 columns · Complete
+  esc 最新

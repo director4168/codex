@@ -1,0 +1,11 @@
+---
+source: tui/src/app/sidebar_agent_status_tests.rs
+expression: rows
+---
+                                                                +  ›
+ 在侧栏打开
+ › + 新旁支对话                                发送第一条消息后可用
+ 子智能体  2
+   ● Source navigation reviewer with a long name             启动中
+   ○ Builder                                                 已完成
+ esc 返回 · ↑/↓ 移动 · ⌃x - 隐藏面板

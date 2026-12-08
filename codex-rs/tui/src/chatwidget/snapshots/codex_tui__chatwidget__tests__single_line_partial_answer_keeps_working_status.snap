@@ -1,0 +1,14 @@
+---
+source: tui/src/chatwidget/tests/status_and_layout.rs
+expression: normalize_snapshot_paths(terminal.backend().vt100().screen().contents())
+---
+
+• 1
+
+• 工作中 （0s • esc 中断）
+
+
+› 让 Codex 帮你完成任务
+
+  gpt-5 默认 · /tmp/project
+  ? 查看快捷键

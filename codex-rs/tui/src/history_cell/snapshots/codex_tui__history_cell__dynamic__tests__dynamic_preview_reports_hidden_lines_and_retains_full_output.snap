@@ -1,0 +1,29 @@
+---
+source: tui/src/history_cell/dynamic_tests.rs
+expression: "snapshots.join(\"\\n\\n\")"
+---
+lines=3, width=20
+• 已调用 example.in…
+  └ Result line 1: …
+    Result line 2: …
+    Result line 3: …
+
+lines=3, width=80
+• 已调用 example.inspect
+  └ Result line 1: retained content
+    Result line 2: retained content
+    Result line 3: retained content
+
+lines=4, width=20
+• 已调用 example.in…
+  … 已隐藏之前的 1 …
+  └ Result line 2: …
+    Result line 3: …
+    Result line 4: …
+
+lines=4, width=80
+• 已调用 example.inspect
+  … 已隐藏之前的 1 行
+  └ Result line 2: retained content
+    Result line 3: retained content
+    Result line 4: retained content

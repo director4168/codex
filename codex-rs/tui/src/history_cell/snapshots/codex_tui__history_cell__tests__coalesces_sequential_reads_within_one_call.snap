@@ -1,0 +1,8 @@
+---
+source: tui/src/history_cell/tests.rs
+expression: rendered
+---
+• 已浏览
+  └ 搜索 shimmer_spans
+    已读取 shimmer.rs
+    已读取 status_indicator_widget.rs

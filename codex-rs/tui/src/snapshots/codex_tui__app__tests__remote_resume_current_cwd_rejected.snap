@@ -1,0 +1,5 @@
+---
+source: tui/src/app/tests.rs
+expression: rendered
+---
+■ 使用远程工作区时，`tui.resume_cwd = "current"` 需要指定 `--cd`

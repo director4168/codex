@@ -1,0 +1,24 @@
+---
+source: tui/src/chatwidget/tests/popups_and_settings.rs
+expression: strip_osc8_for_snapshot(&popup)
+---
+  插件
+  Paragraphs · 管理员已安装 · ChatGPT
+  Marketplace
+  Work from your conversation.
+  Find and summarize Jira issues with
+  full context.
+  Supporting both read and write
+  actions.
+
+
+› 1. 返回插件列表
+     管理员已安装
+     来源
+     身份验证
+     技能
+     钩子
+     应用
+     MCP 服务器
+
+  esc 关闭

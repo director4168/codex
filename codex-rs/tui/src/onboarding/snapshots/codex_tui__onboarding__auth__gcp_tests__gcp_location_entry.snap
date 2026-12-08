@@ -1,0 +1,16 @@
+---
+source: tui/src/onboarding/gcp_tests.rs
+expression: terminal.backend().to_string()
+---
+> 设置 Google Cloud Vertex AI
+
+  按 Enter 使用 global，或输入 Vertex AI 区域。
+
+  区域（可选）：global
+
+
+
+
+
+
+  enter 继续 · esc 返回

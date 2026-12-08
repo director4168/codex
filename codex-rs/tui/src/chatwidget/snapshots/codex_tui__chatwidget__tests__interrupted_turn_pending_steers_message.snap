@@ -1,0 +1,5 @@
+---
+source: tui/src/chatwidget/tests/review_mode.rs
+expression: info
+---
+• 已中断模型以提交引导指令。

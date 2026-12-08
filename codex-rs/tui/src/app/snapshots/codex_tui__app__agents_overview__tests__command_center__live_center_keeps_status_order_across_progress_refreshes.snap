@@ -1,0 +1,43 @@
+---
+source: tui/src/app/agent_center_tests.rs
+expression: "format!(\"Initial display:\\n{before}\\n\\nAfter subagents fail under Alpha and Ready task:\\n{after}\")"
+---
+Initial display:
+  智能体控制中心  分组：状态  g
+   全部 5   需要你处理 1   工作中 3   就绪 1   不活跃 0                              tab/⇧tab 筛选
+  ────────────────────────────────────────────────────────────────────────────────────────────────
+      任务                                                │ 任务详情
+  需要输入  1                                             │
+    ! Needs input                                         │ Alpha
+      错误                                                │ ● 工作中
+                                                          │
+  工作中  3                                               │ 模型：未知
+    ● Bravo                                               │ 推理：未知
+      工作中                                              │
+    ● Charlie                                             │ 项目
+      工作中                                              │ /tmp/project
+  › ● Alpha                                               │
+      工作中                                              │ 提示词
+                                                          │ Alpha
+  ↓                                                       │
+  ? 帮助 · esc 返回 · ↑/↓ 移动 · enter 打开 · n 新建
+
+After subagents fail under Alpha and Ready task:
+  智能体控制中心  分组：状态  g
+   全部 5   需要你处理 1   工作中 3   就绪 1   不活跃 0                              tab/⇧tab 筛选
+  ────────────────────────────────────────────────────────────────────────────────────────────────
+      任务                                                │ 任务详情
+  需要输入  1                                             │
+    ! Needs input                                         │ Alpha
+      错误                                                │ ● 工作中
+                                                          │
+  工作中  3                                               │ 模型：未知
+    ● 📌 Charlie                                          │ 推理：未知
+      工作中                                              │
+  › ● Alpha                                               │ 项目
+      工作中                                              │ /tmp/project
+    ● Bravo                                               │
+      工作中                                              │ 提示词
+                                                          │ Progress update 3
+  ↓                                                       │
+  ? 帮助 · esc 返回 · ↑/↓ 移动 · enter 打开 · n 新建

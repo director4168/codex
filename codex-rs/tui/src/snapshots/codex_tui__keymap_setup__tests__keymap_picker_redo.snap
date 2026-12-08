@@ -1,0 +1,5 @@
+---
+source: tui/src/keymap_setup.rs
+expression: redo_row
+---
+› Vim 普通模式   重做                ctrl-r

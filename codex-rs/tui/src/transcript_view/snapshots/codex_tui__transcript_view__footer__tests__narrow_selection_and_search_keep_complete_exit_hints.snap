@@ -1,0 +1,12 @@
+---
+source: tui/src/transcript_view/footer_tests.rs
+expression: "snapshots.join(\"\\n\")"
+---
+search=false, 12 columns: esc 清除
+search=false, 20 columns: enter 复制+↓ · esc
+search=false, 32 columns: enter 复制并跟随 · esc 清除
+search=false, 80 columns: ⌃c 复制 · enter 复制并跟随 · esc 清除
+search=true, 12 columns: esc 取消
+search=true, 20 columns: enter 确认 · esc
+search=true, 32 columns: enter 确认 · esc 取消
+search=true, 80 columns: enter 确认 · ⌃p 更早 · ⌃n 更新 · 完整对话记录 · esc 取消

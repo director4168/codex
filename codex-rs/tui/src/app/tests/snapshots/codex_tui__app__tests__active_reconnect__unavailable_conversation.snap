@@ -1,0 +1,7 @@
+---
+source: tui/src/app/tests/active_reconnect_tests.rs
+expression: "format!(\"{history}\\n{}\",\nrender_bottom_popup(&app.chat_widget,\n80)).replace(&test_path_buf(\"/tmp/project\").display().to_string(),\n\"/tmp/project\")"
+---
+• 此对话不可用。缓存记录和草稿仍保留在此处，输入已暂停。请打开智能体选择器或返回父智能体以继续。
+⚠ 后台 Codex 服务运行版本 v2.0.0，不同于你的 Codex CLI v0.0.0。
+› unavailable draft

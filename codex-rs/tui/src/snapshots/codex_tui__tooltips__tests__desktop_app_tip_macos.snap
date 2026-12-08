@@ -1,0 +1,6 @@
+---
+source: tui/src/tooltips.rs
+expression: rendered
+---
+Line::from_iter([Span::from("提示：").fg(Color::Reset).bold(), Span::from(" 使用"), Span::from("桌面应用").fg(Color::Reset).bold(), Span::from("。运行 "), Span::from("codex app").fg(Color::Rgb(166, 227, 161)), Span::from(" 打")]) []
+Line::from("开；如有需要会自动安装。") []

@@ -1,0 +1,11 @@
+---
+source: tui/src/chatwidget/tests/session_model_selection_tests.rs
+expression: "format!(\"{popup}\\n{error}\")"
+---
+› standard
+  priority
+
+› /model --speed=
+
+  gpt-5.4 默认 · /tmp/project
+■ gpt-5.4 不支持速度 'flex'。可用值：standard, priority。

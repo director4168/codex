@@ -1,0 +1,12 @@
+---
+source: tui/src/chatwidget/tests/model_picker_tests.rs
+expression: popup
+---
+  选择模型和推理强度
+  正在显示服务器的默认模型。
+  更改仅适用于此会话。
+
+
+› 1. GPT-5.5  旧版编程模型。
+
+  enter 选择 · esc 返回

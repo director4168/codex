@@ -1,0 +1,70 @@
+---
+source: tui/src/resume_picker_color_tests.rs
+expression: "snapshots.join(\"\\n\")"
+---
+Resume 118x30
+ 继续之前的会话
+
+ 筛选： 当前目录  全部    状态： 活跃  已归档    排序： 更新时间  创建时间
+
+ 输入以搜索
+
+  › Session 1                                                                                                       
+    刚刚           fcoury/contrast                                                                                 
+
+    Session 2
+    刚刚           fcoury/contrast
+
+    Session 3                                                                                                       
+    刚刚           fcoury/contrast                                                                                 
+
+    Session 4
+    刚刚           fcoury/contrast
+
+    Session 5                                                                                                       
+    刚刚           fcoury/contrast                                                                                 
+
+    Session 6
+    刚刚           fcoury/contrast
+
+
+
+─────────────────────────────────────────────────────────────────────────────────────────────────────── 1 / 6 · 100% ─
+ enter 继续   ⌃a 归档   esc 新建   ⌃c 退出   tab 聚焦   ←/→ 选项
+ ⌃o 紧凑   ⌃t 预览   ⌃e 展开   ↑/↓ 浏览
+Resume 70x12
+ 继续之前的会话
+ 筛选： 当前目录   活跃  排序： 更新时间 
+ 输入以搜索
+  › Session 1                                                       
+    刚刚           fcoury/contrast                                 
+
+    Session 2
+  ↓ 更多
+───────────────────────────────────────────────────────── 1 / 6 · 0% ─
+ enter 继续   ⌃a 归档   esc 新建   ⌃c 退出   tab 聚焦   ←/→ 选项
+ ⌃o 紧凑   ⌃t 预览   ⌃e 展开   ↑/↓ 浏览
+Resume 38x12
+ 继续之前的会话
+ 筛选： 当前目录 
+ 输入以搜索
+  › Session 1                       
+    刚刚           fcoury/contrast 
+
+    Session 2
+  ↓ 更多
+───────────────────────── 1 / 6 · 0% ─
+ enter 继续   ⌃a 归档   esc 新建
+ ⌃o 紧凑   ⌃t 预览   ↑/↓ 浏览
+Fork 38x12
+ 从之前的会话创建分支
+ 筛选： 当前目录    排序： 更新时间 
+ 输入以搜索
+  › Session 1                       
+    刚刚           fcoury/contrast 
+
+    Session 2
+  ↓ 更多
+───────────────────────── 1 / 6 · 0% ─
+ enter 分支   esc 新建   ⌃c 退出
+ ⌃o 紧凑   ⌃t 预览   ↑/↓ 浏览

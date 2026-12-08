@@ -1,0 +1,13 @@
+---
+source: tui/src/chatwidget/tests/worktree_picker_tests.rs
+expression: "render_bottom_popup(&chat, 80)"
+---
+  工作树：Fix login form
+  /repo/worktree
+
+
+› 1. 恢复所属会话
+  2. 复制工作目录
+  3. 删除工作树
+
+  enter 选择 · esc 返回

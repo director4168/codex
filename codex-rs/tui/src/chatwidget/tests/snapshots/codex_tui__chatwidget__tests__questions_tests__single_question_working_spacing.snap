@@ -1,0 +1,13 @@
+---
+source: tui/src/chatwidget/tests/questions_tests.rs
+expression: rendered
+---
+• 工作中 （0s • esc 中断）
+
+• 排队中的后续输入
+
+  Only question?
+
+  A typed answer
+
+  enter 提交   ⌃] 跳过   ⇧→ 主输入框

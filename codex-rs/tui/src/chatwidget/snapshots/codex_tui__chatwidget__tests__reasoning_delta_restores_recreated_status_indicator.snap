@@ -1,0 +1,14 @@
+---
+source: tui/src/chatwidget/tests/status_and_layout.rs
+expression: normalized_backend_snapshot(terminal.backend())
+---
+"                                                                                "
+"• 运行中 sleep 2                                                                " Hidden by multi-width symbols: [(3, " "), (5, " "), (7, " ")]
+"                                                                                "
+"• Checking files and preparing a response （0s • esc 中断） · 1 个后台终端正在… " Hidden by multi-width symbols: [(43, " "), (54, " "), (56, " "), (58, " "), (65, " "), (67, " "), (69, " "), (71, " "), (73, " "), (75, " "), (77, " ")]
+"                                                                                "
+"                                                                                "
+"› 让 Codex 帮你完成任务                                                         " Hidden by multi-width symbols: [(3, " "), (12, " "), (14, " "), (16, " "), (18, " "), (20, " "), (22, " ")]
+"                                                                                "
+"  GPT-5.6-Sol 默认 · /tmp/project                                               " Hidden by multi-width symbols: [(15, " "), (17, " ")]
+"  ? 查看快捷键                                                                  " Hidden by multi-width symbols: [(5, " "), (7, " "), (9, " "), (11, " "), (13, " ")]

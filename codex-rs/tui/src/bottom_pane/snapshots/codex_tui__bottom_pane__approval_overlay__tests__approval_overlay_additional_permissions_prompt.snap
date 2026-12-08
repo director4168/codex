@@ -1,0 +1,18 @@
+---
+source: tui/src/bottom_pane/approval_overlay.rs
+expression: "normalize_snapshot_paths(render_overlay_lines(&view, 120))"
+---
+
+  是否运行以下命令？
+
+  原因： need filesystem access
+
+  权限规则：网络; 读取 `/tmp/readme.txt`; 写入 `/tmp/out.txt`
+
+  $ cat /tmp/readme.txt
+
+
+› 1. 是，继续 (y)
+  2. 否，并告诉 Codex 如何调整 (esc)
+
+  按 enter 确认 或 esc 取消

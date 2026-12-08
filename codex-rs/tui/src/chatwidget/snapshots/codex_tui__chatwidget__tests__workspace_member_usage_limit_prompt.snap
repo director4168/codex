@@ -1,0 +1,12 @@
+---
+source: tui/src/chatwidget/tests/status_and_layout.rs
+expression: popup
+---
+  已达用量上限
+  请向所有者申请提高限额，以继续使用 Codex。是否申请？
+
+
+  1. 是 (y)
+› 2. 否（默认） (n)
+
+  enter 选择 · esc 返回

@@ -1,0 +1,64 @@
+---
+source: tui/src/analytics/summary_tests.rs
+expression: "screen(&mut view, 64, 60)"
+---
+" 用量 · Plus                                                    " Hidden by multi-width symbols: [(2, " "), (4, " ")]
+"  概览   用量   消息   插件   技能   对话                       " Hidden by multi-width symbols: [(3, " "), (5, " "), (10, " "), (12, " "), (17, " "), (19, " "), (24, " "), (26, " "), (31, " "), (33, " "), (38, " "), (40, " ")]
+" ────────────────────────────────────────────────────────────── "
+" g 累计                                                         " Hidden by multi-width symbols: [(4, " "), (6, " ")]
+"                                                                "
+"                                                                "
+"                                                                "
+"                                                                "
+"                                                                "
+"                                                                "
+"                                                                "
+"                                                                "
+"                                                                "
+"                          Example User                          "
+"                         @example.user                          "
+"                              Plus                              "
+"                                                                "
+"        142.3B                7B                44h 7m          "
+"      累计 token          峰值 token           最长对话         " Hidden by multi-width symbols: [(7, " "), (9, " "), (27, " "), (29, " "), (48, " "), (50, " "), (52, " "), (54, " ")]
+"                                                                "
+"             158 天                         160 天              " Hidden by multi-width symbols: [(18, " "), (49, " ")]
+"          当前连续天数                   最长连续天数           " Hidden by multi-width symbols: [(11, " "), (13, " "), (15, " "), (17, " "), (19, " "), (21, " "), (42, " "), (44, " "), (46, " "), (48, " "), (50, " "), (52, " ")]
+"                                                                "
+" Token 活动                                                     " Hidden by multi-width symbols: [(8, " "), (10, " ")]
+" 最近 12 个月                                                   " Hidden by multi-width symbols: [(2, " "), (4, " "), (10, " "), (12, " ")]
+"                                                                "
+"       Mar       Apr     May       Jun     Jul     Aug          "
+" 最大                                                        █  " Hidden by multi-width symbols: [(2, " "), (4, " ")]
+"                                                             █  "
+"                                                             █  "
+"                                                             █  "
+"                                                             █  "
+"                                                             █  "
+"   0                                                         █  "
+"                                                                "
+"    累计总量 · 顶部 300                                         " Hidden by multi-width symbols: [(5, " "), (7, " "), (9, " "), (11, " "), (16, " "), (18, " ")]
+"                                                                "
+" 活动分析                                                       " Hidden by multi-width symbols: [(2, " "), (4, " "), (6, " "), (8, " ")]
+"                                                                "
+" 快速模式                                                   37% " Hidden by multi-width symbols: [(2, " "), (4, " "), (6, " "), (8, " ")]
+" 最常用推理强度                                      high · 26% " Hidden by multi-width symbols: [(2, " "), (4, " "), (6, " "), (8, " "), (10, " "), (12, " "), (14, " ")]
+" 探索过的技能                                               147 " Hidden by multi-width symbols: [(2, " "), (4, " "), (6, " "), (8, " "), (10, " "), (12, " ")]
+" 技能使用总数                                            13,190 " Hidden by multi-width symbols: [(2, " "), (4, " "), (6, " "), (8, " "), (10, " "), (12, " ")]
+" 对话总数                                                21,482 " Hidden by multi-width symbols: [(2, " "), (4, " "), (6, " "), (8, " ")]
+"                                                                "
+" 最常用的插件和技能                                             " Hidden by multi-width symbols: [(2, " "), (4, " "), (6, " "), (8, " "), (10, " "), (12, " "), (14, " "), (16, " "), (18, " ")]
+"                                                                "
+" $review                                           1,142 次运行 " Hidden by multi-width symbols: [(58, " "), (60, " "), (62, " ")]
+" @GitHub                                           1,059 次运行 " Hidden by multi-width symbols: [(58, " "), (60, " "), (62, " ")]
+"                                                                "
+" 统计截至 Sep 9, 2026                                           " Hidden by multi-width symbols: [(2, " "), (4, " "), (6, " "), (8, " ")]
+"                                                                "
+"                                                                "
+"                                                                "
+"                                                                "
+"                                                                "
+"                                                                "
+"                                                                "
+" esc 返回                                                       " Hidden by multi-width symbols: [(6, " "), (8, " ")]
+" tab 报表 · z 总览 · ? 帮助 · R 刷新                            " Hidden by multi-width symbols: [(6, " "), (8, " "), (15, " "), (17, " "), (24, " "), (26, " "), (33, " "), (35, " ")]

@@ -1,0 +1,15 @@
+---
+source: tui/src/unarchive_prompt_tests.rs
+expression: render_inline(28)
+---
+$ codex fork saved-session
+
+
+  此对话已归档
+  019e72f4-e09a-70f2-b2c2-
+  a153a57b8cc0
+
+› 1. 取消归档并fork
+  2. 取消
+
+  enter 继续 · esc 取消

@@ -1,0 +1,12 @@
+---
+source: tui/src/bottom_pane/hooks_browser_view.rs
+expression: "render_lines(&view, 112)"
+---
+                                                                                                                
+  PermissionRequest 个钩子                                                                                      
+  开启或关闭钩子。更改会自动保存。                                                                              
+  此事件未安装钩子。                                                                                            
+                                                                                                                
+                                                                                                                
+                                                                                                                
+  esc 返回

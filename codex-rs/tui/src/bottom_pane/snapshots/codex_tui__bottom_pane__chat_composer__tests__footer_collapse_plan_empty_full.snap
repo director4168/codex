@@ -1,0 +1,13 @@
+---
+source: tui/src/bottom_pane/chat_composer.rs
+expression: terminal.backend()
+---
+"                                                                                                                        "
+"› Ask Codex to do anything                                                                                              "
+"                                                                                                                        "
+"                                                                                                                        "
+"                                                                                                                        "
+"                                                                                                                        "
+"                                                                                                                        "
+"                                                                                                                        "
+"  ? 查看快捷键                                                                 计划模式 （⇧tab 切换） · 上下文剩余 100% " Hidden by multi-width symbols: [(5, " "), (7, " "), (9, " "), (11, " "), (13, " "), (80, " "), (82, " "), (84, " "), (86, " "), (89, " "), (96, " "), (98, " "), (100, " "), (105, " "), (107, " "), (109, " "), (111, " "), (113, " ")]

@@ -1,0 +1,14 @@
+---
+source: tui/src/chatwidget/tests/permissions.rs
+expression: popup
+---
+  无法使用管理员权限设置沙箱
+
+  你的组织要求设置默认沙箱后，Codex 才能继续。
+  了解更多 <https://developers.openai.com/codex/windows>
+
+
+› 1. 重试设置管理员沙箱
+  2. 退出
+
+  enter 选择 · esc 返回

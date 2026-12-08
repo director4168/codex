@@ -1,0 +1,9 @@
+---
+source: tui/src/chatwidget/tests/status_command_tests.rs
+expression: thread_usage
+---
+  会话用量:      50 点 · ~$1.82
+    模型:        GPT-5.4 80%, GPT-5 Mini 20%
+    推理:        中 20%, 高 80%
+    速度:        快速模式 80%, 标准 20%
+    计费 token:  120 输入 （25 缓存） + 50 输出

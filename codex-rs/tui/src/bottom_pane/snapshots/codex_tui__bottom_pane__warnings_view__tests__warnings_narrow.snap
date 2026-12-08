@@ -1,0 +1,13 @@
+---
+source: tui/src/bottom_pane/warnings_view_tests.rs
+expression: "draw(&view, 40, 9)"
+---
+
+  警告 · 1 / 2 · MCP · example
+
+  Long diagnostic 日本語
+  Details retained in full, including
+  remediation instructions.
+  Details retained in full, including
+
+  k 保留并查看下一条 · ⌃c 忽略并关闭

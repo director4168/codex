@@ -1,0 +1,170 @@
+---
+source: tui/src/bottom_pane/skill_popup.rs
+expression: "snapshots.join(\"\\n\\n\")"
+---
+name="Shared", width=32
+Buffer {
+    area: Rect { x: 0, y: 0, width: 32, height: 5 },
+    content: [
+        "                                ",
+        "› Shared  [应用]                ", // hidden by multi-width symbols: [(12, " "), (14, " ")]
+        "  Shared  [技能]                ", // hidden by multi-width symbols: [(12, " "), (14, " ")]
+        "                                ",
+        "  enter 插入 · esc 关闭         ", // hidden by multi-width symbols: [(9, " "), (11, " "), (20, " "), (22, " ")]
+    ],
+    styles: [
+        x: 0, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 0, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD | REVERSED,
+        x: 10, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: REVERSED,
+        x: 12, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 13, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: REVERSED,
+        x: 14, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 15, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: REVERSED,
+        x: 16, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD | REVERSED,
+        x: 0, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 2, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD,
+        x: 8, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 10, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 12, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 13, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 14, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 15, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 16, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 2, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD,
+        x: 7, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 9, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 10, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 11, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 12, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 15, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD,
+        x: 18, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 20, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 21, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 22, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+    ]
+}
+
+name="Shared", width=72
+Buffer {
+    area: Rect { x: 0, y: 0, width: 72, height: 5 },
+    content: [
+        "                                                                        ",
+        "› Shared  [应用] Secondary details                                      ", // hidden by multi-width symbols: [(12, " "), (14, " ")]
+        "  Shared  [技能] Secondary details                                      ", // hidden by multi-width symbols: [(12, " "), (14, " ")]
+        "                                                                        ",
+        "  enter 插入 · esc 关闭                                                 ", // hidden by multi-width symbols: [(9, " "), (11, " "), (20, " "), (22, " ")]
+    ],
+    styles: [
+        x: 0, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 0, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD | REVERSED,
+        x: 10, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: REVERSED,
+        x: 12, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 13, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: REVERSED,
+        x: 14, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 15, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: REVERSED,
+        x: 34, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD | REVERSED,
+        x: 0, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 2, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD,
+        x: 8, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 10, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 12, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 13, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 14, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 15, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 34, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 2, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD,
+        x: 7, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 9, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 10, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 11, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 12, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 15, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD,
+        x: 18, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 20, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 21, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 22, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+    ]
+}
+
+name="Shared mention with a very long name", width=32
+Buffer {
+    area: Rect { x: 0, y: 0, width: 32, height: 5 },
+    content: [
+        "                                ",
+        "› Shared mention with a…  [应用]", // hidden by multi-width symbols: [(28, " "), (30, " ")]
+        "  Shared mention with a…  [技能]", // hidden by multi-width symbols: [(28, " "), (30, " ")]
+        "                                ",
+        "  enter 插入 · esc 关闭         ", // hidden by multi-width symbols: [(9, " "), (11, " "), (20, " "), (22, " ")]
+    ],
+    styles: [
+        x: 0, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 0, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD | REVERSED,
+        x: 26, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: REVERSED,
+        x: 28, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 29, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: REVERSED,
+        x: 30, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 31, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: REVERSED,
+        x: 0, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 2, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD,
+        x: 8, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 26, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 28, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 29, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 30, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 31, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 0, y: 3, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 2, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD,
+        x: 7, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 9, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 10, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 11, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 12, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 15, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD,
+        x: 18, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 20, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 21, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 22, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+    ]
+}
+
+name="Shared mention with a very long name", width=72
+Buffer {
+    area: Rect { x: 0, y: 0, width: 72, height: 5 },
+    content: [
+        "                                                                        ",
+        "› Shared mention with a ver...  [应用] Secondary details                ", // hidden by multi-width symbols: [(34, " "), (36, " ")]
+        "  Shared mention with a ver...  [技能] Secondary details                ", // hidden by multi-width symbols: [(34, " "), (36, " ")]
+        "                                                                        ",
+        "  enter 插入 · esc 关闭                                                 ", // hidden by multi-width symbols: [(9, " "), (11, " "), (20, " "), (22, " ")]
+    ],
+    styles: [
+        x: 0, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 0, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD | REVERSED,
+        x: 32, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: REVERSED,
+        x: 34, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 35, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: REVERSED,
+        x: 36, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 37, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: REVERSED,
+        x: 56, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD | REVERSED,
+        x: 0, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 2, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD,
+        x: 8, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 32, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 34, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 35, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 36, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 37, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 56, y: 2, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 2, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD,
+        x: 7, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 9, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 10, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 11, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 12, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 15, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD,
+        x: 18, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 20, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 21, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 22, y: 4, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+    ]
+}

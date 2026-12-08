@@ -1,0 +1,11 @@
+---
+source: tui/src/chatwidget/tests/status_and_layout.rs
+expression: "rendered_cases.join(\"\\n---\\n\")"
+---
+• 已通知工作区所有者。
+
+---
+• 最近已通知过工作区所有者。
+
+---
+• 无法通知工作区所有者。请重试。

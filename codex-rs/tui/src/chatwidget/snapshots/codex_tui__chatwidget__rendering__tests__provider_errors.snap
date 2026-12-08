@@ -1,0 +1,49 @@
+---
+source: tui/src/chatwidget/rendering_tests.rs
+expression: "snapshots.join(\"\\n\\n\")"
+---
+provider_error_local_80
+  🔒  Model provider unavailable
+      此对话使用的模型提供商“old-provider”已不在配置中。请恢复该提供商的配置以
+      继续。
+
+  c 在新对话中继续 · n 重新开始 · ← 控制中心 · esc 其他对话
+
+provider_error_mismatch_local_80
+  🔒  在新对话中继续
+      此对话使用 Team Gateway，但 Codex 当前使用 Amazon Bedrock Runtime，因此
+      此对话为只读。
+
+  c 在新对话中继续 · n 重新开始 · ← 控制中心 · esc 其他对话
+
+provider_error_mismatch_local_40
+  🔒  在新对话中继续
+      此对话使用 Team Gateway，但
+      Codex 当前使用 Amazon Bedrock
+      Runtime，因此此对话为只读。
+
+  c 在新对话中继续 · n 重新开始 · ← 控制
+  中心 · esc 其他对话
+
+provider_error_mismatch_remote_80
+  🔒  在新对话中继续
+      此对话使用 Team Gateway，但 Codex 当前使用 Amazon Bedrock Runtime，因此
+      此对话为只读。
+      ws://devbox.example.com:4500/ 上的配置
+
+  c 在新对话中继续 · n 重新开始 · ← 控制中心 · esc 其他对话
+
+provider_error_policy_provider_local_80
+  🔒  Model provider blocked by policy
+      此对话使用模型提供商“OpenAI”，但你的组织要求使用“Amazon Bedrock”。请联系
+      管理员，或使用要求的提供商开始新对话。
+
+  c 在新对话中继续 · n 重新开始 · ← 控制中心 · esc 其他对话
+
+provider_error_policy_settings_local_80
+  🔒  Model provider blocked by policy
+      This chat’s model provider settings no longer match your organization’s
+      requirements. Contact your administrator or start a new chat using the
+      current provider settings.
+
+  c 在新对话中继续 · n 重新开始 · ← 控制中心 · esc 其他对话

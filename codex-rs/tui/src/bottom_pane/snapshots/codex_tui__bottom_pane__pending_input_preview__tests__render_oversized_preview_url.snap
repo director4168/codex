@@ -1,0 +1,8 @@
+---
+source: tui/src/bottom_pane/pending_input_preview.rs
+expression: visible
+---
+• 排队中的后续输入              
+  ↳ Review                      
+    https://github.com/openai/co
+    ⇧← 编辑最后一条排队消息

@@ -1,0 +1,69 @@
+---
+source: tui/src/chatwidget/tests/status_command_tests.rs
+expression: "format!(\"Overview\\n{overview}\\n\\nSession\\n{tall}\\n\\nShort, top\\n{top}\\n\\nPage down\\n{middle}\\n\\nEnd\\n{bottom}\").replace(crate::version::CODEX_CLI_VERSION,\n\"VERSION\")"
+---
+Overview
+  >_ 会话状态           vVERSION
+
+   概览   配置   会话
+
+  模型:       GPT-5.5 (推理强
+              度 中, 摘要 自
+              动)
+  Token 用量:  0 总计  (0 输入
+              + 0 输出)
+  限额:       暂无数据
+
+
+
+
+
+  ←→ ↑/↓/j/k c 全部 u 用量 esc
+
+Session
+  >_ 会话状态           vVERSION
+
+   概览   配置   会话
+
+  会话名称:   Investigate why
+              the task queue
+              pauses when a
+              client
+              reconnects and
+              how to resume
+              pending work
+              without starting
+              duplicate jobs
+  协作模式:   Default
+
+  ←→ ↑/↓/j/k c 全部 u 用量 esc
+
+Short, top
+  >_ 会话状态           vVERSION
+
+   概览   配置   会话
+› 会话名称:   Investigate why
+              the task queue
+              pauses when a
+              client          ↓
+  ←→ ↑/↓/j/k enter c 全部 u es
+
+Page down
+  >_ 会话状态           vVERSION
+
+   概览   配置   会话
+›             reconnects and  ↑
+              how to resume
+              pending work
+              without starting↓
+  ←→ ↑/↓/j/k enter c 全部 u es
+
+End
+  >_ 会话状态           vVERSION
+
+   概览   配置   会话
+              pending work    ↑
+              without starting
+              duplicate jobs
+› 协作模式:   Default
+  ←→ ↑/↓/j/k enter c 全部 u es

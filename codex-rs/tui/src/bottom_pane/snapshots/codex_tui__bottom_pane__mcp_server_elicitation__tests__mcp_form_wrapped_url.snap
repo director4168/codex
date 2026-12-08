@@ -1,0 +1,23 @@
+---
+source: tui/src/bottom_pane/mcp_server_elicitation.rs
+expression: snapshot_buffer(&buf)
+---
+                                        
+  字 段  1/1（ 1 个 必 填 项 未 填 写 ）           
+  服 务 器 ： server-1                      
+                                        
+  Review https://github.com/openai/     
+  codex/pull/12345?diff=split before    
+  choosing.                             
+                                        
+  Continue                              
+  › 1. 是                                
+    2. 否                                
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+                                        
+  enter 提 交  | f6 拒 绝  | esc 取 消

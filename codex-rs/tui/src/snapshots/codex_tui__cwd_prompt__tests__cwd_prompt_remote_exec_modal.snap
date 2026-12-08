@@ -1,0 +1,14 @@
+---
+source: tui/src/cwd_prompt.rs
+expression: rendered
+---
+
+  工作目录 · 恢复
+  会话 = 要恢复的会话中最近记录的工作目录
+  当前 = 当前工作目录
+
+› 1. 使用会话目录（/Users/example/session）
+  2. 使用当前目录（/Users/example/current）
+  3. 始终使用会话目录
+
+  enter 继续 · esc 使用会话目录 · ⌃c 退出

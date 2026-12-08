@@ -1,0 +1,44 @@
+---
+source: tui/src/app/agents_overview_tests.rs
+expression: normalize_agent_center_snapshot(&cached)
+---
+"  智能体控制中心  分组：项目  g                                                                 " Hidden by multi-width symbols: [(3, " "), (5, " "), (7, " "), (9, " "), (11, " "), (13, " "), (15, " "), (19, " "), (21, " "), (23, " "), (25, " "), (27, " ")]
+"   全部 1   需要你处理 0   工作中 0   就绪 1   不活跃 0                          tab/⇧tab 筛选  " Hidden by multi-width symbols: [(4, " "), (6, " "), (13, " "), (15, " "), (17, " "), (19, " "), (21, " "), (28, " "), (30, " "), (32, " "), (39, " "), (41, " "), (48, " "), (50, " "), (52, " "), (91, " "), (93, " ")]
+"  ────────────────────────────────────────────────────────────────────────────────────────────  "
+"      任务                                            │ 任务详情                                " Hidden by multi-width symbols: [(7, " "), (9, " "), (57, " "), (59, " "), (61, " "), (63, " ")]
+"  /tmp/project  1                                     │                                         "
+"  › ○ Review parser                                   │ Review parser                           "
+"      就绪                                            │ ○ 就绪                                  " Hidden by multi-width symbols: [(7, " "), (9, " "), (59, " "), (61, " ")]
+"                                                      │                                         "
+"                                                      │ 模型：未知                              " Hidden by multi-width symbols: [(57, " "), (59, " "), (61, " "), (63, " "), (65, " ")]
+"                                                      │ 推理：未知                              " Hidden by multi-width symbols: [(57, " "), (59, " "), (61, " "), (63, " "), (65, " ")]
+"                                                      │                                         "
+"                                                      │ 项目                                    " Hidden by multi-width symbols: [(57, " "), (59, " ")]
+"                                                      │ /tmp/project                            "
+"                                                      │                                         "
+"                                                      │ 最后一条消息                            " Hidden by multi-width symbols: [(57, " "), (59, " "), (61, " "), (63, " "), (65, " "), (67, " ")]
+"                                                      │ ## Findings                             "
+"                                                      │                                         "
+"                                                      │ • Fixed parsing and tokens with a long  "
+"                                                      │   explanation that wraps.               "
+"                                                      │                                         "
+"                                                      │ • Kept compatibility.                   "
+"                                                      │                                         "
+"                                                      │ let token = 1;                          "
+"                                                      │                                         "
+"                                                      │ 提示词                                  " Hidden by multi-width symbols: [(57, " "), (59, " "), (61, " ")]
+"                                                      │ Review parser and token handling.       "
+"                                                      │                                         "
+"                                                      │                                         "
+"                                                      │                                         "
+"                                                      │                                         "
+"                                                      │                                         "
+"                                                      │                                         "
+"                                                      │                                         "
+"                                                      │                                         "
+"                                                      │                                         "
+"                                                      │                                         "
+"                                                      │                                         "
+"                                                      │                                         "
+"                                                      │                                         "
+"  ? 帮助 · esc 返回 · ↑/↓ 移动 · enter 打开 · n 新建                                            " Hidden by multi-width symbols: [(5, " "), (7, " "), (16, " "), (18, " "), (27, " "), (29, " "), (40, " "), (42, " "), (49, " "), (51, " ")]

@@ -1,0 +1,21 @@
+---
+source: tui/src/bottom_pane/status_line_setup.rs
+expression: "render_lines(&view,\n100).lines().map(str::trim_end).collect::<Vec<_>>().join(\"\\n\")"
+---
+
+  配 置 状 态 栏
+  选 择 要 在 状 态 栏 中 显 示 的 项 目 。
+
+  输 入 以 搜 索
+
+› [x] 使 用 主 题 颜 色           应 用 当 前  /theme 的 颜 色
+  ───────────────────────
+  [x] hostname              当 前 机 器 的 主 机 名 （ 不 可 用 时 隐 藏 ）
+  [x] current-dir           当 前 工 作 目 录
+  [ ] model                 当 前 模 型 名 称
+  [ ] model-with-reasoning  当 前 模 型 名 称 和 推 理 强 度
+  [ ] reasoning             当 前 推 理 强 度
+  [ ] project-name          项 目 名 称 （ 不 可 用 时 隐 藏 ）
+↓
+  ssh-build-01.example.com · ~/codex-rs
+  space 切 换  · ←/→ 调 整 顺 序  · enter 保 存  · esc 取 消

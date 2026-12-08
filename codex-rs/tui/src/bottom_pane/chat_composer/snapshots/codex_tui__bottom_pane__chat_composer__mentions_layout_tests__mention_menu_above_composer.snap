@@ -1,0 +1,25 @@
+---
+source: tui/src/bottom_pane/chat_composer/mentions_layout_tests.rs
+expression: buffer_text(&buffer)
+---
+  引用
+  文件、目录、插件、技能和任务
+
+   全部结果   仅文件系统   插件
+
+  输入以搜索引用
+
+› Plugin00  Plugin description 00                                           插件
+  Plugin01  Plugin description 01                                           插件
+  Plugin02  Plugin description 02                                           插件
+  Plugin03  Plugin description 03                                           插件
+  Plugin04  Plugin description 04                                           插件
+  Plugin05  Plugin description 05                                           插件
+  Plugin06  Plugin description 06                                           插件
+  Plugin07  Plugin description 07                                           插件
+↓
+  enter/tab 插入 · esc 关闭 · ↑/↓ 选择 · ←/→ 筛选
+
+› @
+
+  MODEL STATUS

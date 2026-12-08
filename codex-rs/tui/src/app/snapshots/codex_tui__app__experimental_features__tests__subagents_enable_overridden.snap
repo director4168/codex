@@ -1,0 +1,5 @@
+---
+source: tui/src/app/experimental_features_tests.rs
+expression: "notice_text(&app).replace(managed.display().to_string().as_str(),\n\"<managed config>\")"
+---
+■ 子智能体设置已保存，但被覆盖：Overridden by legacy managed_config.toml: <managed config>

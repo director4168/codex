@@ -1,0 +1,12 @@
+---
+source: tui/src/chatwidget/tests/permissions.rs
+expression: "render_bottom_popup(&chat, 100)"
+---
+  设置 Codex 智能体沙箱，以保护文件并控制网络访问。了解更多
+  <https://developers.openai.com/codex/windows>
+
+
+› 1. 使用非管理员沙箱（遭受提示词注入时风险更高）
+  2. 退出
+
+  enter 选择 · esc 返回

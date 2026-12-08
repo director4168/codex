@@ -1,0 +1,47 @@
+---
+source: tui/src/pager_overlay/transcript_tests.rs
+expression: snapshots
+---
+--- loading ---
+/ T R A N S C R I P T / / / / / / / / / / / / / / / / / / / / / / / / /
+recent transcript
+
+
+
+
+↑ 正 在 加 载 更 早 的 消 息 …
+
+
+
+--- partial ---
+/ T R A N S C R I P T / / / / / / / / / / / / / / / / / / / / / / / / /
+recent transcript
+
+
+
+
+还 有 更 早 的 消 息 。   ⌃space 选 择
+ ↑/↓ 滚 动  · pgup/pgdn 翻 页  · home/end 跳 转
+ q close · f3 find · esc 浏 览 提 示 词
+
+--- failed ---
+/ T R A N S C R I P T / / / / / / / / / / / / / / / / / / / / / / / / /
+recent transcript
+
+
+
+
+重 试 历 史 ： ⌥</⌃home.
+
+
+
+--- complete ---
+/ T R A N S C R I P T / / / / / / / / / / / / / / / / / / / / / / / / /
+recent transcript
+
+
+
+
+⌃space 选 择
+ ↑/↓ 滚 动  · pgup/pgdn 翻 页  · home/end 跳 转
+ q close · f3 find · esc 浏 览 提 示 词

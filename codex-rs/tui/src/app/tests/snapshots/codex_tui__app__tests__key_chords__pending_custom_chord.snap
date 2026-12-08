@@ -1,0 +1,15 @@
+---
+source: tui/src/app/tests/key_chords.rs
+expression: buffer_text(&panel)
+---
+─ f12 ──────────────────────────────────
+
+  a · 打开智能体控制中心
+  ⌃t · 打开对话记录
+  e · 打开外部编辑器
+  c · 复制回复
+  k · 清屏
+  v · 切换 Vim 模式
+  f · 切换快速模式
+
+  Esc 取消

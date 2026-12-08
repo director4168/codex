@@ -1,0 +1,1 @@
+审批策略（Approval policy）当前为 never。无论出于何种原因，都不要提供 `sandbox_permissions`，否则命令将被拒绝。

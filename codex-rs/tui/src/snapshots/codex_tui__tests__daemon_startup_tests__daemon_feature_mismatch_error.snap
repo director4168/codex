@@ -1,0 +1,6 @@
+---
+source: tui/src/daemon_startup_tests.rs
+expression: error
+---
+无法使用共享后台服务：此会话要求 api_key_model_discovery 为 启用。
+如需不使用后台服务，请在相同命令中添加 --no-daemon 后重新运行（包括 resume 或 fork 及其参数）。

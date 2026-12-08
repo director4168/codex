@@ -1,0 +1,13 @@
+---
+source: tui/src/chatwidget/tests/reasoning_status_tests.rs
+expression: headers
+---
+[
+    "工作中",
+    "Researching backend freshness",
+    "Researching backend freshness",
+    "Researching backend freshness",
+    "Researching backend freshness",
+    "No summary heading is available.",
+    "Preparing evidence report",
+]

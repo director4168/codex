@@ -1,0 +1,12 @@
+---
+source: tui/src/chatwidget/usage_notice_tests.rs
+expression: "lines.join(\"\\n\")"
+---
+138 columns: ⚠ 每周限额：仅剩 2% · 9月21日 12:00 PM 重置 · /status
+137 columns: ⚠ 每周限额：仅剩 2% · 9月21日 12:00 PM 重置 · /status
+76 columns: ⚠ 每周限额：仅剩 2% · /status
+75 columns: ⚠ 每周限额：仅剩 2% · /status
+56 columns: ⚠ 每周限额：仅剩 2%
+55 columns: ⚠ 每周限额：仅剩 2%
+16 columns: ⚠ 每周剩余 2%
+15 columns: ⚠ 每周剩余 2%

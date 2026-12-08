@@ -1,0 +1,28 @@
+---
+source: tui/src/app/agents_overview_tests.rs
+expression: "render_bottom_popup(&app.chat_widget,\n96).replace(&format!(\"{project}  2\"),\n&normalized_group).replace(&project, \"/tmp/project\")"
+---
+  智能体控制中心  分组：项目  g
+   全部 2   需要你处理 1   工作中 0   就绪 0   不活跃 1                          tab/⇧tab 筛选
+  ────────────────────────────────────────────────────────────────────────────────────────────
+      任务                                            │ 任务详情
+  /tmp/project  2                                     │
+  › ● Repair authentication                           │ Repair authentication
+      需要输入                                        │ ● 需要输入
+    ○ Investigate parser                              │
+      不活跃                                          │ 模型：未知
+                                                      │ 推理：未知
+                                                      │
+                                                      │ 项目
+                                                      │ /tmp/project
+                                                      │
+                                                      │ 智能体：Check dependencies
+                                                      │ Which dependency version should I use?
+                                                      │ 打开任务以查看。
+                                                      │ 等待审批。
+                                                      │ 等待你的回复。
+                                                      │
+                                                      │ 提示词
+                                                      │ Repair authentication
+                                                      │
+  ? 帮助 · esc 返回 · ↑/↓ 移动 · enter 打开 · n 新建

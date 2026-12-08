@@ -1,0 +1,12 @@
+---
+source: tui/src/chatwidget/tests/popups_and_settings.rs
+expression: popup
+---
+  插件
+  正在加载可用插件…
+  插件市场列表准备好后将自动更新。
+
+
+›    正在加载插件…  插件市场列表准备好后将自动更新
+
+  enter 选择 · esc 返回

@@ -1,0 +1,5 @@
+---
+source: tui/src/history_cell/tests.rs
+expression: "render_lines(&cell.transcript_lines(100)).join(\"\\n\")"
+---
+⚠ 后台 Codex 服务运行版本 v0.152.1，早于你的 Codex CLI v0.153.0。

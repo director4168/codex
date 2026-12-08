@@ -1,0 +1,11 @@
+---
+source: tui/src/onboarding/gcp_tests.rs
+expression: terminal.backend().to_string()
+---
+  使用 ChatGPT 登录，通过付费套餐使用 Codex
+  或连接 API 密钥，按用量计费
+
+> 1. 使用 ChatGPT 登录
+  2. 使用设备码登录
+  3.   使用其他方式登录
+  按 enter 继续

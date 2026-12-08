@@ -1,0 +1,9 @@
+---
+source: tui/src/chatwidget/tests/slash_commands.rs
+expression: rendered
+---
+› /fast  2.5 倍速度，3 倍用量
+
+› /fast
+
+  GPT-5.5 默认 · /tmp/project

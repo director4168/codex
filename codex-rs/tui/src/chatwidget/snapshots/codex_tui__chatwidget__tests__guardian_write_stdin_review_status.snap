@@ -1,0 +1,12 @@
+---
+source: tui/src/chatwidget/tests/guardian.rs
+expression: "normalize_snapshot_paths(render_bottom_popup(&chat, 80))"
+---
+• 正在审查审批请求 （0s • esc 中断）
+  └ 向终端 42 发送输入："confirm\n"
+
+
+› 让 Codex 帮你完成任务
+
+  GPT-5.6-Sol 默认 · /tmp/project
+  ? 查看快捷键

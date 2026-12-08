@@ -1,0 +1,14 @@
+---
+source: tui/src/oss_selection_tests.rs
+expression: terminal.backend()
+---
+
+  选择开源模型提供商
+  为此会话选择本地 AI 服务。
+
+  1. LM Studio · ● 运行中
+› 2. Ollama · ● 运行中                                                          
+
+  本地 Ollama 服务（Responses API，默认端口 11434）
+
+  ↑/↓ 选择 · enter 确认 · esc LM Studio · ⌃c 退出

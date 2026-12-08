@@ -1,0 +1,13 @@
+---
+source: tui/src/chatwidget/tests/usage.rs
+expression: "render_bottom_popup(&chat, 44)"
+---
+  用量限额重置
+  2 次用量限额重置机会可用。
+
+
+› 1. 完全重置  于 9:39 AM（18 Jun 2026）过期
+  2. 完全重置  不会过期
+  3. 取消
+
+  enter 选择 · esc 返回

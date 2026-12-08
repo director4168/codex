@@ -1,0 +1,13 @@
+---
+source: tui/src/chatwidget/tests/popups_and_settings.rs
+expression: confirmation
+---
+                插件
+› 让 Codex 帮你 移除 Repo Marketplace 插件市场？
+                这将从 Codex 中移除已配置的插件市场。
+  GPT-5.6-Sol
+
+              › 1. 移除插件市场  从可用插件列表中移除此市场
+                2. 返回插件列表  保留此插件市场
+
+                enter 选择 · esc 关闭

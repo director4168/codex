@@ -1,0 +1,10 @@
+---
+source: tui/src/history_cell/search_tests.rs
+expression: rendered
+---
+• 已打开 https://example.com/docs
+• 已打开页面
+• 已搜索 在 https://example.com/docs 中查找 'needle'
+• 已搜索 'needle'
+• 已搜索页面 https://example.com/docs
+• 已搜索页面

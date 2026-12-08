@@ -1,0 +1,9 @@
+---
+source: tui/src/app/thread_goal_actions.rs
+expression: terminal.backend()
+---
+
+
+■ 目标需要已保存的会话。此会话为临时会话。
+运行 `codex` 开始可保存的会话，或运行 `codex resume` / `/resume` 重新打
+开会话。

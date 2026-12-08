@@ -1,0 +1,12 @@
+---
+source: tui/src/chatwidget/tests/status_and_layout.rs
+expression: "normalize_snapshot_paths(format!(\"{}\\n{}\",\nlines_to_single_string(cells.last().unwrap()),\nrender_bottom_popup(&chat, 80)))"
+---
+ⓘ 无法显示此内容
+  Daybreak 当前已关闭。如果你在从事经授权的安全工作，请开启后重试请求。
+  了解更多: https://help.openai.com/en/articles/20001326
+
+› 正在查看子智能体，无法直接输入
+
+  GPT-6.2-Sol 默认 · /tmp/project
+  ? 查看快捷键

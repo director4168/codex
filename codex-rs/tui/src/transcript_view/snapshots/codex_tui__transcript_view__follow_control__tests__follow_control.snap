@@ -1,0 +1,61 @@
+---
+source: tui/src/transcript_view/follow_control_tests.rs
+expression: "snapshots.join(\"\\n\\n\")"
+---
+paused
+Buffer {
+    area: Rect { x: 0, y: 0, width: 80, height: 4 },
+    content: [
+        "one                                                                             ",
+        "two                                                                             ",
+        "three                                                                           ",
+        "                                ↓ 返回底部 · esc                                ", // hidden by multi-width symbols: [(35, " "), (37, " "), (39, " "), (41, " ")]
+    ],
+    styles: [
+        x: 0, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+    ]
+}
+
+activity at 80
+Buffer {
+    area: Rect { x: 0, y: 0, width: 80, height: 4 },
+    content: [
+        "one                                                                             ",
+        "two                                                                             ",
+        "three                                                                           ",
+        "                           新活动 · ↓ 返回底部 · esc                            ", // hidden by multi-width symbols: [(28, " "), (30, " "), (32, " "), (39, " "), (41, " "), (43, " "), (45, " ")]
+    ],
+    styles: [
+        x: 0, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+    ]
+}
+
+hover
+Buffer {
+    area: Rect { x: 0, y: 0, width: 80, height: 4 },
+    content: [
+        "one                                                                             ",
+        "two                                                                             ",
+        "three                                                                           ",
+        "                           新活动 · ↓ 返回底部 · esc                            ", // hidden by multi-width symbols: [(28, " "), (30, " "), (32, " "), (39, " "), (41, " "), (43, " "), (45, " ")]
+    ],
+    styles: [
+        x: 0, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 26, y: 3, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD | REVERSED,
+        x: 53, y: 3, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+    ]
+}
+
+activity at 20
+Buffer {
+    area: Rect { x: 0, y: 0, width: 20, height: 4 },
+    content: [
+        "one                 ",
+        "two                 ",
+        "three               ",
+        "  新活动 · ↓ 底部   ", // hidden by multi-width symbols: [(3, " "), (5, " "), (7, " "), (14, " "), (16, " ")]
+    ],
+    styles: [
+        x: 0, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+    ]
+}

@@ -1,0 +1,11 @@
+---
+source: tui/src/app/agents_overview_tests.rs
+expression: "render_bottom_popup(&app.chat_widget, 80)"
+---
+  无法完成操作
+  请先关闭旁支对话，再为其他任务创建分支。
+
+
+› 1. 返回控制中心
+
+  enter 选择 · esc 返回

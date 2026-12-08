@@ -1,0 +1,13 @@
+---
+source: tui/src/chatwidget/tests/goal_menu.rs
+expression: "render_bottom_popup(&chat, 100)"
+---
+                恢复已暂停的目标？
+› 让 Codex 帮你 目标：Keep improving the bare goal command until it feels calm and
+                useful.
+  GPT-5.6-Sol
+
+              › 1. 恢复目标  将其标记为进行中，空闲时继续
+                2. 保持暂停  保持暂停；稍后使用 /goal resume 恢复
+
+                enter 选择 · esc 返回

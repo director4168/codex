@@ -1,0 +1,22 @@
+---
+source: tui/src/config_panel/config_panel_tests.rs
+expression: "render(&panel, 50)"
+---
+
+  配置
+  Failed to save status line settings:
+  permission denied while writing config.toml
+
+   外观   通知   输入   会话   文本选择
+
+› 主题           自动 ›
+  视觉效果       配置 ›
+  提示           [ ] 关闭
+  状态栏颜色     [ ] 关闭
+  状态栏显示     配置 ›
+  终端标题显示   配置 ›
+
+  选择语法配色并实时预览
+
+  left/right 分组 · / 搜索 · enter 打开 · esc 清空
+  搜索/关闭

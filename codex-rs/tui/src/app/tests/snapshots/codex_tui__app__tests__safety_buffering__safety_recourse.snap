@@ -1,0 +1,18 @@
+---
+source: tui/src/app/tests/safety_buffering.rs
+expression: "format!(\"{loading}\\n\\n{notice}\")"
+---
+• 我无法协助处理此请求。正在准备替代建议… （0s • esc 中断）
+
+
+› Keep this unsent draft
+
+  gpt-5.1 默认 · /tmp/project
+  tab 将消息加入队列
+
+ⓘ 无法显示此内容
+  当请求可能促成超出授权范围的账户或系统访问时，我们会格外谨慎。你可以请 Codex
+  概述账户安全和恢复方法。 如果你在从事经授权的安全工作，可以申请 Daybreak 以
+  获得更广泛的访问权限。
+  了解更多: https://help.openai.com/en/articles/20001326
+  申请 Daybreak: https://chatgpt.com/admin/status-and-access

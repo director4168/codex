@@ -1,0 +1,14 @@
+---
+source: tui/src/chatwidget/tests/status_and_layout.rs
+expression: "render_bottom_popup(&chat, 80)"
+---
+  你可以选择改写后的请求，在保留先前上下文的新对话中继续：
+
+
+› 1. Overview
+  2. Recovery
+  3. Prevention
+  4. 启用 Daybreak
+  5. 提供反馈
+
+  enter 选择 · esc 返回

@@ -1,0 +1,10 @@
+---
+source: tui/src/chatwidget/tests/side.rs
+expression: normalized_backend_snapshot(terminal.backend())
+---
+"                                                                                "
+"                                                                                "
+"› 继续提问                                                                      " Hidden by multi-width symbols: [(3, " "), (5, " "), (7, " "), (9, " ")]
+"                                                                                "
+"  GPT-5.6-Sol 默认 · /tmp/project                                               " Hidden by multi-width symbols: [(15, " "), (17, " ")]
+"  ? 查看快捷键 · 旁支 来自主会话 · 主会话需要输入 · ctrl+/ 切换 · ctrl+c 关闭   " Hidden by multi-width symbols: [(5, " "), (7, " "), (9, " "), (11, " "), (13, " "), (18, " "), (20, " "), (23, " "), (25, " "), (27, " "), (29, " "), (31, " "), (36, " "), (38, " "), (40, " "), (42, " "), (44, " "), (46, " "), (48, " "), (60, " "), (62, " "), (74, " "), (76, " ")]

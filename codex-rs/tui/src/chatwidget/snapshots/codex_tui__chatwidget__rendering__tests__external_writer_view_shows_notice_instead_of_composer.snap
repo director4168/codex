@@ -1,0 +1,11 @@
+---
+source: tui/src/chatwidget/rendering_tests.rs
+expression: "rows.iter().map(|row| row.trim_end()).collect::<Vec<_>>().join(\"\\n\")"
+---
+
+
+  🔒   此 对 话 已 在 另 一 个 应 用 中 打 开                     r 重 试
+      在 另 一 处 关 闭 后 按  R， 即 可 在 此 继 续 。
+
+   r 重 试    f 创 建 分 支    ←/esc 控 制 中 心    ⌃c/q 退 出    ⌃t 对
+  话 记 录

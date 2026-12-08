@@ -1,0 +1,28 @@
+---
+source: tui/src/app/tests/patch_approval_tests.rs
+expression: normalize_snapshot_paths(expanded)
+---
+• 已编辑 3 files (+5 -2)
+  └ a-added.txt (+4 -0)
+    1 +alpha
+    2 +beta
+    3 +gamma
+    4 +delta
+
+  └ m-updated.txt (+1 -1)
+    1 -old
+
+
+  是否进行以下修改？
+
+  说明： 应用建议的文件修改
+  目标：/tmp/project/a-added.txt
+  目标：/tmp/project/m-updated.txt
+  目标：/tmp/project/z-deleted.txt
+
+
+› 1. 是，继续 (y)
+  2. 是，并且不再询问这些文件 (a)
+  3. 否，并告诉 Codex 如何调整 (esc)
+
+  按 enter 确认 或 esc 取消

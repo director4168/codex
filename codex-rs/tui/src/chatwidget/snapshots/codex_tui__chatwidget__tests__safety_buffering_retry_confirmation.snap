@@ -1,0 +1,15 @@
+---
+source: tui/src/chatwidget/tests/app_server.rs
+expression: "render_bottom_popup(&chat, 80)"
+---
+• 工  停止本次尝试并重试？
+  └                                                                          求
+      这将停止当前尝试，并在新会话中重试。已进行的文件修改或其他操作会保
+      留。
+
+› 让  你的消息将使用 Faster Model 重新发送，该模型处理复杂任务的能力可能较
+      弱。
+  gp
+
+    › 1. 继续等待
+      2. 停止并重试

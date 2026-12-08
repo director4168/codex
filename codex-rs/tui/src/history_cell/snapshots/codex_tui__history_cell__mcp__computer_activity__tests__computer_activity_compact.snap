@@ -1,0 +1,8 @@
+---
+source: tui/src/history_cell/computer_activity_tests.rs
+expression: "cell.compact_hyperlink_lines(24).iter().map(|line|\nline.line.to_string()).collect::<Vec<_>>().join(\"\\n\")"
+---
+• 已操作计算机 · 5 次操
+  作 · 1 次失败
+  ├ 失败：No browser is…
+  └ 已截取屏幕 · Captur…

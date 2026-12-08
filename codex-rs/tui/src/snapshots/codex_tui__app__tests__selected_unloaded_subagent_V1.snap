@@ -1,0 +1,8 @@
+---
+source: tui/src/app/tests.rs
+expression: "normalize_snapshot_paths(render_bottom_popup(&app.chat_widget, 80))"
+---
+› 让 Codex 帮你完成任务
+
+  GPT-6.2-Sol 默认 · /tmp/project · child-0 [worker]
+  ← 打开智能体 · ? 查看快捷键

@@ -1,0 +1,56 @@
+---
+source: tui/src/chatwidget/realtime/recording_controls_tests.rs
+expression: "states.join(\"\\n\\n\")"
+---
+connecting:
+ 语音 ◌ 正在连接                                                    /voice stop
+
+› 让 Codex 帮你完成任务
+
+  status line stays visible
+  ? 查看快捷键
+
+listening:
+ 语音 ● 正在聆听                                      f9 静音       /voice stop
+   麦克风 ▁▁▁▁▁▁  codex ▁▁▁▁▁▁
+
+› 让 Codex 帮你完成任务
+
+  status line stays visible
+  ? 查看快捷键
+
+speaking:
+ 语音 ● 正在说话                                      f9 静音       /voice stop
+   麦克风 ▁▁▇▇▇▇  codex ▁▁████
+
+› 让 Codex 帮你完成任务
+
+  status line stays visible
+  ? 查看快捷键
+
+muted:
+ 语音 ◌ 已静音                                        f9 取消静音   /voice stop
+   麦克风 ▁▁▁▁▁▁  codex ▁▁▇▇▇▇
+
+› 让 Codex 帮你完成任务
+
+  status line stays visible
+  ? 查看快捷键
+
+transcript:
+ 语音 ● 正在说话                                      f9 静音       /voice stop
+   麦克风 ▁▁▄▄▄▄  codex ▁▁▄▄▄▄
+
+› 让 Codex 帮你完成任务
+
+  status line stays visible
+  ? 查看快捷键
+
+interrupted:
+ 语音 ● 已听到                                        f9 静音       /voice stop
+   麦克风 ▁▁▄▄▄▄  codex ▁▁▄▄▄▄
+
+› 让 Codex 帮你完成任务
+
+  status line stays visible
+  ? 查看快捷键

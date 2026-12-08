@@ -1,0 +1,34 @@
+---
+source: tui/src/thread_transcript/tools_tests.rs
+expression: rendered
+---
+Command: compact
+• 已运行 cargo check
+  └ output line 1
+    output line 2
+    output line 3
+    +9 行 (⌃t 查看对话记录)
+
+Command: detailed
+$ cargo check
+output line 1
+output line 2
+output line 3
+output line 4
+output line 5
+output line 6
+output line 7
+output line 8
+output line 9
+output line 10
+output line 11
+output line 12
+✓ • 0ms
+
+MCP: compact
+• 已调用 example.js({"title":"Inspect page mcp","code":"await cua.getState()"})
+  └ Full result for mcp
+
+MCP: detailed
+• 已调用 example.js({"title":"Inspect page mcp","code":"await cua.getState()"})
+  └ Full result for mcp

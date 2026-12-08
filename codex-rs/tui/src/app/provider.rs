@@ -1,0 +1,419 @@
+//! Browse and edit the connected server's providers and choose a default for new chats.
+
+use super::App;
+use crate::app_event::AppEvent;
+use crate::app_server_session::AppServerSession;
+use crate::backend_id::BackendId;
+use crate::bottom_pane::SelectionItem;
+use crate::bottom_pane::SelectionSecondaryAction;
+use crate::bottom_pane::SelectionViewParams;
+use crate::key_hint;
+use crate::keymap::ListAction;
+use crate::keymap::ListKeymap;
+use crate::pager_overlay::Overlay;
+use crate::pager_overlay::PagerAction;
+use crate::pager_overlay::StaticOverlay;
+use crate::tui::Tui;
+use codex_app_server_protocol::ModelProviderListResponse;
+use codex_app_server_protocol::ModelProviderSummary;
+use codex_app_server_protocol::ProviderSettings;
+use crossterm::event::KeyCode;
+use ratatui::style::Stylize;
+use ratatui::text::Line;
+use std::sync::Arc;
+use tokio::sync::watch;
+
+mod editor;
+pub(crate) use editor::Draft;
+pub(crate) use editor::ProviderForm;
+mod fields;
+pub(crate) mod rpc;
+mod write;
+use fields::Field;
+use fields::provider_fields;
+
+const LOADING_VIEW: &str = "model_provider_loading";
+pub(super) const LIST_VIEW: &str = "model_provider_list";
+pub(crate) const CREATE_CUSTOM_PROVIDER: &str = "创建自定义提供商或网关";
+
+#[derive(Debug)]
+pub(crate) enum Event {
+    Load {
+        dismissed: watch::Receiver<()>,
+        notice: Option<String>,
+    },
+    Loaded {
+        backend: BackendId,
+        dismissed: watch::Receiver<()>,
+        result: Result<ModelProviderListResponse, String>,
+        notice: Option<String>,
+    },
+    Details {
+        catalog: Arc<Catalog>,
+        index: usize,
+        dismissed: watch::Receiver<()>,
+    },
+    Edit {
+        catalog: Arc<Catalog>,
+        index: Option<usize>,
+        dismissed: watch::Receiver<()>,
+    },
+    Write {
+        backend: BackendId,
+        dismissed: watch::Receiver<()>,
+        write: write::Write,
+    },
+    Written(write::Completion),
+}
+
+#[derive(Debug)]
+pub(crate) struct Catalog {
+    backend: BackendId,
+    page: ModelProviderListResponse,
+}
+
+fn back() -> SelectionItem {
+    SelectionItem {
+        name: "返回".into(),
+        dismiss_on_select: true,
+        ..Default::default()
+    }
+}
+
+pub(crate) fn load_error(title: &str, error: String) -> SelectionViewParams {
+    SelectionViewParams {
+        title: Some(title.into()),
+        subtitle: Some(error),
+        items: vec![back()],
+        allow_input_when_disconnected: true,
+        ..Default::default()
+    }
+}
+
+pub(crate) fn loading() -> (SelectionViewParams, Event) {
+    loading_with_notice(/*notice*/ None)
+}
+
+fn loading_with_notice(notice: Option<String>) -> (SelectionViewParams, Event) {
+    let (view, dismissed) = progress(LOADING_VIEW, "正在加载模型提供商…");
+    (view, Event::Load { dismissed, notice })
+}
+
+fn progress(id: &'static str, title: &str) -> (SelectionViewParams, watch::Receiver<()>) {
+    // Destroying a popup invalidates its own request, even if another popup has the same ID.
+    let (dismiss, dismissed) = watch::channel(());
+    let view = SelectionViewParams {
+        view_id: Some(id),
+        title: Some(title.into()),
+        items: vec![back()],
+        allow_input_when_disconnected: true,
+        on_cancel: Some(Box::new(move |_| {
+            dismiss.send_replace(());
+        })),
+        ..Default::default()
+    };
+    (view, dismissed)
+}
+
+pub(super) fn handle(app: &mut App, tui: &mut Tui, server: &AppServerSession, event: Event) {
+    let backend = server.backend_id();
+    match event {
+        Event::Load {
+            mut dismissed,
+            notice,
+        } => {
+            let tx = app.app_event_tx.clone();
+            let handle = server.request_handle();
+            let offline = app.reconnect.offline;
+            tokio::spawn(async move {
+                let result = if offline {
+                    Err("请重新连接应用服务以浏览模型提供商。".into())
+                } else {
+                    tokio::select! {
+                        _ = dismissed.changed() => return,
+                        result = rpc::list_providers(&handle) => result,
+                    }
+                };
+                tx.send(AppEvent::Provider(Event::Loaded {
+                    backend,
+                    dismissed,
+                    result,
+                    notice,
+                }));
+            });
+        }
+        Event::Loaded {
+            backend: origin,
+            dismissed,
+            result,
+            notice,
+        } => {
+            if origin != backend || !matches!(dismissed.has_changed(), Ok(false)) {
+                return;
+            }
+            let chat = &mut app.thread_views.current_mut().chat_widget;
+            let view = match result {
+                Ok(page) => list(
+                    chat.thread_id()
+                        .map(|_| chat.config_ref().model_provider_id.as_str()),
+                    Arc::new(Catalog { backend, page }),
+                    server.client_provider_override_for_new_chats(&app.config),
+                    &app.keymap.list,
+                    notice,
+                ),
+                Err(error) => load_error("模型提供商", error),
+            };
+            chat.replace_selection_view_if_present(LOADING_VIEW, view);
+        }
+        Event::Details {
+            catalog,
+            index,
+            dismissed,
+        } => {
+            if catalog.backend == backend
+                && matches!(dismissed.has_changed(), Ok(false))
+                && app.overlay.is_none()
+                && app.chat_widget.active_view_is(LIST_VIEW)
+            {
+                let provider = &catalog.page.data[index];
+                let mut pager = StaticOverlay::with_title(
+                    details(provider),
+                    "模型提供商详情".into(),
+                    app.keymap.pager.clone(),
+                );
+                if provider.can_edit && !matches!(provider.settings, ProviderSettings::OpenAi) {
+                    let tx = app.app_event_tx.clone();
+                    pager.action = Some(PagerAction {
+                        key: key_hint::plain(KeyCode::Enter),
+                        label: "编辑配置",
+                        run: Box::new(move || {
+                            tx.send(AppEvent::Provider(Event::Edit {
+                                catalog,
+                                index: Some(index),
+                                dismissed,
+                            }));
+                        }),
+                    });
+                }
+                let _ = tui.enter_alt_screen();
+                app.overlay = Some(Overlay::Static(pager));
+                tui.frame_requester().schedule_frame();
+            }
+        }
+        Event::Edit {
+            catalog,
+            index,
+            dismissed,
+        } => {
+            if backend == catalog.backend
+                && matches!(dismissed.has_changed(), Ok(false))
+                && app.overlay.is_none()
+                && app.chat_widget.active_view_is(LIST_VIEW)
+            {
+                let draft = editor::Draft::new(
+                    index.map(|i| catalog.page.data[i].clone()),
+                    &catalog.page.data,
+                );
+                let view = edit_view(app, backend, draft, /*error*/ None);
+                app.chat_widget.show_bottom_pane_view(view);
+            }
+        }
+        Event::Write {
+            backend,
+            dismissed,
+            write,
+        } => {
+            if backend == server.backend_id() && matches!(dismissed.has_changed(), Ok(false)) {
+                write.start(app, server);
+            }
+        }
+        Event::Written(completion) => completion.finish(app, backend),
+    }
+}
+
+/// Refresh a list opened before the first chat acquired a server-side provider.
+pub(crate) fn refresh_list_if_present(chat: &mut crate::chatwidget::ChatWidget) -> Option<Event> {
+    if chat.no_modal_or_popup_active() {
+        return None;
+    }
+    let (view, event) = loading();
+    chat.replace_selection_view_if_present(LIST_VIEW, view)
+        .then_some(event)
+}
+
+pub(crate) fn provider_item(provider: &ModelProviderSummary, default_id: &str) -> SelectionItem {
+    let is_default = provider.id == default_id;
+    SelectionItem {
+        name: provider.name.clone(),
+        name_prefix_spans: vec![if is_default {
+            "● ".green()
+        } else {
+            "○ ".dim()
+        }],
+        description: Some(provider.id.clone()),
+        ..Default::default()
+    }
+}
+
+fn list(
+    current: Option<&str>,
+    catalog: Arc<Catalog>,
+    client_override: Option<String>,
+    keymap: &ListKeymap,
+    notice: Option<String>,
+) -> SelectionViewParams {
+    let current_label = current.unwrap_or("无活动对话");
+    let page = &catalog.page;
+    let can_select = page.can_change_default && client_override.is_none();
+    let default_label = if client_override.is_some() {
+        "服务器默认"
+    } else {
+        "新对话默认值"
+    };
+    let note = match client_override {
+        Some(id) => format!("此客户端的启动设置为新对话选择了 {id}。"),
+        None if !page.can_change_default => "服务器配置固定了默认提供商。".into(),
+        None => "使用 /new 通过所选提供商开始对话。".into(),
+    };
+    let (dismiss, dismissed) = watch::channel(());
+    let mut items: Vec<_> = page
+        .data
+        .iter()
+        .enumerate()
+        .map(|(index, provider)| {
+            let is_default = provider.id == page.default_provider_id;
+            let secondary_action = (can_select && !is_default).then(|| {
+                let backend = catalog.backend;
+                let id = provider.id.clone();
+                let name = provider.name.clone();
+                let dismissed = dismissed.clone();
+                SelectionSecondaryAction {
+                    key: key_hint::plain(KeyCode::Char(' ')),
+                    footer_hint: provider_hint(keymap, /*select*/ true),
+                    action: Box::new(move |tx| {
+                        tx.send(AppEvent::Provider(Event::Write {
+                            backend,
+                            dismissed: dismissed.clone(),
+                            write: write::Write::Default {
+                                id: id.clone(),
+                                name: name.clone(),
+                            },
+                        }))
+                    }),
+                }
+            });
+            let catalog = Arc::clone(&catalog);
+            let dismissed = dismissed.clone();
+            SelectionItem {
+                is_current: current == Some(provider.id.as_str()),
+                secondary_action,
+                actions: vec![Box::new(move |tx| {
+                    tx.send(AppEvent::Provider(Event::Details {
+                        catalog: Arc::clone(&catalog),
+                        index,
+                        dismissed: dismissed.clone(),
+                    }));
+                })],
+                ..provider_item(provider, &page.default_provider_id)
+            }
+        })
+        .collect();
+    items.push(SelectionItem {
+        name: CREATE_CUSTOM_PROVIDER.into(),
+        footer_hint: Some(crate::bottom_pane::popup_consts::picker_hint_line_for_keymap(keymap)),
+        actions: vec![Box::new({
+            let catalog = Arc::clone(&catalog);
+            move |tx| {
+                tx.send(AppEvent::Provider(Event::Edit {
+                    catalog: Arc::clone(&catalog),
+                    index: None,
+                    dismissed: dismissed.clone(),
+                }));
+            }
+        })],
+        ..Default::default()
+    });
+    SelectionViewParams {
+        view_id: Some(LIST_VIEW),
+        title: Some("模型提供商".into()),
+        subtitle: Some(format!(
+            "当前对话：{current_label} · {default_label}：{}",
+            page.default_provider_id
+        )),
+        footer_note: Some(notice.unwrap_or(note).into()),
+        footer_hint: Some(provider_hint(keymap, /*select*/ false)),
+        items,
+        on_cancel: Some(Box::new(move |_| {
+            dismiss.send_replace(());
+        })),
+        allow_input_when_disconnected: true,
+        ..Default::default()
+    }
+}
+
+fn edit_view(
+    app: &App,
+    backend: BackendId,
+    draft: editor::Draft,
+    error: Option<String>,
+) -> Box<dyn crate::bottom_pane::BottomPaneView> {
+    let tx = app.app_event_tx.clone();
+    let (owner, _) = watch::channel(());
+    editor::view(app, draft, error, move |draft, params| {
+        tx.send(AppEvent::Provider(Event::Write {
+            backend,
+            dismissed: owner.subscribe(),
+            write: write::Write::Settings(Box::new((draft, params))),
+        }));
+    })
+}
+
+fn provider_hint(keymap: &ListKeymap, select: bool) -> Line<'static> {
+    let keys = [
+        (keymap.primary_hint(ListAction::Accept), " 详情"),
+        (
+            select.then(|| key_hint::plain(KeyCode::Char(' ')).into()),
+            " 设为默认",
+        ),
+        (keymap.primary_hint(ListAction::Cancel), " 返回"),
+    ];
+    let mut hints = Vec::new();
+    for (key, label) in keys {
+        if let Some(key) = key {
+            if !hints.is_empty() {
+                hints.push(" · ".dim());
+            }
+            hints.extend(key.spans());
+            hints.push(label.dim());
+        }
+    }
+    hints.into()
+}
+
+fn details(provider: &ModelProviderSummary) -> Vec<Line<'static>> {
+    let mut lines = vec![Line::from(provider.name.clone().bold()), Line::default()];
+    let mut field = |label: &str, value: &str| {
+        lines.push(Line::from(vec![
+            format!("{label}  ").bold(),
+            value.to_owned().into(),
+        ]));
+    };
+    field("提供商 ID", &provider.id);
+    if matches!(provider.settings, ProviderSettings::OpenAi) {
+        field("类型", "内置 OpenAI 提供商");
+    }
+    for (kind, value) in provider_fields(provider) {
+        let absent = match kind {
+            Field::Url | Field::ManagedUrl => "未报告",
+            Field::ExternalAuth => "外部管理",
+            Field::Variable => "无",
+            _ => "未设置",
+        };
+        field(kind.label(), value.unwrap_or(absent));
+    }
+    lines
+}
+
+#[cfg(test)]
+#[path = "provider_tests.rs"]
+mod tests;

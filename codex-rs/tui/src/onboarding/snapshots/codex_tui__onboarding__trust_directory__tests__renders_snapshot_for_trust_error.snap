@@ -1,0 +1,21 @@
+---
+source: tui/src/onboarding/trust_directory.rs
+expression: terminal.backend()
+---
+
+  文件夹访问权限
+  /workspace/project                                                
+
+  信任此文件夹？Codex
+  可根据你的权限设置读取、编辑和运行此处的文件。文件夹设置可以自动运
+  行代码，即使模型未发起请求。仅在信任这些文件时继续。你的信任选择将
+  被保存。
+
+› 1. 信任并继续                                                       
+  2. 退出
+
+  Failed to set trust for /workspace/project: config/batchWrite     
+  failed in TUI: Invalid configuration: features.fast_mode=true is  
+  not supported; allowed set [fast_mode=false]                      
+
+  enter 继续 · esc 退出

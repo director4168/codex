@@ -1,0 +1,11 @@
+---
+source: tui/src/history_cell/tests.rs
+expression: rendered
+---
+ⓘ 无法显示此内容
+  Daybreak 当前已关闭。如果你在从事经授权的安全工作，请开启后重试请求。
+  了解更多: https://help.openai.com/en/articles/20001326
+
+ⓘ 无法显示此内容
+  即使开启 Daybreak，某些网络安全请求仍受限制。
+  了解更多: https://help.openai.com/en/articles/20001326

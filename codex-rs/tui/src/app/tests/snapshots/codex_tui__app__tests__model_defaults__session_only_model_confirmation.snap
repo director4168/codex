@@ -1,0 +1,12 @@
+---
+source: tui/src/app/tests/model_defaults_tests.rs
+expression: "messages.join(\"\\n\")"
+---
+• 模型已更改为 gpt-5.6-terra 高 标准，仅限此会话
+■ 意外参数 'fast'。请使用 '--reasoning=<level>' 或 '--speed=<tier>'。
+■ 未知命令设置 `--speeed`。
+■ gpt-5.6-terra 不支持推理强度 'invalid'。可用值：low, medium, high, xhigh, max, ultra。
+■ 命令设置 `--speed` 需要一个值。
+■ 命令设置 `--reasoning` 需要一个值。
+■ 命令设置 `--reasoning` 需要一个值。
+■ 命令设置 `--speed` 被重复提供。

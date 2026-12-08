@@ -1,0 +1,20 @@
+---
+source: tui/src/chatwidget/tests/status_and_layout.rs
+expression: "format!(\"before interrupt:\\n{before_interrupt}\\nafter interrupt:\\n{}\",\nhook_status_frame(&chat, 80))"
+---
+before interrupt:
+"                                                                                "
+"• 工作中 （0s • esc 中断） · checking command policy                            " Hidden by multi-width symbols: [(3, " "), (5, " "), (7, " "), (10, " "), (21, " "), (23, " "), (25, " ")]
+"                                                                                "
+"                                                                                "
+"› 让 Codex 帮你完成任务                                                         " Hidden by multi-width symbols: [(3, " "), (12, " "), (14, " "), (16, " "), (18, " "), (20, " "), (22, " ")]
+"                                                                                "
+"  GPT-5.6-Sol 默认 · /tmp/project                                               " Hidden by multi-width symbols: [(15, " "), (17, " ")]
+"  ? 查看快捷键                                                                  " Hidden by multi-width symbols: [(5, " "), (7, " "), (9, " "), (11, " "), (13, " ")]
+after interrupt:
+"                                                                                "
+"                                                                                "
+"› 让 Codex 帮你完成任务                                                         " Hidden by multi-width symbols: [(3, " "), (12, " "), (14, " "), (16, " "), (18, " "), (20, " "), (22, " ")]
+"                                                                                "
+"  GPT-5.6-Sol 默认 · /tmp/project                                               " Hidden by multi-width symbols: [(15, " "), (17, " ")]
+"  ? 查看快捷键                                                                  " Hidden by multi-width symbols: [(5, " "), (7, " "), (9, " "), (11, " "), (13, " ")]

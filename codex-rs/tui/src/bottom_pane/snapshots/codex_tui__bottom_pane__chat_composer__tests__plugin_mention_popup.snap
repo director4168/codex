@@ -1,0 +1,13 @@
+---
+source: tui/src/bottom_pane/chat_composer.rs
+expression: terminal.backend()
+---
+"                                                                                                    "
+"› Sample Plugin  [插件] Plugin that includes the Figma MCP server and Skills for common workflows   " Hidden by multi-width symbols: [(19, " "), (21, " ")]
+"                                                                                                    "
+"  enter 插入 · esc 关闭                                                                             " Hidden by multi-width symbols: [(9, " "), (11, " "), (20, " "), (22, " ")]
+"                                                                                                    "
+"› $sa                                                                                               "
+"                                                                                                    "
+"                                                                                                    "
+"                                                                                   上下文剩余 100%  " Hidden by multi-width symbols: [(84, " "), (86, " "), (88, " "), (90, " "), (92, " ")]

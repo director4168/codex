@@ -1,0 +1,23 @@
+---
+source: tui/src/bottom_pane/hooks_browser_view.rs
+expression: "render_lines(&view, 112)"
+---
+                                                                                                                
+  钩子                                                                                                          
+  来自配置和已启用插件的生命周期钩子。                                                                          
+                                                                                                                
+  ⚠ 1 个钩子需要审查后才能运行。                                                                                
+                                                                                                                
+  事件                  已安装      活跃        审查        说明                                                
+                                                                                                                
+› PreToolUse            1           0           1           工具执行前                                          
+  PermissionRequest     0           0           0           请求权限时                                          
+  PostToolUse           0           0           0           工具执行后                                          
+  PreCompact            0           0           0           上下文压缩前                                        
+  PostCompact           0           0           0           上下文压缩后                                        
+  SessionStart          0           0           0           新会话开始时                                        
+  SessionEnd            0           0           0           会话结束前                                          
+  UserPromptSubmit      0           0           0           用户提交提示词时                                    
+↓                                                                                                               
+                                                                                                                
+  t 全部信任 · enter 审查 · esc 关闭

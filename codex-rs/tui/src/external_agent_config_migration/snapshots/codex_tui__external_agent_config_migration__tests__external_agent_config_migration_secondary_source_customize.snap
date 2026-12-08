@@ -1,0 +1,16 @@
+---
+source: tui/src/external_agent_config_migration/mod.rs
+expression: rendered
+---
+
+  > 选择导入内容
+  选择要导入的项目。
+  Codex 可能会向当前项目文件夹添加文件。
+  现有设置不会更改。
+  主目录
+  › [x] 设置
+        将 /Users/alex/.cursor/cli-config.json 导入 /Users/alex/.codex/config…
+
+  已选择 1 / 1 个项目。
+    1. 检查选择
+  使用 ↑/↓ 移动，space 切换，b 返回

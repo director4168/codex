@@ -1,0 +1,20 @@
+---
+source: tui/src/chatwidget/tests/status_surface_previews.rs
+expression: status_line_popup_snapshot(&mut chat)
+---
+  配置状态栏
+  选择要在状态栏中显示的项目。
+
+  输入以搜索
+
+› 选择状态栏提供程序
+  创建自定义状态栏
+  ───────────────────────
+  [x] 使用主题颜色         应用当前 /theme 的颜色
+  ───────────────────────
+  [x] project-name         项目名称（不可用时隐藏）
+  [x] git-branch           当前 Git 分支（不可用时隐藏）
+  [x] thread-title         当前会话标题，未命名时显示会话标识符
+↓
+  preview-live-root · feature/live-preview-branch · Live preview thread
+  enter 选择 · esc 返回

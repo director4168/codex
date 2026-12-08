@@ -1,0 +1,5 @@
+---
+source: tui/src/chatwidget/tests/usage.rs
+expression: rendered
+---
+• 你有 2 次用量限额重置机会可用。运行 /usage 使用。

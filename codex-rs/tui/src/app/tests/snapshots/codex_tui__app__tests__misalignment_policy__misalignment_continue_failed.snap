@@ -1,0 +1,13 @@
+---
+source: tui/src/app/tests/misalignment_policy_tests.rs
+expression: "format!(\"{errors}\\n{}\", render_bottom_popup(&app.chat_widget, 80))"
+---
+■ 无法继续此对话。请检查最新状态后再重试。
+  为防范风险，对话已暂停
+  我们无法确认智能体是否正确理解了你的指令。请查看检测结果后再决定是否继续。
+
+
+› 1. 查看发现的问题
+  2. 智能体控制中心
+  3. 新建对话
+  4. 恢复其他对话

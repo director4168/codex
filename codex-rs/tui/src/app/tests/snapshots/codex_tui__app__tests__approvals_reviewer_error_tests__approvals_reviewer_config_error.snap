@@ -1,0 +1,5 @@
+---
+source: tui/src/app/tests/approvals_reviewer_error_tests.rs
+expression: rendered
+---
+■ 保存审批方失败：config/batchWrite failed in TUI: config/batchWrite failed: failed to load configuration: <CODEX_HOME>/config.toml:1:23: unclosed array, expected `]` (code -32603)

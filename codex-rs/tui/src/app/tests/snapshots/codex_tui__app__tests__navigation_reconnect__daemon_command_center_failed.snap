@@ -1,0 +1,28 @@
+---
+source: tui/src/app/tests/navigation_reconnect_tests.rs
+expression: "render_bottom_popup(&app.chat_widget, 100)"
+---
+  智能体控制中心  分组：项目
+   全部 2   需要你处理 0   工作中 1   就绪 1   不活跃 0
+  ────────────────────────────────────────────────────────────────────────────────────────────────
+  重命名 › Keep this task draft!                          │ 任务详情
+      任务                                                │
+  /tmp/project  2                                         │ Selected task
+  › ● Selected task                                       │ ● 工作中
+      工作中                                              │
+    ○ Vanished task                                       │ 模型：未知
+      就绪                                                │ 推理：未知
+                                                          │
+                                                          │ 项目
+                                                          │ /tmp/project
+                                                          │
+                                                          │ 提示词
+                                                          │ Selected task
+                                                          │
+                                                          │
+                                                          │
+                                                          │
+                                                          │
+                                                          │
+                                                          │
+  Reconnect failed — agent list is stale; relaunch to retry

@@ -1,0 +1,57 @@
+---
+source: tui/src/app/tests/marketplace_upgrade_tests.rs
+expression: "normalize_snapshot_paths(format!(\"Warning notice:\\n{notice}\\n\\nFirst warning details:\\n{first_details}\\n\\nSecond warning details:\\n{second_details}\"))"
+---
+Warning notice:
+
+
+
+
+
+
+
+
+
+
+
+
+› 让 Codex 帮你完成任务
+
+  GPT-5.6-Sol 默认 · /tmp/project
+  ? 查看快捷键                                             ⚠ 2 条警告 · f2 查看
+
+First warning details:
+
+
+
+
+  警告 · 1 / 2 · 启动
+
+  Codex could not update marketplace `team`: upgraded marketplace name `other`
+  does not match configured marketplace `team`
+
+
+
+
+
+
+
+  k 保留并查看下一条 · ⌃c 忽略并关闭 · ←/→ 警告
+
+Second warning details:
+
+
+
+
+  警告 · 2 / 2 · 启动
+
+  Codex could not update marketplace `work`: upgraded marketplace name `other`
+  does not match configured marketplace `work`
+
+
+
+
+
+
+
+  k 保留并查看下一条 · ⌃c 忽略并关闭 · ←/→ 警告

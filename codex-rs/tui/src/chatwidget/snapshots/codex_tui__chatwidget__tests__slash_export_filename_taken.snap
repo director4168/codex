@@ -1,0 +1,19 @@
+---
+source: tui/src/chatwidget/tests/copy_export_picker_tests.rs
+expression: prompts
+---
+  文件已存在
+  exports/notes.md
+
+
+› 1. 选择其他名称
+  2. 替换
+  3. 取消
+
+  f3 选择 · f2 返回
+
+  保存对话
+
+› exports/notes-3.md
+
+  enter 提交 · esc 返回

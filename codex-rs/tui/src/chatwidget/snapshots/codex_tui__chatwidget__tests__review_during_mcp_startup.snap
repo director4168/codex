@@ -1,0 +1,13 @@
+---
+source: tui/src/chatwidget/tests/mcp_startup.rs
+expression: "render_bottom_popup(&chat, 80)"
+---
+  选择审查预设
+
+
+› 1. 对比基准分支进行审查  （PR 风格）
+  2. 审查未提交的更改
+  3. 审查某次提交
+  4. 自定义审查指令
+
+  enter 选择 · esc 返回

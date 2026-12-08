@@ -1,0 +1,22 @@
+---
+source: tui/src/status/tests.rs
+expression: sanitized
+---
+  >_ OpenAI Codex (v0.0.0)
+
+  访问 https://chatgpt.com/settings/usage
+  查看最新的
+  速率限制和点数信息
+
+  模型:        ｶﾞﾊﾟｶﾞﾊﾟｶﾞﾊﾟｶﾞﾊﾟ-model (推
+               理强度 无, 摘要 自动)
+  目录:        [[workspace]]
+  权限:        自定义（工作区，允许网络访
+               问，请求审批）
+  Agents.md:   <none>
+  账户:        ｶﾞﾊﾟｶﾞﾊﾟｶﾞﾊﾟ@example.com
+               (ｶﾞﾊﾟ plan)
+  会话名称:    ｶﾞﾊﾟｶﾞﾊﾟｶﾞﾊﾟｶﾞﾊﾟ thread
+  协作模式:    ｶﾞﾊﾟ collaboration mode
+
+  限额:        暂无数据

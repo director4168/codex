@@ -1,0 +1,21 @@
+---
+source: tui/src/bottom_pane/title_setup.rs
+expression: "render_lines(&view, 84)"
+---
+                                                                                    
+  配 置 终 端 标 题                                                                       
+  选 择 要 在 终 端 标 题 中 显 示 的 项 目 。                                                     
+                                                                                    
+  输 入 以 搜 索                                                                         
+                                                                                    
+› [x] project-name  项 目 名 称 （ 无 项 目 时 使 用 当 前 目 录 名 ）                               
+  [x] activity      工 作 时 显 示 动 画 ， 受 阻 时 显 示 需 要 操 作 的 提 示                         
+  [x] run-state     简 短 的 会 话 运 行 状 态 （ 就 绪 、 工 作 中 、 思 考 中 ）                       
+  [x] thread-title  当 前 会 话 标 题 ， 未 命 名 时 显 示 会 话 标 识 符                             
+  [ ] app-name      Codex 应 用 名 称                                                   
+  [ ] current-dir   当 前 工 作 目 录                                                     
+  [ ] thread-name   当 前 会 话 名 称 （ 未 命 名 时 隐 藏 ）                                     
+  [ ] git-branch    当 前  Git 分 支 （ 不 可 用 时 隐 藏 ）                                    
+↓                                                                                   
+  [ ! ] 需 要 操 作  | my-project | 工 作 中  | 会 话 标 题                                    
+  space 切 换  · ←/→ 调 整 顺 序  · enter 保 存  · esc 取 消

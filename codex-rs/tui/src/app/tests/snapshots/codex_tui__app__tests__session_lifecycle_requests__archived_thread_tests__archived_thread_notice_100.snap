@@ -1,0 +1,8 @@
+---
+source: tui/src/app/tests/archived_thread_tests.rs
+expression: "render_bottom_popup(&app.chat_widget, width)"
+---
+  此会话已归档                                                                          u 取消归档
+  按 U 取消归档此会话，并在此继续。
+
+   u 取消归档   ←/esc 控制中心   ⌃c/q 退出   ⌃t 对话记录

@@ -1,0 +1,15 @@
+---
+source: tui/src/model_migration.rs
+expression: rendered
+---
+
+  # Introducing gpt-new
+
+  A faster coding model
+  with better reasoning.
+
+
+  1. 尝试新模型
+› 2. 使用现有模型           
+
+  enter/esc 确认 · ⌃c 退出

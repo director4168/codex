@@ -1,0 +1,15 @@
+---
+source: tui/src/chatwidget/realtime_settings_tests.rs
+expression: "render_bottom_popup(&chat, 80)"
+---
+  输入设备
+  对下一次语音对话生效。
+
+
+  1. 系统默认
+› 2. Audio interface （当前）
+     a. 输入通道               所有通道（混合）
+  3. Other device
+  4. 返回
+
+  enter 选择 · esc 返回

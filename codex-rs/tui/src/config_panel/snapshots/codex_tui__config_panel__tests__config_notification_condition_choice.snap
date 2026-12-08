@@ -1,0 +1,13 @@
+---
+source: tui/src/config_panel/config_panel_tests.rs
+expression: "render(&picker, 100)"
+---
+
+  通知时机
+  仅在你离开时通知，或在此终端聚焦时也通知
+
+
+› 1. 未聚焦时 （当前）
+  2. 始终
+
+  enter 选择 · esc 返回

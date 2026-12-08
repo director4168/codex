@@ -1,0 +1,13 @@
+---
+source: tui/src/chatwidget/tests/popups_and_settings.rs
+expression: popup
+---
+  实验性功能
+  勾选表示已配置启用。部分实验性功能仅对新任务生效，或需要重启 Codex 服务。
+
+
+› [ ] 网络代理        对已允许网络访问的沙箱会话应用网络代理限制。
+  [ ] 运行时防止休眠  Codex 运行会话时保持计算机唤醒。
+
+
+  space 切换 · enter 保存 · esc 取消

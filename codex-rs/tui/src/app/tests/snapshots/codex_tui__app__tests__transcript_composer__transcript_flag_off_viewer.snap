@@ -1,0 +1,15 @@
+---
+source: tui/src/app/tests/transcript_composer.rs
+expression: buffer_text(&buffer)
+---
+/ T R A N S C R I P T / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / /
+
+› first
+
+› second
+
+
+
+⌃space 选择
+ ↑/↓ 滚动 · pgup/pgdn 翻页 · home/end 跳转
+ q close · f3 find · esc 浏览提示词

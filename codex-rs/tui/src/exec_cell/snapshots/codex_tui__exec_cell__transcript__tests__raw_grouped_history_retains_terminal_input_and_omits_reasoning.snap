@@ -1,0 +1,28 @@
+---
+source: tui/src/exec_cell/transcript_tests.rs
+expression: "format!(\"Rich\\n{rich}\\n\\nRaw\\n{}\", raw.join(\"\\n\"))"
+---
+Rich
+$ cat first.txt
+first output
+✓ • 5ms
+
+• Inspecting the next file
+
+↳ 已与后台终端交互 · cat first.txt
+  └ continue
+
+$ cat second.txt
+second output
+✓ • 5ms
+
+Raw
+$ cat first.txt
+first output
+✓ • 5ms
+已与后台终端交互：cat first.txt
+continue
+
+$ cat second.txt
+second output
+✓ • 5ms

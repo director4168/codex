@@ -1,0 +1,9 @@
+---
+source: tui/src/chatwidget/tests/misalignment_policy_tests.rs
+expression: "render_bottom_popup(&chat, 38)"
+---
+    为防范风险，对话已暂停
+›
+
+  › 1. 确认检测结果并继续
+    2. 返回

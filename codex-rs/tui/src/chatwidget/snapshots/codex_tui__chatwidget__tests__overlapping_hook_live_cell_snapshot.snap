@@ -1,0 +1,55 @@
+---
+source: tui/src/chatwidget/tests/status_and_layout.rs
+expression: "format!(\"{first_running_snapshot}\\n\\n{second_running_snapshot}\\n\\n{older_completed_snapshot}\\n\\n{all_completed_snapshot}\")"
+---
+pre running
+activity:
+"                                                                                "
+"• Thinking （0s • esc 中断） · checking command policy                          " Hidden by multi-width symbols: [(12, " "), (23, " "), (25, " "), (27, " ")]
+"                                                                                "
+"                                                                                "
+"› 让 Codex 帮你完成任务                                                         " Hidden by multi-width symbols: [(3, " "), (12, " "), (14, " "), (16, " "), (18, " "), (20, " "), (22, " ")]
+"                                                                                "
+"  GPT-5.6-Sol 默认 · /tmp/project                                               " Hidden by multi-width symbols: [(15, " "), (17, " ")]
+"  ? 查看快捷键                                                                  " Hidden by multi-width symbols: [(5, " "), (7, " "), (9, " "), (11, " "), (13, " ")]
+history:
+<empty>
+
+post running
+activity:
+"                                                                                "
+"• Thinking （0s • esc 中断） · 正在运行钩子                                     " Hidden by multi-width symbols: [(12, " "), (23, " "), (25, " "), (27, " "), (32, " "), (34, " "), (36, " "), (38, " "), (40, " "), (42, " ")]
+"                                                                                "
+"                                                                                "
+"› 让 Codex 帮你完成任务                                                         " Hidden by multi-width symbols: [(3, " "), (12, " "), (14, " "), (16, " "), (18, " "), (20, " "), (22, " ")]
+"                                                                                "
+"  GPT-5.6-Sol 默认 · /tmp/project                                               " Hidden by multi-width symbols: [(15, " "), (17, " ")]
+"  ? 查看快捷键                                                                  " Hidden by multi-width symbols: [(5, " "), (7, " "), (9, " "), (11, " "), (13, " ")]
+history:
+<empty>
+
+pre completed
+activity:
+"                                                                                "
+"• Thinking （0s • esc 中断） · checking output policy                           " Hidden by multi-width symbols: [(12, " "), (23, " "), (25, " "), (27, " ")]
+"                                                                                "
+"                                                                                "
+"› 让 Codex 帮你完成任务                                                         " Hidden by multi-width symbols: [(3, " "), (12, " "), (14, " "), (16, " "), (18, " "), (20, " "), (22, " ")]
+"                                                                                "
+"  GPT-5.6-Sol 默认 · /tmp/project                                               " Hidden by multi-width symbols: [(15, " "), (17, " ")]
+"  ? 查看快捷键                                                                  " Hidden by multi-width symbols: [(5, " "), (7, " "), (9, " "), (11, " "), (13, " ")]
+history:
+<empty>
+
+all completed
+activity:
+"                                                                                "
+"• Thinking （0s • esc 中断）                                                    " Hidden by multi-width symbols: [(12, " "), (23, " "), (25, " "), (27, " ")]
+"                                                                                "
+"                                                                                "
+"› 让 Codex 帮你完成任务                                                         " Hidden by multi-width symbols: [(3, " "), (12, " "), (14, " "), (16, " "), (18, " "), (20, " "), (22, " ")]
+"                                                                                "
+"  GPT-5.6-Sol 默认 · /tmp/project                                               " Hidden by multi-width symbols: [(15, " "), (17, " ")]
+"  ? 查看快捷键                                                                  " Hidden by multi-width symbols: [(5, " "), (7, " "), (9, " "), (11, " "), (13, " ")]
+history:
+<empty>

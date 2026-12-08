@@ -1,0 +1,59 @@
+# Tips support Markdown: **emphasis**, `code`, and [label](https://example.com) links.
+# Tips may use {key:context.action} to insert the configured primary key or chord.
+# A tip is skipped if any referenced action is unbound or unavailable.
+用 `/new` 开始新想法。当前会话会自动保存。
+遇到问题时，可用 `/feedback` 收集日志，并选择是否发送给 OpenAI。
+用 `/model` 切换模型或推理强度。
+用 `/permissions` 设置 Codex 何时需要请求确认。
+运行 `/review`，审查当前代码更改。
+用 `/skills` 列出可用技能，或直接请 Codex 使用某个技能。
+输入 `$`，在消息中引用技能。
+输入 `@`，在消息中引用技能、插件或其他资源。
+用 `/status` 查看当前模型、审批设置、Token 用量等信息。
+用 `/statusline` 设置输入框下方状态栏显示的内容。
+用 `/fork` 将当前对话派生为新对话。
+用 `/side` 在分支中开启旁支对话，保持主对话专注于当前任务。
+`/btw` 也可以开启旁支对话。
+用 `/init` 创建包含项目专属指导的 `AGENTS.md`。
+用 `/mcp` 列出已配置的模型上下文协议工具。
+用 `/rename <名称>` 重命名对话，方便日后查找。
+不带参数运行 `/rename`，获取当前对话的建议名称。
+运行 `codex mcp add openaiDeveloperDocs --url https://developers.openai.com/mcp`，在 Codex 中启用 OpenAI 文档 MCP。
+访问 [OpenAI 开发者社区](https://community.openai.com/c/codex/37)，与其他 Codex 用户交流想法。
+在本地对话中，以 `!` 开头可以执行 shell 命令，例如 `!ls`。
+在消息开头输入 `/`，自动补全斜杠命令。
+主对话处于空闲状态且输入框为空时，连按两次 `Esc` 可浏览并编辑之前的消息。
+Codex 支持组合快捷键。看到带空格的按键提示（如 `a b`）时，请先按下并松开 `a`，再按下并松开 `b`。
+前导键是 {key:global.leader}。按下它即可开始常用组合快捷键。
+Codex 工作时也可以提交消息，调整它的工作方向。
+Codex 工作时，按 {key:composer.queue} 将消息加入队列，当前轮次结束后会自动发送。
+用 `/keymap` 配置快捷键。
+按 `ctrl+v` 粘贴图片，将其附加到消息中。
+在 shell 中运行 `codex agents`，可以直接打开智能体列表。
+按 {key:global.copy} 将智能体的最新回复复制为 Markdown。
+用 `/copy` 将最近的轮次、引用块或代码块复制到剪贴板。
+用 `/vim` 切换 Vim 编辑模式。
+从其他工具迁移？用 `/import` 导入配置、项目和最近的对话。
+用 `/hooks` 查看和管理生命周期钩子。
+用 `/archive` 归档当前会话。
+工作树功能可用时，用 `/worktree` 在独立的 Git 工作树中开始或继续对话。
+在 shell 中运行 `codex --worktree`，直接在工作树中开始对话。
+回到之前的对话时，用 `/recap` 获取摘要。
+语音功能可用时，用 `/voice` 开始或结束语音对话。
+语音功能可用时，用 `/voice settings` 选择 Codex 在语音模式下使用的声音。
+目标功能启用时，用 `/goal` 设置或查看长期任务的目标。
+用 `/agents` 打开智能体控制中心。
+按 {key:global.open_agents} 打开智能体控制中心。
+在智能体控制中心，按 {key:agents.archive} 归档选中的对话。
+用 `/subagents` 在当前会话的子智能体之间切换。
+用 `/export` 将对话保存为 Markdown。
+使用 ChatGPT 登录后，用 `/usage` 查看账户用量及可用的用量限制重置次数。
+用 `/title` 选择终端标题显示的内容。
+用 `/theme` 选择语法高亮主题。
+插件功能启用时，用 `/plugins` 浏览插件。
+按 {key:global.open_transcript} 打开完整对话记录。
+按 {key:global.find_transcript} 搜索当前对话。
+按 {key:global.open_external_editor} 在外部编辑器中编辑当前草稿。
+按 {key:composer.history_search_previous} 搜索以前输入过的提示词。
+按 {key:chat.increase_reasoning_effort} 提高推理强度，或按 {key:chat.decrease_reasoning_effort} 降低推理强度。
+按 {key:chat.open_presets} 打开预设。

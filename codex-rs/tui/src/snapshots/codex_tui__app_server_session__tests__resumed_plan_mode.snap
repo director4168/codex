@@ -1,0 +1,8 @@
+---
+source: tui/src/app_server_session.rs
+expression: "crate::chatwidget::tests::helpers::normalize_snapshot_paths(crate::chatwidget::tests::helpers::render_bottom_popup(&chat,\n40),)"
+---
+› 让 Codex 帮你完成任务
+
+  GPT-5.5 默认 · /executor/work
+  ? 查看快捷键   计划模式 （⇧tab 切换）

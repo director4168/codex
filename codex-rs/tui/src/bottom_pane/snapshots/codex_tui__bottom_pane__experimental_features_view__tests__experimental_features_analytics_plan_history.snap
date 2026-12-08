@@ -1,0 +1,13 @@
+---
+source: tui/src/bottom_pane/experimental_features_view_tests.rs
+expression: buffer_text(&buffer)
+---
+
+  实验性功能
+  勾选表示已配置启用。部分实验性功能仅对新任务生效，或需要重启 Codex 服务。
+
+
+› [ ] 用量限额历史  在 /analytics 中预览个人账户的 5 小时和每周额度历史。
+
+
+  space 切换 · enter 保存 · esc 取消

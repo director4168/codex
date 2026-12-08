@@ -1,0 +1,39 @@
+---
+source: tui/src/keymap_setup.rs
+expression: "render_picker(params, 120)"
+---
+
+  快捷键配置
+  所有可配置快捷键。
+  共 160 个操作，1 个已自定义，6 个未绑定。
+
+   全部   常用   已自定义（1）   未绑定（6）   应用   输入框   编辑器   Vim   导航   智能体   审批   调试
+
+  输入以搜索快捷键
+
+› 全局         - 打开智能体控制中心  未绑定
+  全局           打开对话记录        ctrl-t
+  全局           搜索对话记录        f3
+  全局           聚焦活动详情        f4
+  全局           打开外部编辑器      ctrl-g
+  全局           复制回复            ctrl-o
+  全局           清屏                ctrl-l
+  全局         - 切换 Vim 模式       未绑定
+  全局           切换原始输出        alt-r
+  全局           切换旁支对话        ctrl-/
+  全局           前导键              ctrl-x
+  对话           中断当前轮次        esc
+  对话           降低推理强度        alt-,, shift-down
+  对话           提高推理强度        alt-., shift-up
+  对话         - 上一个权限模式      未绑定
+  对话         - 下一个权限模式      未绑定
+  对话           编辑排队消息        shift-left, alt-up
+  对话           返回上一个问题      shift-right, alt-down
+  对话           跳过问题            ctrl-]
+  对话           切换语音对话        f8
+  对话           打开预设            leader p (ctrl-x p)
+  对话           切换麦克风静音      f9
+  对话         * 向上滚动            f12
+  对话         - 向下滚动            未绑定
+↓
+  left/right 分组 · enter 编辑快捷键 · * 自定义 · - 未绑定 · esc 关闭

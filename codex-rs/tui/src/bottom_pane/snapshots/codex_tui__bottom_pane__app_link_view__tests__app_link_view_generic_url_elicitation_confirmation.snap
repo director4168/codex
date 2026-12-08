@@ -1,0 +1,18 @@
+---
+source: tui/src/bottom_pane/app_link_view.rs
+expression: "render_snapshot(&view, Rect::new(0, 0, 72, view.desired_height(72)))"
+---
+
+  在 浏 览 器 中 完 成
+
+  Enter code ABCD-1234 to confirm the payment.
+
+  在 刚 打 开 的 浏 览 器 窗 口 中 完 成 所 需 操 作 。
+  然 后 返 回 此 处 ， 选 择 “我 已 完 成 ”。
+
+  链 接 ：
+  https://payments.example/checkout/123
+
+› 1. 我 已 完 成
+  2. 返 回
+  tab / ↑ ↓ 移 动  · enter 选 择  · esc 关 闭

@@ -1,0 +1,16 @@
+---
+source: tui/src/onboarding/trust_directory.rs
+expression: terminal.backend()
+---
+
+  文件夹访问权限
+  /workspace/project                                                
+
+  此现有任务可能保留先前的设置和历史记录，包括文件夹受信任时加载的项
+  目配置或钩子。若要使用受限设置，请开始新任务。文件夹的信任设置不会
+  更改。
+
+› 1. 打开现有任务                                                     
+  2. 返回智能体控制中心
+
+  enter 继续 · esc 返回

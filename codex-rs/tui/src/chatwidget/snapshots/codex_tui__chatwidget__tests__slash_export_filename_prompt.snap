@@ -1,0 +1,9 @@
+---
+source: tui/src/chatwidget/tests/slash_commands.rs
+expression: popup
+---
+  保存对话
+
+› codex-session-00000000-0000-0000-0000-000000000123.md
+
+  enter 提交 · esc 返回

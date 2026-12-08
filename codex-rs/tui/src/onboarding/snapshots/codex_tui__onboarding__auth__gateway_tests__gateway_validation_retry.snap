@@ -1,0 +1,12 @@
+---
+source: tui/src/onboarding/gateway_tests.rs
+expression: "screen(&widget, 8)"
+---
+  基础地址*  https://team.example.test/v1?
+  API 密钥变量  $TEAM_KEY
+› 保存
+Enter an HTTP(S) base URL without credentials, a query, or a fragment.
+
+* 必填
+请输入应用服务器上的环境变量名称。
+tab 移动 · enter 下一项/保存 · esc 返回

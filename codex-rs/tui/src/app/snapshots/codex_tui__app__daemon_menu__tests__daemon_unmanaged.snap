@@ -1,0 +1,13 @@
+---
+source: tui/src/app/daemon_menu_tests.rs
+expression: "render_bottom_popup(&app.chat_widget, 80)"
+---
+  后台服务
+  运行中的守护进程：v0.153.0
+
+
+› 1. 安装最新公开稳定版
+  2. 使用此 CLI 构建
+     重启后台服务 （已禁用）  Codex 尚未验证其管理此服务器。请在原启动位置重启。
+
+  enter 选择 · esc 返回

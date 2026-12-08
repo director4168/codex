@@ -1,0 +1,15 @@
+---
+source: tui/src/chatwidget/realtime_settings_tests.rs
+expression: "render_bottom_popup(&chat, 90)"
+---
+  麦克风：Zen Go Synergy Core Playback
+  选择要混合的输入通道。至少选择一个。
+
+  输入以搜索
+
+  [x] 输入 1
+› [x] 输入 2
+  [ ] 输入 3
+  [ ] 输入 4
+
+  space 切换 · enter 保存 · esc 取消

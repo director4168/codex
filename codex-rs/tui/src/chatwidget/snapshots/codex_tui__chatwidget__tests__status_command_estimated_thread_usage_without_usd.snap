@@ -1,0 +1,9 @@
+---
+source: tui/src/chatwidget/tests/status_command_tests.rs
+expression: thread_usage
+---
+  会话用量:      50 点
+    模型:        GPT-5.4 100%
+    推理:        高 100%
+    速度:        快速模式 100%
+    计费 token:  100 输入 （20 缓存） + 40 输出

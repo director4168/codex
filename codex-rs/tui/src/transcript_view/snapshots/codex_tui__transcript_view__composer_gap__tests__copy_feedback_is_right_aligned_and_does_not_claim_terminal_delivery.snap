@@ -1,0 +1,48 @@
+---
+source: tui/src/transcript_view/composer_gap_tests.rs
+expression: "snapshots.join(\"\\n\\n\")"
+---
+Ok(Pending(1)), 80 columns
+                                                            正在复制 24 个字符…
+
+Ok(Pending(1)), 32 columns
+            正在复制 24 个字符…
+
+Ok(Pending(1)), 18 columns
+        正在复制…
+
+Ok(Busy), 80 columns
+                                                           已有复制操作正在进行
+
+Ok(Busy), 32 columns
+           已有复制操作正在进行
+
+Ok(Busy), 18 columns
+         正在复制
+
+Ok(Confirmed), 80 columns
+                                                 已将 24 个字符复制到主机剪贴板
+
+Ok(Confirmed), 32 columns
+ 已将 24 个字符复制到主机剪贴板
+
+Ok(Confirmed), 18 columns
+ 已复制 24 个字符
+
+Ok(Unconfirmed), 80 columns
+                                              复制请求已发送到终端 · 请粘贴验证
+
+Ok(Unconfirmed), 32 columns
+        复制已发送 · 请验证粘贴
+
+Ok(Unconfirmed), 18 columns
+       复制未确认
+
+Err("unavailable"), 80 columns
+                                                              复制失败 · 请重试
+
+Err("unavailable"), 32 columns
+              复制失败 · 请重试
+
+Err("unavailable"), 18 columns
+复制失败 · 请重试

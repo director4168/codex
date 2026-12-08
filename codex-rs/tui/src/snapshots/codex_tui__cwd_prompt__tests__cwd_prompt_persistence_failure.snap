@@ -1,0 +1,5 @@
+---
+source: tui/src/cwd_prompt.rs
+expression: rendered
+---
+保存工作目录偏好设置失败。

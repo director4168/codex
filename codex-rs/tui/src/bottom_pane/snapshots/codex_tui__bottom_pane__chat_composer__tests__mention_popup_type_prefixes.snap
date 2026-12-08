@@ -1,0 +1,13 @@
+---
+source: tui/src/bottom_pane/chat_composer.rs
+expression: terminal.backend()
+---
+"                                                                        "
+"› Google Calendar  [技能] Find availability and plan event changes      " Hidden by multi-width symbols: [(21, " "), (23, " ")]
+"  Google Calendar  [应用] Look up events and availability               " Hidden by multi-width symbols: [(21, " "), (23, " ")]
+"                                                                        "
+"  enter 插入 · esc 关闭                                                 " Hidden by multi-width symbols: [(9, " "), (11, " "), (20, " "), (22, " ")]
+"                                                                        "
+"› $goog                                                                 "
+"                                                                        "
+"                                                       上下文剩余 100%  " Hidden by multi-width symbols: [(56, " "), (58, " "), (60, " "), (62, " "), (64, " ")]

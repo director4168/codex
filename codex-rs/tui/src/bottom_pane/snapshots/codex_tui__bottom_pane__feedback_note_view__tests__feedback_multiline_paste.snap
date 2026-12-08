@@ -1,0 +1,13 @@
+---
+source: tui/src/bottom_pane/feedback_note_view_tests.rs
+expression: "render(&view, 60)"
+---
+▌ 请详细说明（故障）
+▌
+▌ 发送给 OpenAI 的反馈可用于改进 ChatGPT。了解更多.
+▌ 你也可以将反馈保存为 ZIP 文件，该文件不会发送给 OpenAI。
+▌
+▌ foo
+▌ bar
+
+⌃s 保存 ZIP · enter 发送给 OpenAI · esc 取消

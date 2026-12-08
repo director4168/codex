@@ -1,0 +1,25 @@
+---
+source: tui/src/app/tests/saved_chat_loading_tests.rs
+expression: "format!(\"Waiting\\n{waiting}\\n\\nRetry\\n{retry}\")"
+---
+Waiting
+                                                               +  ›
+ 在侧栏打开
+   + 新旁支对话                                       从此对话开始
+ 旁支对话  4
+   ○ 旁支对话 1
+   ○ 旁支对话 2
+   ○ 旁支对话 3
+ › ○ 旁支对话 4  等待打开…
+ enter 打开 · esc 取消打开 · ↑/↓ 移动 · ⌃x - 隐藏面板
+
+Retry
+                                                               +  ›
+ 在侧栏打开
+   + 新旁支对话                                       从此对话开始
+ 旁支对话  4
+   ○ 旁支对话 1
+   ○ 旁支对话 2
+   ○ 旁支对话 3
+ › ○ 旁支对话 4  重试 · thread not loaded: offline
+ enter 重试 · esc 返回 · ↑/↓ 移动 · ⌃x - 隐藏面板

@@ -1,0 +1,28 @@
+---
+source: tui/src/app/agents_overview_usage_tests.rs
+expression: "render_bottom_popup(&app.chat_widget,\n96).replace(&format!(\"{project}  2\"),\n&group).replace(&project, \"/tmp/project\").replace(\"fwd del\", \"del\")"
+---
+  智能体控制中心  分组：项目  g
+   全部 2   需要你处理 1   工作中 0   就绪 1   不活跃 0                          tab/⇧tab 筛选
+  ────────────────────────────────────────────────────────────────────────────────────────────
+      任务                                            │ 任务详情
+  /tmp/project  2                                     │
+  › ● Review parser                                   │ Review parser
+      需要输入                                        │ ● 需要输入
+    ○ Other task                                      │
+      就绪                                            │ 模型：未知
+                                                      │ 推理：未知
+                                                      │
+                                                      │ 项目
+                                                      │ /tmp/project
+                                                      │ Token：输入 13K · 输出 4K
+                                                      │ 预计用量：5 点 · ~$0.20
+                                                      │
+                                                      │ Needs attention
+                                                      │ Which dependency version should I use?
+                                                      │ Open task to review.
+                                                      │
+                                                      │ 提示词
+                                                      │ Review parser
+                                                      │
+  ? 帮助 · esc 返回 · ↑/↓ 移动 · enter 打开 · n 新建

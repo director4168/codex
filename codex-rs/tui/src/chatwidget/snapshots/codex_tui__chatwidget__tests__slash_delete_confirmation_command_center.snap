@@ -1,0 +1,12 @@
+---
+source: tui/src/chatwidget/tests/slash_commands.rs
+expression: popup
+---
+      删除此会话？
+› 让  同时删除子智能体和已保存的旁支对话。此操作无法撤销。
+
+  GP
+    › 1. 否，保留此会话          返回当前会话
+      2. 是，删除并返回控制中心  立即永久删除此会话
+
+      enter 选择 · esc 返回

@@ -1,0 +1,25 @@
+---
+source: tui/src/tool_output_tests.rs
+expression: "format!(\"history:\\n{}\\n\\ncompact:\\n{}\\n\\ntranscript:\\n{}\",\ncompleted.iter().map(ToString::to_string).collect::<Vec<_>>().join(\"\\n\"),\nvisible_lines(cell.compact_hyperlink_lines(80)).iter().map(ToString::to_string).collect::<Vec<_>>().join(\"\\n\"),\ncell.transcript_lines(80).iter().map(ToString::to_string).collect::<Vec<_>>().join(\"\\n\"),)"
+---
+history:
+• 已运行 echo output
+  └ first
+    second
+    third
+    +2 行 (⌃t 查看对话记录)
+
+compact:
+• 已运行 echo output
+  └ third
+    fourth
+    fifth
+
+transcript:
+$ echo output
+first
+second
+third
+fourth
+fifth
+✓ • 0ms

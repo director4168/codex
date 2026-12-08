@@ -1,0 +1,20 @@
+---
+source: tui/src/chatwidget/tests/status_surface_previews.rs
+expression: status_line_popup_snapshot(&mut chat)
+---
+  配置状态栏
+  选择要在状态栏中显示的项目。
+
+  输入以搜索
+
+› [x] 使用主题颜色         应用当前 /theme 的颜色
+  ───────────────────────
+  [x] project-name         项目名称（不可用时隐藏）
+  [x] git-branch           当前 Git 分支（不可用时隐藏）
+  [x] thread-title         当前会话标题，未命名时显示会话标识符
+  [x] profile              通过 --profile 选择的配置（未设置时隐藏）
+  [x] provider             当前会话的模型提供商
+  [ ] model                当前模型名称
+↓
+  my-project · feat/awesome-feature · 会话标题 · 配置：<name> · 提供商：<id>
+  space 切换 · ←/→ 调整顺序 · enter 保存 · esc 取消

@@ -1,0 +1,12 @@
+---
+source: tui/src/chatwidget/tests/app_server.rs
+expression: "normalize_snapshot_paths(format!(\"transcript:\\n{transcript}\\nfooter:\\n{footer}\\ntitle: {title}\"))"
+---
+transcript:
+
+footer:
+› 让 Codex 帮你完成任务
+
+  GPT-5.6-Sol 默认 · /tmp/project · review-fix
+  ? 查看快捷键
+title: review-fix | project

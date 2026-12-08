@@ -1,0 +1,7 @@
+---
+source: tui/src/history_cell/tests.rs
+expression: "render_lines(&cell.transcript_lines(100)).join(\"\\n\")"
+---
+⚠ 后台 Codex 服务运行版本 v0.156.0，不同于你的 Codex CLI v0.155.0-alpha.12。
+  使用 /daemon 管理本地后台服务。
+  更新可能会中断正在进行或排队中的工作。

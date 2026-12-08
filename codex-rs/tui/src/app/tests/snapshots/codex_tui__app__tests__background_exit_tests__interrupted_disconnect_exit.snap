@@ -1,0 +1,7 @@
+---
+source: tui/src/app/tests/background_exit_tests.rs
+expression: output
+---
+已断开与此任务的连接。当前轮次已停止。
+重新连接，请运行：
+  codex resume THREAD_ID

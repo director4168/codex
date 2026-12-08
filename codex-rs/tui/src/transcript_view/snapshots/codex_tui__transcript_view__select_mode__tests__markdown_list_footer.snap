@@ -1,0 +1,6 @@
+---
+source: tui/src/transcript_view/select_mode_tests.rs
+expression: "hints.join(\"\\n\")"
+---
+Markdown 列表 · **←→/hl** 移动 · **↑↓/jk** 扩展 · **tab** 扩展到列表项 · **⇧tab** 缩小 · **v** 标记文本 · **y** 复制 · **esc** 清除
+列表 · **←→** 移动 · **↑↓** 扩展 · **y** 复制

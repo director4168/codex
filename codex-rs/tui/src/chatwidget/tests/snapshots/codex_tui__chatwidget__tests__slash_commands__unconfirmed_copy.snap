@@ -1,0 +1,5 @@
+---
+source: tui/src/chatwidget/tests/slash_commands.rs
+expression: "lines_to_single_string(&drain_insert_history(&mut rx)[0])"
+---
+• 请尝试粘贴。如果没有内容，可使用 /export 保存对话。

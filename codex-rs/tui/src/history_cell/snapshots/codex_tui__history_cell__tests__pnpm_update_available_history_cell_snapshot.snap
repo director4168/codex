@@ -1,0 +1,11 @@
+---
+source: tui/src/history_cell/tests.rs
+expression: rendered
+---
+╭─────────────────────────────────────────────────╮
+│ ✨ 有可用更新！ 0.0.0 -> 9.9.9                  │
+│ 运行 pnpm add -g @openai/codex 以更新。         │
+│                                                 │
+│ 查看完整发布说明：                              │
+│ https://github.com/openai/codex/releases/latest │
+╰─────────────────────────────────────────────────╯

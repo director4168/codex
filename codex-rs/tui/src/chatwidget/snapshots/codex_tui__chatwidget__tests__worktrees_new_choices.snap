@@ -1,0 +1,11 @@
+---
+source: tui/src/chatwidget/tests/worktree_picker_tests.rs
+expression: popup
+---
+  新对话应在哪里运行？
+
+
+› 1. 使用当前 Git 工作树  继续使用当前工作目录
+  2. 创建新的 Git 工作树  在另一个目录中创建此仓库的独立检出
+
+  enter 选择 · esc 返回

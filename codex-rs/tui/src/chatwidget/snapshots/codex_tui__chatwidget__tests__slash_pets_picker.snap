@@ -1,0 +1,19 @@
+---
+source: tui/src/chatwidget/tests/slash_commands.rs
+expression: popup
+---
+  选择宠物
+  选择一只宠物，让终端热闹起来。
+
+  输入以筛选宠物…
+
+  禁用终端宠物
+  BSOD          小小的蓝屏精灵                           正在加载预览…
+› Codex         最初的 Codex 伙伴
+  Dewey         一只整洁的小鸭，陪你平静工作
+  Fireball      热情满满，陪你快速迭代
+  Null Signal   来自虚空的安静信号
+  Rocky         改动再大，也有稳重的石头陪伴
+  Seedy         新想法萌发的小小绿芽
+↓
+  enter 选择 · esc 返回

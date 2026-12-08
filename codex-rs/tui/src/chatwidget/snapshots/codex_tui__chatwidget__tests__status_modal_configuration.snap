@@ -1,0 +1,15 @@
+---
+source: tui/src/chatwidget/tests/status_command_tests.rs
+expression: "render(&chat, 80)"
+---
+  >_ 会话状态                                                           vVERSION
+
+   概览   配置   会话
+
+  模型:        GPT-5.5 (推理强度 中, 摘要 自动)
+  模型提供商:  openai
+  目录:        /tmp/project
+  权限:        未知
+  Agents.md:   <无>
+
+  ←/→ 标签页 · ↑/↓/j/k 选择 · c 复制全部 · u 用量设置 · esc 关闭

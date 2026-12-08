@@ -1,0 +1,16 @@
+---
+source: tui/src/app/agent_center_tests.rs
+expression: "screen(&view, 40, 12)"
+---
+  智能体控制中心  分组：项目  g
+  ‹  工作中 0   就绪 1   不活跃 1
+  ────────────────────────────────────
+      任务
+  /tmp/project  1 / 3
+  › ○ Unloaded task
+      不活跃
+
+
+
+
+  ? 帮助 · esc 返回 · ↑/↓ 移动 …

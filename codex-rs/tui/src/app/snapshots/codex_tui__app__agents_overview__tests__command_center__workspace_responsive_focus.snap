@@ -1,0 +1,35 @@
+---
+source: tui/src/app/agent_center_tests.rs
+expression: "screens.join(\"\\n\\n\")"
+---
+Wide Command Center
+  智能体控制中心  分组：项目  g     │ Response row 22
+   全部 1   需要你处理 0         ›  │ Response row 23
+  ────────────────────────────────  │ Response row 24
+                                    │ Response row 25
+  已置顶  1                         │ Response row 26
+  › ○ Investigate retry             │ Response row 27
+      就绪 · retry-fix              │ Response row 28
+                                    │ Response row 29
+                                    │                   ↓ 返回底部 · esc
+                                    │
+                                    │ › Keep this draft
+                                    │
+                                    │   gpt-test 默认 · /tmp/project
+  ? 帮助 · esc 返回 · ↑/↓ 移动 …    │
+
+Narrow Command Center
+  智能体控制中心  分组：项目  g
+   全部 1   需要你处理 0   工作中 0   就绪 1   ›
+  ──────────────────────────────────────────────
+      任务
+  已置顶  1
+  › ○ Investigate retry again
+      就绪 · retry-fix
+
+
+
+
+
+
+  ? 帮助 · esc 返回 · ↑/↓ 移动 · enter 打开 …

@@ -1,0 +1,14 @@
+---
+source: tui/src/resume_picker.rs
+expression: rendered
+---
+⌄ Investigate picker expansion
+  │ 会话：      019dabc1-0ef5-7431-b81c-03037f51f62c
+  │ 创建时间：  1 小时前 · 2026-04-28 4:30:00 PM
+  │ 更新时间：  15 分钟前 · 2026-04-28 5:45:00 PM
+  │ 目录：      /tmp/codex
+  │ 分支：       fcoury/session-picker
+  │
+  │ 对话：
+  │ Show me the recent transcript
+  └ Here are the last lines: docs (https://example.com) report.xlsx.

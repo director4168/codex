@@ -1,0 +1,21 @@
+---
+source: tui/src/bottom_pane/shortcut_overlay_tests.rs
+expression: terminal.backend()
+---
+"  键盘快捷键  修饰键：Ctrl · F1：切换 · Tab：列表                               " Hidden by multi-width symbols: [(3, " "), (5, " "), (7, " "), (9, " "), (11, " "), (15, " "), (17, " "), (19, " "), (21, " "), (32, " "), (34, " "), (36, " "), (44, " "), (46, " "), (48, " ")]
+"  ┌──────────────────────────────────────────────────────────────────────┐      "
+"  │ Esc     F1 F2 F3 F4   F5 F6 F7 F8  F9 F10 F11 F12   PrtSc ScrLk Pau  │      "
+"  │                                                                      │      "
+"  ├──────────────────────────────────────────────────────────────────────┤      "
+"  │ `  1  2  3  4  5  6  7  8  9  0  -  =    Bksp       Ins  Home  PgU   │      "
+"  │                └── 查看活动                     记录顶部 ──┘         │      " Hidden by multi-width symbols: [(24, " "), (26, " "), (28, " "), (30, " "), (53, " "), (55, " "), (57, " "), (59, " ")]
+"  │  Tab  Q  W  E  R  T  Y  U  I  O  P  [  ]    \       Del   End  PgD   │      "
+"  │                   └── 打开对话记录              最新记录 ──┘         │      " Hidden by multi-width symbols: [(27, " "), (29, " "), (31, " "), (33, " "), (35, " "), (37, " "), (53, " "), (55, " "), (57, " "), (59, " ")]
+"  │  Caps  A  S  D  F  G  H  J  K  L  ;  '   Enter                       │      "
+"  │  Shift  Z  X  C  V  B  N  M  ,  .  /    Shift              ↑         │      "
+"  │            │  └── 退出                                               │      " Hidden by multi-width symbols: [(23, " "), (25, " ")]
+"  │            └── 外部编辑器 (⌃x ⌃e)                                    │      " Hidden by multi-width symbols: [(20, " "), (22, " "), (24, " "), (26, " "), (28, " ")]
+"  │ Ctrl Super Alt    Space    Alt  Super Menu Ctrl      ←     ↓    →    │      "
+"  │                     └── 开始选择                                     │      " Hidden by multi-width symbols: [(29, " "), (31, " "), (33, " "), (35, " ")]
+"  └──────────────────────────────────────────────────────────────────────┘      "
+"  /keymap 自定义                                                                " Hidden by multi-width symbols: [(11, " "), (13, " "), (15, " ")]

@@ -1,0 +1,11 @@
+---
+source: tui/src/chatwidget/tests/model_display_name_tests.rs
+expression: "render_bottom_popup(&chat, 80)"
+---
+  选择 GPT-5.6 Luna 的推理强度
+
+
+  1. 低                    Quick answers
+› 2. 高 （默认） （当前）  Deeper reasoning
+
+  enter 默认 · s 当前会话 · esc 返回

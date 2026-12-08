@@ -1,0 +1,36 @@
+---
+source: tui/src/app/agent_center_tests.rs
+expression: "screen(&view, width, height)"
+---
+  智能体控制中心  分组：项目
+   全部 3   需要你处理 1   工作中 0  ›
+  ────────────────────────────────────
+  任务快捷键
+
+  导航
+  ↑      向上
+  ↓      向下
+  enter  打开
+  pgup   上一页
+  pgdn   下一页
+  ⇧↓     下一组
+  ⇧↑     上一组
+  ⌃c     退出
+
+  任务
+  n          新建
+  w          新建工作树
+  o          恢复
+  f          创建分支
+  r          重命名
+  x          停止
+  a          归档
+  h          隐藏
+  backspace  删除
+
+  视图
+  tab/⇧tab  筛选
+  /         搜索
+  g         分组
+
+  esc 返回

@@ -1,0 +1,17 @@
+---
+source: tui/src/chatwidget/tests/popups_and_settings.rs
+expression: "render_bottom_popup(&chat, 80)"
+---
+  选择模型和推理强度
+
+↑
+  4. GPT-6.1-Sol        适合编程和日常工作的上一代模型。
+  5. GPT-6-Astra        适合复杂编程和专业工作的上一代模型。
+  6. GPT-6-Sol          适合编程和日常工作的旧版模型。
+  7. GPT-6-Luna         快速且经济，适合较简单的任务。
+  8. GPT-5.6-Sol        适合编程和日常工作的旧版模型。
+  9. GPT-5.6-Terra      用于智能体编程的旧版均衡模型。
+      GPT-5.6-Luna      适合简单任务的旧版快速模型。
+›     GPT-5.5 （当前）  旧版编程模型。
+
+  enter 选择 · esc 返回

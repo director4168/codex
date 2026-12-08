@@ -1,0 +1,26 @@
+---
+source: tui/src/app/tests/pagination_completion_tests.rs
+expression: "afternoon_clock.replace_all(&snapshots.join(\"\\n\\n--- next overlapping page ---\\n\\n\"),\n\"at 2:$1 PM\",)"
+---
+还有更早的消息，按 ⌃t 查看完整对话记录
+• Middle answer
+
+  已工作 2m 5s • 2000年9月6日 14:33
+
+--- next overlapping page ---
+
+
+› Oldest prompt
+
+
+• Oldest answer
+
+  已工作 2m 5s • 2000年9月6日 14:32
+
+
+› Middle prompt
+
+
+• Middle answer
+
+  已工作 2m 5s • 2000年9月6日 14:33

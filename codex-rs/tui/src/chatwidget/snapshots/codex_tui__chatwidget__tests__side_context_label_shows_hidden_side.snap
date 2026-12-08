@@ -1,0 +1,10 @@
+---
+source: tui/src/chatwidget/tests/side.rs
+expression: terminal.backend()
+---
+"                                                                                "
+"                                                                                "
+"› 让 Codex 帮你完成任务                                                         " Hidden by multi-width symbols: [(3, " "), (12, " "), (14, " "), (16, " "), (18, " "), (20, " "), (22, " ")]
+"                                                                                "
+"  GPT-5.6-Sol                                                                   "
+"  ? 查看快捷键 · ctrl+/ 打开旁支                                                " Hidden by multi-width symbols: [(5, " "), (7, " "), (9, " "), (11, " "), (13, " "), (25, " "), (27, " "), (29, " "), (31, " ")]

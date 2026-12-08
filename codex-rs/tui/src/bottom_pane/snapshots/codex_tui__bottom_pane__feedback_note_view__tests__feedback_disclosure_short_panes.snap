@@ -1,0 +1,75 @@
+---
+source: tui/src/bottom_pane/feedback_note_view_tests.rs
+expression: "rendered.join(\"\\n\\n\")"
+---
+40x12 initial
+▌ 请详细说明（故障）
+▌
+▌ 发送给 OpenAI 的反馈可能用于改进我们的
+▌ 模型和产品
+▌ 提交反馈即表示你同意 OpenAI 将反馈用于
+▌ 安全工作及内部模型训练，详情请见此处。
+▌ 请勿分享受保密协议保护的信息、特权信
+▌ 息、人事相关信息或敏感个人信息。
+▌
+▌ A visible note.
+pgup/pgdn 滚动说明
+⌃s 保存 · enter 发送 · esc 取消
+
+40x12 scrolled
+▌ 发送给 OpenAI 的反馈可能用于改进我们的
+▌ 模型和产品
+▌ 提交反馈即表示你同意 OpenAI 将反馈用于
+▌ 安全工作及内部模型训练，详情请见此处。
+▌ 请勿分享受保密协议保护的信息、特权信
+▌ 息、人事相关信息或敏感个人信息。
+▌ 你也可以将反馈保存为 ZIP 文件，该文件
+▌ 不会发送给 OpenAI。
+▌
+▌ A visible note.
+pgup/pgdn 滚动说明
+⌃s 保存 · enter 发送 · esc 取消
+
+40x12 restored
+▌ 请详细说明（故障）
+▌
+▌ 发送给 OpenAI 的反馈可能用于改进我们的
+▌ 模型和产品
+▌ 提交反馈即表示你同意 OpenAI 将反馈用于
+▌ 安全工作及内部模型训练，详情请见此处。
+▌ 请勿分享受保密协议保护的信息、特权信
+▌ 息、人事相关信息或敏感个人信息。
+▌
+▌ A visible note.
+pgup/pgdn 滚动说明
+⌃s 保存 · enter 发送 · esc 取消
+
+80x8 initial
+▌ 请详细说明（故障）
+▌
+▌ 发送给 OpenAI 的反馈可能用于改进我们的模型和产品
+▌ 提交反馈即表示你同意 OpenAI 将反馈用于安全工作及内部模型训练，详情请见此处。请
+▌
+▌ A visible note.
+pgup/pgdn 滚动说明
+⌃s 保存 ZIP · enter 发送给 OpenAI · esc 取消
+
+80x8 scrolled
+▌ 发送给 OpenAI 的反馈可能用于改进我们的模型和产品
+▌ 提交反馈即表示你同意 OpenAI 将反馈用于安全工作及内部模型训练，详情请见此处。请
+▌ 勿分享受保密协议保护的信息、特权信息、人事相关信息或敏感个人信息。
+▌ 你也可以将反馈保存为 ZIP 文件，该文件不会发送给 OpenAI。
+▌
+▌ A visible note.
+pgup/pgdn 滚动说明
+⌃s 保存 ZIP · enter 发送给 OpenAI · esc 取消
+
+80x8 restored
+▌ 请详细说明（故障）
+▌
+▌ 发送给 OpenAI 的反馈可能用于改进我们的模型和产品
+▌ 提交反馈即表示你同意 OpenAI 将反馈用于安全工作及内部模型训练，详情请见此处。请
+▌
+▌ A visible note.
+pgup/pgdn 滚动说明
+⌃s 保存 ZIP · enter 发送给 OpenAI · esc 取消

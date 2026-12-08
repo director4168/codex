@@ -1,0 +1,10 @@
+---
+source: tui/src/chatwidget/tests/popups_and_settings.rs
+expression: popup
+---
+  选择模型和推理强度
+
+
+› 1. test-visible-model （当前）  test-visible-model description
+
+  enter 默认 · s 当前会话 · esc 返回

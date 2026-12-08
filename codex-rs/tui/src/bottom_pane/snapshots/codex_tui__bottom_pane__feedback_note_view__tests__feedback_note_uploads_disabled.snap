@@ -1,0 +1,12 @@
+---
+source: tui/src/bottom_pane/feedback_note_view_tests.rs
+expression: "render(&view, 60)"
+---
+▌ 请详细说明（故障）
+▌
+▌ 已禁用反馈上传。
+▌ 你可以将反馈保存为 ZIP 文件，该文件不会发送给 OpenAI。
+▌
+▌ Review before sharing
+
+⌃s 保存 ZIP · esc 取消

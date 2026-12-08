@@ -1,0 +1,17 @@
+---
+source: tui/src/chatwidget/tests/guardian.rs
+expression: popup
+---
+  自动审批拒绝记录
+  选择要批准的被拒绝操作。
+
+
+
+  操作                      理由
+› curl -sS --data-binary @… Would send a
+                            local source
+                            file to an
+                            external
+                            endpoint.
+
+  enter 选择 · esc 返回

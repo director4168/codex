@@ -1,0 +1,13 @@
+---
+source: tui/src/chatwidget/tests/status_and_layout.rs
+expression: popup
+---
+  即将达到用量上限
+  切换到 gpt-6-luna 以减少点数消耗？
+
+
+› 1. 切换到 gpt-6-luna         Fast and affordable model for easier tasks.
+  2. 保持当前模型
+  3. 保持当前模型（不再显示）  隐藏今后关于切换模型的额度提醒
+
+  enter 选择 · esc 返回

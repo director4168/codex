@@ -1,0 +1,11 @@
+---
+source: tui/src/app/tests/fresh_sparkle_tests.rs
+expression: "snapshots.join(\"\\n\\n\")"
+---
+untouched:
+                            ⠈     ⢀     ⠁                 ⠂
+›⠁让 Codex 帮你完成任务            ⠈      ⠁
+       ⢀            ⠠     ⠄         ⠠          ⢀    ⠠     ⡀
+
+typed then erased:
+› 让 Codex 帮你完成任务

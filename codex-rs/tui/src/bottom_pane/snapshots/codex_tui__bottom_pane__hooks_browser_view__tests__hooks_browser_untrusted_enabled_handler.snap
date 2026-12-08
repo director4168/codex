@@ -1,0 +1,20 @@
+---
+source: tui/src/bottom_pane/hooks_browser_view.rs
+expression: "render_lines(&view, 112)"
+---
+                                                                                                                
+  PreToolUse 个钩子                                                                                             
+  1 个钩子需要审查后才能运行。                                                                                  
+                                                                                                                
+› [!]  1  未命名钩子 · 新增                                                                                     
+                                                                                                                
+  事件      PreToolUse                                                                                          
+  匹配器    Bash                                                                                                
+  来源      用户配置 - /tmp/hooks.json                                                                          
+  命令      ~/bin/untrusted.sh                                                                                  
+  模式      异步                                                                                                
+  超时      30s                                                                                                 
+  信任      新钩子，需要审查                                                                                    
+                                                                                                                
+                                                                                                                
+  t 信任 · esc 返回

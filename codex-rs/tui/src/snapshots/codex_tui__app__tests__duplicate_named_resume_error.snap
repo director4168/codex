@@ -1,0 +1,7 @@
+---
+source: tui/src/app/tests.rs
+expression: rendered
+---
+Existing conversation
+
+■ 多个会话与 'duplicate-label' 匹配（包括 <session UUID> 和 <session UUID>）；请使用会话 UUID 明确指定。

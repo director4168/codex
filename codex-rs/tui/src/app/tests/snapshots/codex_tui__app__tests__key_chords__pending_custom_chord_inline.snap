@@ -1,0 +1,9 @@
+---
+source: tui/src/app/tests/key_chords.rs
+expression: buffer_text(tui.terminal.previous_buffer())
+---
+f12   Esc 取消
+a · 打开智能体控制中心
+⌃t · 打开对话记录
+e · 打开外部编辑器
+… 更多快捷键

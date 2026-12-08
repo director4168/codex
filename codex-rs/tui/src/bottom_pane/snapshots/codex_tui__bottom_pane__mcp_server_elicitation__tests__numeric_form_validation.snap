@@ -1,0 +1,16 @@
+---
+source: tui/src/bottom_pane/mcp_server_elicitation.rs
+expression: snapshot
+---
+
+  字 段  1/5（ 2 个 必 填 项 未 填 写 ）
+  服 务 器 ： server-1
+
+  Complete your order
+
+  amount
+
+  › 9007199254740994
+
+  请 输 入 不 大 于  9007199254740993 的 值 。  | enter 提 交 回 答  | ⌃p / ⌃n 切 换 字 段
+  f6 拒 绝  | esc 取 消

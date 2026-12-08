@@ -1,0 +1,16 @@
+---
+source: tui/src/bottom_pane/tests/actionable_banner_tests.rs
+expression: visible
+---
+                                        
+  Review the release                    
+  Open https://github.com/openai/       
+  codex/pull/12345?diff=split before    
+  continuing.                           
+                                        
+  esc 关闭 · 输入以继续                 
+                                        
+                                        
+› Ask Codex to do anything              
+                                        
+  ? 查看快捷键         上下文剩余 100%

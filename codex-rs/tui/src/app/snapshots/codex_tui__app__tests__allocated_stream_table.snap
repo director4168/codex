@@ -1,0 +1,28 @@
+---
+source: tui/src/app/tests.rs
+expression: normalize_snapshot_paths(frame.as_str())
+---
+history-33
+
+history-34
+
+history-35
+
+history-36
+
+history-37
+
+history-38
+
+history-39
+
+•  Left                  Right
+  ━━━━━━━━━━━━━━━━━━━━  ━━━━━━━━━━━━━━━━━━━━
+   one two three four    red blue green
+   five six seven        white orange
+
+
+› 让 Codex 帮你完成任务
+
+  gpt-test 默认 · /tmp/project
+  ? 查看快捷键

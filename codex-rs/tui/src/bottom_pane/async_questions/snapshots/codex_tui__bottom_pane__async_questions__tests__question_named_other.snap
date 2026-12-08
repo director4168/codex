@@ -1,0 +1,12 @@
+---
+source: tui/src/bottom_pane/async_questions/state_tests.rs
+expression: buffer_text(&buffer)
+---
+
+  第 2 / 2 项
+  Second
+
+  › 1. Other
+    2. 其他（自行填写）
+
+  ⌃] 跳过   ⇧→ 上一问题

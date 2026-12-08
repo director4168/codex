@@ -1,0 +1,87 @@
+---
+source: tui/src/bottom_pane/chat_composer/status_surface_tests.rs
+expression: "snapshots.join(\"\\n---\\n\")"
+---
+"f4"
+
+
+
+
+
+
+
+
+  键盘快捷键  ·  Tab：键盘
+
+  输入                       会话                                 对话记录（需先打开）
+  /        命令              tab      发送消息                    ⌃t            打开对话记录
+  @        引用文件          ⌥,       降低推理强度                f3            查找文本
+  !        Shell 命令        ⌥.       提高推理强度                pgup / pgdn   滚动
+  ⌃j       换行              ⌥← / ⌥→  子智能体（输入框为空时）    ⌃space        开始选择
+  ⌃v       粘贴图片          f4       查看活动                    ⌃home / ⌃end  顶部 / 最新
+  ⌃g       外部编辑器        ⌃c       退出                        ⇧⌥, / ⇧⌥.     顶部 / 最新
+  ⌃r       搜索历史
+  esc esc  编辑上一条消息
+
+  /keymap 自定义
+
+› Ask Codex
+
+  MODEL · ~/project · Context 20% used
+  ? / esc 关闭
+---
+"ctrl-x t"
+
+
+
+
+
+
+
+
+  键盘快捷键  ·  Tab：键盘
+
+  输入                       会话                                 对话记录（需先打开）
+  /        命令              tab      发送消息                    ⌃t            打开对话记录
+  @        引用文件          ⌥,       降低推理强度                f3            查找文本
+  !        Shell 命令        ⌥.       提高推理强度                pgup / pgdn   滚动
+  ⌃j       换行              ⌥← / ⌥→  子智能体（输入框为空时）    ⌃space        开始选择
+  ⌃v       粘贴图片          ⌃x t     查看活动                    ⌃home / ⌃end  顶部 / 最新
+  ⌃g       外部编辑器        ⌃c       退出                        ⇧⌥, / ⇧⌥.     顶部 / 最新
+  ⌃r       搜索历史
+  esc esc  编辑上一条消息
+
+  /keymap 自定义
+
+› Ask Codex
+
+  MODEL · ~/project · Context 20% used
+  ? / esc 关闭
+---
+[]
+
+
+
+
+
+
+
+
+  键盘快捷键  ·  Tab：键盘
+
+  输入                       会话                                 对话记录（需先打开）
+  /        命令              tab      发送消息                    ⌃t            打开对话记录
+  @        引用文件          ⌥,       降低推理强度                f3            查找文本
+  !        Shell 命令        ⌥.       提高推理强度                pgup / pgdn   滚动
+  ⌃j       换行              ⌥← / ⌥→  子智能体（输入框为空时）    ⌃space        开始选择
+  ⌃v       粘贴图片          ⌃c       退出                        ⌃home / ⌃end  顶部 / 最新
+  ⌃g       外部编辑器                                             ⇧⌥, / ⇧⌥.     顶部 / 最新
+  ⌃r       搜索历史
+  esc esc  编辑上一条消息
+
+  /keymap 自定义
+
+› Ask Codex
+
+  MODEL · ~/project · Context 20% used
+  ? / esc 关闭

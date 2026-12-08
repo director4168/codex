@@ -1,0 +1,28 @@
+---
+source: tui/src/app/agents_overview_discovery_tests.rs
+expression: rendered
+---
+  智能体控制中心  分组：状态  g
+   全部 3   需要你处理 0   工作中 0   就绪 0   不活跃 3
+  ────────────────────────────────────────────────────────────────────────────
+      任务                                                   状态    更新时间
+  不活跃  3
+  › ○ Newer Local saved task                                 不活跃  2 分钟前
+    ○ ☁️ Cloud task                                          不活跃  2 分钟前
+    ○ Older Local saved task                                 不活跃  2 分钟前
+
+      显示更多
+
+
+
+
+
+
+
+
+
+
+
+
+
+  ? 帮助 · esc 返回 · ↑/↓ 移动 · enter 打开 · n 新建

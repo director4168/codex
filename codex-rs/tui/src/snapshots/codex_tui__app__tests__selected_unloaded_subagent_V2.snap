@@ -1,0 +1,8 @@
+---
+source: tui/src/app/tests.rs
+expression: "normalize_snapshot_paths(render_bottom_popup(&app.chat_widget, 80))"
+---
+› 正在查看子智能体，无法直接输入
+
+  GPT-6.2-Sol 默认 · /tmp/project · child-1 [worker]
+  ← 打开智能体 · ? 查看快捷键

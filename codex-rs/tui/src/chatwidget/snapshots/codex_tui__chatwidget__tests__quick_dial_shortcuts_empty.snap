@@ -1,0 +1,15 @@
+---
+source: tui/src/chatwidget/tests/quick_dials_tests.rs
+expression: "render_bottom_popup(&chat, 100)"
+---
+  预设
+
+  尚未保存预设。按 n 创建。
+
+  n · 新建   s · 从设置创建   e · 编辑   d · 删除   esc · 关闭
+
+
+› 让 Codex 帮你完成任务
+
+  GPT-5.5 default · /tmp/project
+  ? 查看快捷键

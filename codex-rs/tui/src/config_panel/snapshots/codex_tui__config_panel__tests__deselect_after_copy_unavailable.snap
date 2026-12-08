@@ -1,0 +1,22 @@
+---
+source: tui/src/config_panel/config_panel_tests.rs
+expression: "render(&panel, 50)"
+---
+
+  配置
+  更改会自动保存
+
+   外观   通知   输入   会话   文本选择
+
+  搜索 › 复制后取消选择
+
+› 复制后取消选择  不可用
+
+
+
+
+
+
+  文本选择 · 开启“选中即复制”后可在复制后取消选择
+
+  esc 清空搜索

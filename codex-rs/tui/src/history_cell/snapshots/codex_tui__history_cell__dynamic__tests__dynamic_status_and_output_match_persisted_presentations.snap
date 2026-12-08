@@ -1,0 +1,30 @@
+---
+source: tui/src/history_cell/dynamic_tests.rs
+expression: "snapshots.join(\"\\n\\n\")"
+---
+pending, compact
+• 正在调用 example.inspect
+
+success, compact
+• 已调用 example.inspect
+  └ Found the definition
+
+success, full
+• 已调用 example.inspect
+  └ 参数：{
+      "path": "src/main.rs"
+    }
+    Found the definition
+
+success, raw
+• 已调用 example.inspect
+参数：{"path":"src/main.rs"}
+Found the definition
+
+failure, compact
+• 失败 example.inspect
+  └ Permission denied
+
+unavailable, compact
+• 已调用 example.inspect
+  └ （输出不可用）

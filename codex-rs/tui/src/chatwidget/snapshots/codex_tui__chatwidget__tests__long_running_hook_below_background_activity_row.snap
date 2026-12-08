@@ -1,0 +1,28 @@
+---
+source: tui/src/chatwidget/tests/status_and_layout.rs
+expression: "format!(\"80 columns:\\n{}\\n120 columns:\\n{}\", hook_status_frame(&chat, 80),\nhook_status_frame(&chat, 120),)"
+---
+80 columns:
+"                                                                                "
+"• 运行中 sleep 2                                                                " Hidden by multi-width symbols: [(3, " "), (5, " "), (7, " ")]
+"                                                                                "
+"• 工作中 （0s • esc 中断） · 1 个后台终端正在运行 · /ps 查看 · /stop 关闭       " Hidden by multi-width symbols: [(3, " "), (5, " "), (7, " "), (10, " "), (21, " "), (23, " "), (25, " "), (32, " "), (34, " "), (36, " "), (38, " "), (40, " "), (42, " "), (44, " "), (46, " "), (48, " "), (57, " "), (59, " "), (70, " "), (72, " ")]
+"  └ checking command policy for deployment commands, production credentials, an…"
+"                                                                                "
+"                                                                                "
+"› 让 Codex 帮你完成任务                                                         " Hidden by multi-width symbols: [(3, " "), (12, " "), (14, " "), (16, " "), (18, " "), (20, " "), (22, " ")]
+"                                                                                "
+"  GPT-5.6-Sol 默认 · /tmp/project                                               " Hidden by multi-width symbols: [(15, " "), (17, " ")]
+"  ? 查看快捷键                                                                  " Hidden by multi-width symbols: [(5, " "), (7, " "), (9, " "), (11, " "), (13, " ")]
+120 columns:
+"                                                                                                                        "
+"• 运行中 sleep 2                                                                                                        " Hidden by multi-width symbols: [(3, " "), (5, " "), (7, " ")]
+"                                                                                                                        "
+"• 工作中 （0s • esc 中断） · 1 个后台终端正在运行 · /ps 查看 · /stop 关闭                                               " Hidden by multi-width symbols: [(3, " "), (5, " "), (7, " "), (10, " "), (21, " "), (23, " "), (25, " "), (32, " "), (34, " "), (36, " "), (38, " "), (40, " "), (42, " "), (44, " "), (46, " "), (48, " "), (57, " "), (59, " "), (70, " "), (72, " ")]
+"  └ checking command policy for deployment commands, production credentials, and paths containing 日本語 before continu…" Hidden by multi-width symbols: [(99, " "), (101, " "), (103, " ")]
+"                                                                                                                        "
+"                                                                                                                        "
+"› 让 Codex 帮你完成任务                                                                                                 " Hidden by multi-width symbols: [(3, " "), (12, " "), (14, " "), (16, " "), (18, " "), (20, " "), (22, " ")]
+"                                                                                                                        "
+"  GPT-5.6-Sol 默认 · /tmp/project                                                                                       " Hidden by multi-width symbols: [(15, " "), (17, " ")]
+"  ? 查看快捷键                                                                                                          " Hidden by multi-width symbols: [(5, " "), (7, " "), (9, " "), (11, " "), (13, " ")]

@@ -1,0 +1,14 @@
+---
+source: tui/src/chatwidget/tests/worktree_picker_tests.rs
+expression: "render_bottom_popup(&chat, 80)"
+---
+  托管工作树
+  选择工作树以恢复会话、复制路径或删除
+
+
+
+› Fix settings   已归档 · 更新于 1 天前 · /repo/archived
+  /repo/missing  所属会话不可用 · /repo/missing
+  /repo/empty    未关联会话 · /repo/empty
+
+  enter 选择 · esc 返回

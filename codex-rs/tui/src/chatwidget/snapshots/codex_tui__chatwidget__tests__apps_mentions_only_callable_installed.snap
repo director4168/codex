@@ -1,0 +1,24 @@
+---
+source: tui/src/chatwidget/tests/popups_and_settings.rs
+expression: snapshot
+---
+› Google Drive  [应用] Connected files
+
+  enter 插入 · esc 关闭
+
+› $
+
+  GPT-5.6-Sol 默认 · /tmp/project
+
+--- plugin authentication ---
+  插件
+  已安装 Plugin 插件。
+  应用设置 1/1：% Arabica UAE
+  此会话中已安装。
+
+
+     ChatGPT 应用链接不可用  此应用未提供安装/管理链接
+› 1. 继续                    继续下一个应用
+  2. 跳过剩余应用设置        结束此插件的后续设置流程
+
+  esc 关闭

@@ -1,0 +1,10 @@
+---
+source: tui/src/chatwidget/tests/exec_flow.rs
+expression: combined
+---
+• 已运行 echo preparing
+  └ preparing
+
+• Final response.
+
+  已工作 [duration] • [completion time]

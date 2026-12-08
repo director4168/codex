@@ -1,0 +1,17 @@
+---
+source: tui/src/app/sidebar_document_tests.rs
+expression: guide
+---
+─ ⌃x · 对话 ────────────────────────────────────────────────
+
+面板
+c       主输入框
+s       恢复侧栏
+t       在侧栏打开
+a       控制中心
+
+当前面板
+[       选择对话记录
+p       预设 ›
+
+Esc 取消

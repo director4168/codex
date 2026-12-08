@@ -1,0 +1,13 @@
+---
+source: tui/src/config_panel/config_panel_tests.rs
+expression: "render(&view, 80)"
+---
+
+  视觉效果
+  配置视觉效果
+
+
+› 1. [ ] 动画                   为欢迎界面、工作指示器和过渡启用动画
+     [-] 输入框星光 （已禁用）  开启“动画”后可显示 Astra 任务星光
+
+  enter 切换 · esc 返回

@@ -1,0 +1,5 @@
+---
+source: tui/src/app/tests/permission_shortcuts_tests.rs
+expression: "next_history_message(&mut\nevents).replace(&thread_id.to_string(), \"<THREAD_ID>\")"
+---
+■ 选择权限需要更新版本的应用服务。

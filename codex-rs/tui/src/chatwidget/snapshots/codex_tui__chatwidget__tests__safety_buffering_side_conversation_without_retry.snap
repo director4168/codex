@@ -1,0 +1,11 @@
+---
+source: tui/src/chatwidget/tests/app_server.rs
+expression: popup
+---
+  正在进一步思考此请求
+
+
+› 1. 关闭并继续等待
+  2. 了解更多
+
+  无需操作。Codex 将继续等待，回复准备好后此菜单会自动关闭。

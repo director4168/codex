@@ -1,0 +1,13 @@
+---
+source: tui/src/app/provider_tests.rs
+expression: "render_bottom_popup(&app.chat_widget, 80)"
+---
+  模型提供商
+  当前对话：ollama · 新对话默认值：lmstudio
+
+
+› 1. ○ OpenAI                openai
+  2. 创建自定义提供商或网关
+
+  使用 /new 通过所选提供商开始对话。
+  enter 详情 · space 设为默认 · esc 返回

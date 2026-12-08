@@ -1,0 +1,5 @@
+---
+source: tui/src/chatwidget/tests/review_mode.rs
+expression: last
+---
+■ 目标已达预算上限，本轮已停止。

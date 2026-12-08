@@ -1,0 +1,29 @@
+---
+source: tui/src/external_agent_config_migration/mod.rs
+expression: rendered
+---
+
+  > 选择导入内容
+  选择要导入的项目。
+  Codex 可能会向当前项目文件夹添加文件。
+  现有设置不会更改。
+  主目录
+    [x] 设置
+        将 /Users/alex/.claude/settings.json 导入 /Users/alex/.codex/config.t…
+    [x] 最近的对话会话
+        Import recent Claude Code sessions
+        1 个对话会话: Investigate migration UX
+
+  当前项目：/workspace/project
+    [x] 插件
+        从 .claude/settings.json 导入已启用的插件（4 个市场，6 个插件）
+        • acme-tools: deployer, formatter, 另有 1 项
+        • team-marketplace: asana
+        • debug: sample
+        • 另有 1 个插件市场
+    [x] 指令
+        将 CLAUDE.md 导入 AGENTS.md
+
+  已选择 4 / 4 个项目。
+  › 1. 检查选择
+  按 enter 继续，↑/↓ 移动，b 返回

@@ -1,0 +1,11 @@
+---
+source: tui/src/app/tests/backend_banner_fallback_tests.rs
+expression: normalize_snapshot_paths(rendered)
+---
+  已达用量上限
+  套餐内用量已耗尽。请选择以下选项继续。
+
+
+› 1. Add credits
+
+  enter 选择 · esc 返回

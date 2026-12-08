@@ -1,0 +1,15 @@
+---
+source: tui/src/bottom_pane/selection_popup_common.rs
+expression: "snapshots.join(\"\\n\\n\")"
+---
+width=48
+› 1. 日本語
+  2. Blocked （已禁用）
+
+width=49
+› 1. 日本語              Details
+  2. Blocked （已禁用）  Unavailable
+
+width=80
+› 1. 日本語              Details
+  2. Blocked （已禁用）  Unavailable

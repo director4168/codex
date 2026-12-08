@@ -1,0 +1,8 @@
+---
+source: tui/src/chatwidget/tests/computer_activity_tests.rs
+expression: "lines_to_single_string(&outputs[0].0)"
+---
+• 已操作计算机 · 4 次操作
+  ├ Inspect page 3
+  ├ Inspect page 4
+  └ 另有 2 项 · ⌃t

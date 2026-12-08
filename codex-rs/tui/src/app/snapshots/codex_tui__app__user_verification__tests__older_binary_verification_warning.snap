@@ -1,0 +1,5 @@
+---
+source: tui/src/app/user_verification_tests.rs
+expression: rendered
+---
+⚠ 本地 Codex 程序无法完成用户验证。

@@ -1,0 +1,5 @@
+---
+source: tui/src/bottom_pane/footer.rs
+expression: terminal.backend()
+---
+"                                                                                                计划模式 （⇧tab 切换）  " Hidden by multi-width symbols: [(97, " "), (99, " "), (101, " "), (103, " "), (106, " "), (113, " "), (115, " "), (117, " ")]

@@ -1,0 +1,11 @@
+---
+source: tui/src/chatwidget/tests/questions_tests.rs
+expression: "render_bottom_popup(&chat, 80)"
+---
+• 排队中的后续输入
+
+  Same title?
+
+  My draft for the second question
+
+  enter 提交   ⌃] 跳过   ⇧→ 主输入框

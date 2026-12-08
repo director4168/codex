@@ -1,0 +1,13 @@
+---
+source: tui/src/chatwidget/usage_notice_tests.rs
+expression: "lines.join(\"\\n\")"
+---
+98 columns: ⚠ 5h限额：8% · 1:00 PM 重置 · /status
+97 columns: ⚠ 5h限额：8% · 1:00 PM 重置 · /status
+58 columns: ⚠ 5h限额：8% · /status
+57 columns: ⚠ 5h限额：8% · /status
+38 columns: ⚠ 5h限额：8%
+37 columns: ⚠ 5h限额：8%
+12 columns: ⚠ 5h剩余 8%
+11 columns: ⚠ 5h剩余 8%
+0 columns:

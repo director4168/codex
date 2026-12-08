@@ -1,0 +1,5 @@
+---
+source: tui/src/chatwidget/tests/slash_commands.rs
+expression: "render_bottom_popup(&chat, 80).lines().next().unwrap()"
+---
+› /daybreak  为网络安全工作启用更广泛的访问权限

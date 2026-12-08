@@ -1,0 +1,9 @@
+---
+source: tui/src/history_cell/computer_activity_tests.rs
+expression: "render(&cell, 24)"
+---
+• 已操作计算机 · 5 次操
+  作 · 1 次失败
+  ├ 失败：No browser is…
+  ├ 已截取屏幕 · Captur…
+  └ 另有 3 项 · ⌃t

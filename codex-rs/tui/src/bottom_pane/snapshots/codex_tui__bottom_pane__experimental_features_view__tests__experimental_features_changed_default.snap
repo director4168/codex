@@ -1,0 +1,13 @@
+---
+source: tui/src/bottom_pane/experimental_features_view_tests.rs
+expression: buffer_text(&buffer)
+---
+
+  实验性功能
+  勾选表示已配置启用。部分实验性功能仅对新任务生效，或需要重启 Codex 服务。
+
+
+› [x] Server network_proxy  Description supplied by the server.
+
+
+  space 切换 · enter 保存 · esc 取消

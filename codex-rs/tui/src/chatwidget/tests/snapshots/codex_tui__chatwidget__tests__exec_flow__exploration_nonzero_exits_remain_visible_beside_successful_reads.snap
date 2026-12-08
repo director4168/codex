@@ -1,0 +1,12 @@
+---
+source: tui/src/chatwidget/tests/exec_flow.rs
+expression: active_blob(&chat)
+---
+• 已浏览
+  └ 已读取 first.txt
+    已读取 missing.txt （退出码 1）
+    已读取 later.txt
+    搜索 absent in . （退出码 1）
+    搜索 text in missing.txt （退出码 2）
+    已读取 existing.txt
+    搜索 absent in . （命令退出码 1）

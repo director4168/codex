@@ -1,0 +1,14 @@
+---
+source: tui/src/chatwidget/tests/quick_dials_tests.rs
+expression: "render_bottom_popup(&chat, 80)"
+---
+  从当前设置创建预设
+
+
+     当前模型      保存前请使用 /model 选择可用的推理强度。
+› 1. 当前权限      /permissions :workspace --approval-policy=on-request
+                   --reviewer=auto_review
+     当前终端标题  保存前请使用 /title 选择可用的终端标题项目。
+  2. 当前状态栏    /statusline model --colors
+
+  enter 选择 · esc 返回

@@ -1,0 +1,50 @@
+---
+source: tui/src/history_cell/patches_tests.rs
+expression: "snapshots.join(\"\\n\\n\")"
+---
+patch
+Compact
+• 已编辑 2 files (+6 -1)
+  └ existing.txt (+1 -1)
+    2 -before
+    2 +after
+
+  └ new.txt (+5 -0)
+    1 +one
+    2 +two
+    3 +three
+Full
+• 已编辑 2 files (+6 -1)
+  └ existing.txt (+1 -1)
+    1  context
+    2 -before
+    2 +after
+    3  tail
+
+  └ new.txt (+5 -0)
+    1 +one
+    2 +two
+    3 +three
+    4 +four
+    5 +five
+
+failure
+Compact
+✘ 应用补丁失败
+  └ first
+    second
+    third
+Full
+✘ 应用补丁失败
+  └ first
+    second
+    third
+    fourth diagnostic
+
+missing diagnostics
+Compact
+✘ 应用补丁失败
+  └ （错误详情不可用）
+Full
+✘ 应用补丁失败
+  └ （错误详情不可用）

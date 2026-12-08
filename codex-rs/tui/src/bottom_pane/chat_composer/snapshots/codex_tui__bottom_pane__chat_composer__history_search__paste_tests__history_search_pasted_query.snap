@@ -1,0 +1,9 @@
+---
+source: tui/src/bottom_pane/chat_composer/history_search_paste_tests.rs
+expression: terminal.backend()
+---
+"                                                                      "
+"› git status                                                          "
+"                                                                      "
+"                                                                      "
+"  反向搜索历史：git status  enter 接受 · esc 取消                     " Hidden by multi-width symbols: [(3, " "), (5, " "), (7, " "), (9, " "), (11, " "), (13, " "), (15, " "), (35, " "), (37, " "), (46, " "), (48, " ")]

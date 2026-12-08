@@ -1,0 +1,49 @@
+---
+source: tui/src/markdown_render/mermaid_tests.rs
+expression: "cases.join(\"\\n\\n---\\n\\n\")"
+---
+invalid
+此 Mermaid 图使用了终端渲染器不支持的功能。
+flowchart LR
+A[unfinished
+
+---
+
+unsupported
+此 Mermaid 图使用了终端渲染器不支持的功能。
+pie
+"Cats": 2
+
+---
+
+unsupported shape after supported edges
+此 Mermaid 图使用了终端渲染器不支持的功能。
+flowchart TD
+P --> Q
+A[(Database)]
+
+---
+
+Markdown string after supported edges
+此 Mermaid 图使用了终端渲染器不支持的功能。
+flowchart TD
+P --> Q
+A["`hello **world**`"]
+
+---
+
+too wide
+此
+Mermaid
+图无法适
+应当前终
+端宽度。
+flowchart LR
+A[Request] --> B[Reply]
+
+---
+
+limit
+此 Mermaid 图超出了终端渲染器的大小限制。
+flowchart TD
+A[This label exceeds the forty column limit]

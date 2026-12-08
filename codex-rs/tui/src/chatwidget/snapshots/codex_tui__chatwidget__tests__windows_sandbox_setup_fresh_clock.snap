@@ -1,0 +1,11 @@
+---
+source: tui/src/chatwidget/tests/permissions.rs
+expression: "setup.replace(&chat.config.cwd.display().to_string(), \"[CWD]\")"
+---
+• 正在设置沙箱… （0s）
+  └ 请稍候，这可能需要几分钟
+
+
+› 设置完成前输入已禁用。
+
+  GPT-5.6-Sol 默认 · [CWD]

@@ -1,0 +1,6 @@
+---
+source: tui/src/app/tests/buffered_replay.rs
+expression: rendered
+---
+• 已调用 sample.inspect({})
+  └ 错误：已中断

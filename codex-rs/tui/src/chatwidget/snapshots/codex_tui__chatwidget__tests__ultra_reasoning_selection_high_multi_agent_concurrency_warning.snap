@@ -1,0 +1,7 @@
+---
+source: tui/src/chatwidget/tests/popups_and_settings.rs
+expression: "&warnings[0]"
+---
+⚠ 超强推理可能主动使用多个智能体。此会话配置为 8 个并发线程，最多 7 个子智能体，
+  可能迅速增加用量。建议将
+  features.multi_agent_v2.max_concurrent_threads_per_session 设置为小于 8。

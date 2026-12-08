@@ -1,0 +1,10 @@
+---
+source: tui/src/chatwidget/tests/model_display_name_tests.rs
+expression: "render_bottom_popup(&chat, 80)"
+---
+  选择模型和推理强度
+
+
+› 1. GPT-5.6 Luna （当前）  Custom provider model
+
+  enter 选择 · esc 返回

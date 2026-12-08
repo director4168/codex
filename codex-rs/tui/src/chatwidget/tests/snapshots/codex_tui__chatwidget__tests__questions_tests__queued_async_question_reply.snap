@@ -1,0 +1,14 @@
+---
+source: tui/src/chatwidget/tests/questions_tests.rs
+expression: "render_bottom_popup(&chat, 80)"
+---
+• 排队中的后续输入
+  ↳ > Which way?
+
+    !literal answer
+
+  Any details?
+
+  输入你的回答
+
+  enter 提交   ⌃] 跳过   ⇧→ 主输入框   ⇧← 排队消息

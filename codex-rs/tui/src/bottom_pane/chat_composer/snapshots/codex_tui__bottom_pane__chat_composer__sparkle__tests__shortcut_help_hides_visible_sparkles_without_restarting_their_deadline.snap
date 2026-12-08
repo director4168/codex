@@ -1,0 +1,75 @@
+---
+source: tui/src/bottom_pane/chat_composer/sparkle_tests.rs
+expression: "snapshots.join(\"\\n\\n\")"
+---
+expires during help: false
+initial:
+                            ⠈     ⢀     ⠁                 ⠂
+›⠁Ask Codex to do anything         ⠈      ⠁
+       ⢀            ⠠     ⠄         ⠠          ⢀    ⠠     ⡀
+  ? 查看快捷键                                                 上下文剩余 100%
+shortcut help:
+  键盘快捷键  ·  Tab：键盘
+
+  输入                       会话
+  /        命令              tab      发送消息
+  @        引用文件          ⌥,       降低推理强度
+  !        Shell 命令        ⌥.       提高推理强度
+  ⌃j       换行              ⌥← / ⌥→  子智能体（输入框为空时）
+  ⌃v       粘贴图片          f4       查看活动
+  ⌃g       外部编辑器        ⌃c       退出
+  ⌃r       搜索历史
+  esc esc  编辑上一条消息    对话记录（需先打开）
+                             ⌃t            打开对话记录
+                             f3            查找文本
+                             pgup / pgdn   滚动
+                             ⌃space        开始选择
+                             ⌃home / ⌃end  顶部 / 最新
+                             ⇧⌥, / ⇧⌥.     顶部 / 最新
+
+  /keymap 自定义
+
+› Ask Codex to do anything
+
+  ? / esc 关闭
+after closing:
+                                        ⠁               ⡀   ⠄           ⠄   ⠄
+› Ask Codex to do anything                                   ⠈
+      ⠠                             ⠠        ⢀ ⢀     ⡀                         ⠄
+  ? 查看快捷键                                                 上下文剩余 100%
+
+expires during help: true
+initial:
+                            ⠈     ⢀     ⠁                 ⠂
+›⠁Ask Codex to do anything         ⠈      ⠁
+       ⢀            ⠠     ⠄         ⠠          ⢀    ⠠     ⡀
+  ? 查看快捷键                                                 上下文剩余 100%
+shortcut help:
+  键盘快捷键  ·  Tab：键盘
+
+  输入                       会话
+  /        命令              tab      发送消息
+  @        引用文件          ⌥,       降低推理强度
+  !        Shell 命令        ⌥.       提高推理强度
+  ⌃j       换行              ⌥← / ⌥→  子智能体（输入框为空时）
+  ⌃v       粘贴图片          f4       查看活动
+  ⌃g       外部编辑器        ⌃c       退出
+  ⌃r       搜索历史
+  esc esc  编辑上一条消息    对话记录（需先打开）
+                             ⌃t            打开对话记录
+                             f3            查找文本
+                             pgup / pgdn   滚动
+                             ⌃space        开始选择
+                             ⌃home / ⌃end  顶部 / 最新
+                             ⇧⌥, / ⇧⌥.     顶部 / 最新
+
+  /keymap 自定义
+
+› Ask Codex to do anything
+
+  ? / esc 关闭
+after closing:
+
+› Ask Codex to do anything
+
+  ? 查看快捷键                                                 上下文剩余 100%

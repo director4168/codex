@@ -1,0 +1,12 @@
+---
+source: tui/src/onboarding/bedrock_tests.rs
+expression: render_visible(&state)
+---
+在 AWS GovCloud 中使用 Codex
+
+你正在通过 AWS GovCloud 使用 Codex。请确保你或管理员已阅读应用配置与安全
+指南后再继续。
+
+> 我已了解
+
+  按 enter 继续

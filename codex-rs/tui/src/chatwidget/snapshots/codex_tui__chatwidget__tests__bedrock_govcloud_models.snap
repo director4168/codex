@@ -1,0 +1,11 @@
+---
+source: tui/src/chatwidget/tests/bedrock_catalog_tests.rs
+expression: "render_bottom_popup(&chat, 100)"
+---
+  选择模型和推理强度
+
+
+› 1. GPT-5.6 Terra （当前）  用于智能体编程的旧版均衡模型。
+  2. GPT-5.6 Luna            适合简单任务的旧版快速模型。
+
+  enter 选择 · esc 返回

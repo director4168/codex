@@ -1,0 +1,16 @@
+---
+source: tui/src/chatwidget/tests/app_server.rs
+expression: "super::helpers::render_bottom_popup(&chat, 80)"
+---
+  警告 · 1 / 1 · 警告
+
+  Codex couldn't save diagnostic logs to its local database. Use /feedback
+  with logs included before closing Codex, or run `codex doctor` for
+  diagnostics.
+
+
+
+
+
+
+  k 保留并查看下一条 · ⌃c 忽略并关闭

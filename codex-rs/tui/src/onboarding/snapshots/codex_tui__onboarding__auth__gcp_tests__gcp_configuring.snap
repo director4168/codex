@@ -1,0 +1,7 @@
+---
+source: tui/src/onboarding/gcp_tests.rs
+expression: terminal.backend().to_string()
+---
+> 设置 Google Cloud Vertex AI
+
+  正在验证凭据并保存配置…

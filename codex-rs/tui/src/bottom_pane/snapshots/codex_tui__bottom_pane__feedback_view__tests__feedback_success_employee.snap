@@ -1,0 +1,10 @@
+---
+source: tui/src/bottom_pane/feedback_view.rs
+expression: rendered
+---
+• 反馈已上传。 你可以将此信息分享到 #codex-feedback：
+
+  http://go/codex-feedback-internal
+
+  Sentry 反馈 ID：thread-2
+  Sentry 链接：https://go/codex-feedback/thread-2

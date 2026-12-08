@@ -1,0 +1,14 @@
+---
+source: tui/src/config_panel/config_panel_tests.rs
+expression: "render(&picker, 100)"
+---
+
+  右键粘贴
+  未选中文本时粘贴；自动遵循平台默认行为，开启时也在 macOS 上启用
+
+
+› 1. 自动（默认） （当前）
+  2. 开启
+  3. 关闭
+
+  enter 选择 · esc 返回

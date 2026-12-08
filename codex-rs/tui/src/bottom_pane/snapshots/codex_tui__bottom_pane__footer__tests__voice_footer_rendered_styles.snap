@@ -1,0 +1,45 @@
+---
+source: tui/src/bottom_pane/footer.rs
+expression: "(backend.to_string(), style_runs)"
+---
+(
+    "\"  语音 ● 聆听中 · ctrl+m 静音           \" Hidden by multi-width symbols: [(3, \" \"), (5, \" \"), (10, \" \"), (12, \" \"), (14, \" \"), (26, \" \"), (28, \" \")]\n",
+    [
+        (
+            0,
+            Style::new().fg(Color::Reset).bg(Color::Reset).underline_color(Color::Reset),
+        ),
+        (
+            2,
+            Style::new().fg(Color::Reset).bg(Color::Reset).underline_color(Color::Reset).bold(),
+        ),
+        (
+            3,
+            Style::new().fg(Color::Reset).bg(Color::Reset).underline_color(Color::Reset),
+        ),
+        (
+            4,
+            Style::new().fg(Color::Reset).bg(Color::Reset).underline_color(Color::Reset).bold(),
+        ),
+        (
+            5,
+            Style::new().fg(Color::Reset).bg(Color::Reset).underline_color(Color::Reset),
+        ),
+        (
+            6,
+            Style::new().red().bg(Color::Reset).underline_color(Color::Reset),
+        ),
+        (
+            8,
+            Style::new().fg(Color::Reset).bg(Color::Reset).underline_color(Color::Reset),
+        ),
+        (
+            18,
+            Style::new().fg(Color::Reset).bg(Color::Reset).underline_color(Color::Reset).bold(),
+        ),
+        (
+            24,
+            Style::new().fg(Color::Reset).bg(Color::Reset).underline_color(Color::Reset),
+        ),
+    ],
+)

@@ -1,0 +1,24 @@
+---
+source: tui/src/app/agent_center_tests.rs
+expression: "format!(\"{next_page}\\n\\n{short_page}\")"
+---
+  智能体控制中心  分组：项目  g
+   全部 5   需要你处理 0   工作中 0          ›
+  ────────────────────────────────────────────
+  ↑   任务
+    ○ Paging task 01
+      就绪
+    ○ Paging task 02
+      就绪
+  ↓
+  enter 显示选中项 · ? 帮助 · ↑/↓ 移动
+
+  智能体控制中心  分组：项目  g
+   全部 5   需要你处理 0   工作中 0          ›
+  ────────────────────────────────────────────
+  ↑   任务
+    ○ Paging task 02
+      就绪
+    ○ Paging task 03
+  ↓
+  enter 显示选中项 · ? 帮助 · ↑/↓ 移动

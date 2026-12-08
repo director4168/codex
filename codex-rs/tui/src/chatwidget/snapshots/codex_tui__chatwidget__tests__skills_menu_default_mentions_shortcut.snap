@@ -1,0 +1,12 @@
+---
+source: tui/src/chatwidget/tests/popups_and_settings.rs
+expression: popup
+---
+  技能
+  选择操作
+
+
+› 1. 列出技能       提示：按 $ 可直接打开此列表
+  2. 启用/禁用技能  启用或禁用技能
+
+  enter 选择 · esc 返回

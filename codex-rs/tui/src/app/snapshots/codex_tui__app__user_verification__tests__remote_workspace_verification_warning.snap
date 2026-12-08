@@ -1,0 +1,5 @@
+---
+source: tui/src/app/user_verification_tests.rs
+expression: rendered
+---
+⚠ 远程工作区不支持用户验证。

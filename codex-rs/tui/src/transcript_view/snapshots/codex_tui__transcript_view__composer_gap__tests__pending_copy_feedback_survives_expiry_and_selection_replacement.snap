@@ -1,0 +1,8 @@
+---
+source: tui/src/transcript_view/composer_gap_tests.rs
+expression: "format!(\"Pending after ten seconds\\n{pending_frame}\\nSetup failed\\n{}\",\ntext(&buffer))"
+---
+Pending after ten seconds
+                                        正在复制 13 个字符…
+Setup failed
+                                          复制失败 · 请重试

@@ -1,0 +1,15 @@
+---
+source: tui/src/bottom_pane/request_user_input/mod.rs
+expression: "render_snapshot(&overlay, area)"
+---
+                                                                                
+  仍有未回答的问题，是否提交？                                                  
+  2 个问题未回答                                                                
+                                                                                
+  › 1. 继续  提交（2 个问题未回答）                                             
+    2. 返回  返回第一个未回答的问题                                             
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+  按 enter 确认，或按 esc 返回

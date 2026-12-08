@@ -1,0 +1,18 @@
+---
+source: tui/src/history_cell/computer_activity_tests.rs
+expression: transcript
+---
+• 已调用 cua_repl.js({"title":"Open browser","code":"await cua.getState()"})
+  └ 错误：No browser is available
+
+    ## Computer Use
+    Full tool documentation
+• 已调用 cua_repl.js({"title":"Connect to Chrome","code":"await cua.getState()"})
+  └ connected
+• 已调用 cua_repl.js({"title":"Reproduce the clear-command bug","code":"await cua.getState()"})
+  └ reproduced
+• 已调用 cua_repl.js({"title":"Capture the reproduced bug","code":"await cua.getState()"})
+  └ screenshot metadata
+    已返回图片
+• 已调用 cua_repl.js({"title":"Check the final page","code":"await cua.getState()"})
+  └ checked

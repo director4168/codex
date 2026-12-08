@@ -1,0 +1,16 @@
+---
+source: tui/src/app/agents_overview_discovery_tests.rs
+expression: screen
+---
+  智能体控制中心  分组：项目  g
+   全部 1   需要你处理 0         ›
+  ────────────────────────────────
+
+  /tmp/project  1
+  › ○ Current Cloud chat
+      就绪
+
+
+
+
+  ◌ 正在加载更多任务…

@@ -1,0 +1,8 @@
+---
+source: tui/src/onboarding/gateway_tests.rs
+expression: "screen(&widget, 4)"
+---
+› 保存
+
+* 必填
+请输入应用服务器上的环境变量名称。

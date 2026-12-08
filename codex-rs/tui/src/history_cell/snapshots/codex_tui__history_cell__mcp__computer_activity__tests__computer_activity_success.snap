@@ -1,0 +1,7 @@
+---
+source: tui/src/history_cell/computer_activity_tests.rs
+expression: "render(&cell, 80)"
+---
+• 已操作计算机 · 2 次操作
+  ├ Inspect page
+  └ Reload page

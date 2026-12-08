@@ -1,0 +1,97 @@
+---
+source: tui/src/bottom_pane/approval_overlay/clipping_tests.rs
+expression: "snapshots.join(\"\\n\\n\")"
+---
+bound=true 80x14
+
+  是否运行以下命令？
+
+  环境：local
+
+  原因： A reason requiring review.A reason requiring review.A reason
+  requiring review.A reason requiring review.A reason requiring review.A
+  reason requiring review.A reason requiring review.A reason requiring
+  review.A reason requiring review.A reason requiring review.A reason
+  requiring review.A reason requiring review.A reason requiring review.A
+  [… 34 行] ⌃g 查看全部
+› 1. 是，继续 (y)
+  2. 否，并告诉 Codex 如何调整 (esc)
+  按 enter 确认 或 esc 取消
+
+bound=true 40x10
+
+  是否运行以下命令？
+
+  环境：local
+
+  原因： A reason requiring review.A
+  [… 42 行] ⌃g 查看全部
+› 1. 是，继续 (y)
+  2. 否，并告诉 Codex 如何调整 (esc)
+  按 enter 确认 或 esc 取消
+
+bound=true 40x8
+
+  是否运行以下命令？
+
+  环境：local
+  [… 42 行] ⌃g 查看全部
+› 1. 是，继续 (y)
+  2. 否，并告诉 Codex 如何调整 (esc)
+  按 enter 确认 或 esc 取消
+
+bound=true 40x7
+
+  是否运行以下命令？
+
+  [… 42 行] ⌃g 查看全部
+› 1. 是，继续 (y)
+  2. 否，并告诉 Codex 如何调整 (esc)
+  按 enter 确认 或 esc 取消
+
+bound=false 80x14
+
+  是否运行以下命令？
+
+  环境：local
+
+  原因： A reason requiring review.A reason requiring review.A reason
+  requiring review.A reason requiring review.A reason requiring review.A
+  reason requiring review.A reason requiring review.A reason requiring
+  review.A reason requiring review.A reason requiring review.A reason
+  requiring review.A reason requiring review.A reason requiring review.A
+  [… 34 行]
+› 1. 是，继续 (y)
+  2. 否，并告诉 Codex 如何调整 (esc)
+  按 enter 确认 或 esc 取消
+
+bound=false 40x10
+
+  是否运行以下命令？
+
+  环境：local
+
+  原因： A reason requiring review.A
+  [… 42 行]
+› 1. 是，继续 (y)
+  2. 否，并告诉 Codex 如何调整 (esc)
+  按 enter 确认 或 esc 取消
+
+bound=false 40x8
+
+  是否运行以下命令？
+
+  环境：local
+  [… 42 行]
+› 1. 是，继续 (y)
+  2. 否，并告诉 Codex 如何调整 (esc)
+  按 enter 确认 或 esc 取消
+
+bound=false 40x7
+
+  是否运行以下命令？
+
+  [… 42 行]
+› 1. 是，继续 (y)
+  2. 否，并告诉 Codex 如何调整 (esc)
+  按 enter 确认 或 esc 取消

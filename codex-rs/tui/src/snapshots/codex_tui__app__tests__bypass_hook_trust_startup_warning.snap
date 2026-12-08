@@ -1,0 +1,6 @@
+---
+source: tui/src/app/tests.rs
+expression: rendered
+---
+⚠ 已启用 `--dangerously-bypass-hook-trust`。本次运行中，已启用的钩子可能未经审查
+  便执行。

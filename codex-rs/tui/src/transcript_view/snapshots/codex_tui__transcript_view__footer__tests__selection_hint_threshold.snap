@@ -1,0 +1,31 @@
+---
+source: tui/src/transcript_view/footer_tests.rs
+expression: snapshot
+---
+searching=false · mouse down
+<composer hints>
+
+searching=false · one character
+⌃c 复制 · enter 复制并跟随 · esc 清除
+
+searching=false · back to anchor
+<composer hints>
+
+searching=false · released empty
+<composer hints>
+
+searching=true · mouse down
+查找：
+正在搜索… · 完整对话记录 · esc 取消
+
+searching=true · one character
+查找：
+⌃c 复制 · enter 复制并跟随 · esc 清除
+
+searching=true · back to anchor
+查找：
+正在搜索… · 完整对话记录 · esc 取消
+
+searching=true · released empty
+查找：
+正在搜索… · 完整对话记录 · esc 取消

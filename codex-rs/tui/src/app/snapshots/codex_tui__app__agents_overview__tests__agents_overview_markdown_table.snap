@@ -1,0 +1,28 @@
+---
+source: tui/src/app/agents_overview_tests.rs
+expression: "normalize_agent_center_snapshot(render_bottom_popup(&app.chat_widget, 96))"
+---
+  智能体控制中心  分组：项目  g
+   全部 1   需要你处理 0   工作中 0   就绪 1   不活跃 0                          tab/⇧tab 筛选
+  ────────────────────────────────────────────────────────────────────────────────────────────
+      任务                                            │ 任务详情
+  /tmp/project  1                                     │
+  › ○ Review parser                                   │ Review parser
+      就绪                                            │ ○ 就绪
+                                                      │
+                                                      │ 模型：未知
+                                                      │ 推理：未知
+                                                      │
+                                                      │ 项目
+                                                      │ /tmp/project
+                                                      │
+                                                      │ 最后一条消息
+                                                      │  Check     Result
+                                                      │ ━━━━━━━━  ━━━━━━━━
+                                                      │  Parser    Fixed
+                                                      │
+                                                      │ 提示词
+                                                      │ long prompt long prompt long prompt
+                                                      │ …
+                                                      │
+  ? 帮助 · esc 返回 · ↑/↓ 移动 · enter 打开 · n 新建

@@ -1,0 +1,9 @@
+---
+source: tui/src/thread_transcript/tools_tests.rs
+expression: "snapshots.join(\"\\n\")"
+---
+智能体工具：SpawnAgent · 上次更新时仍在运行
+智能体工具：SendInput · 失败
+智能体工具：CloseAgent · 已中断
+智能体工具：ResumeAgent · 失败
+智能体工具：Wait · 已中断

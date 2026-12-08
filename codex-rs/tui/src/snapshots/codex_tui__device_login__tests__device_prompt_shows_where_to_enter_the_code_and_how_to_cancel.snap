@@ -1,0 +1,17 @@
+---
+source: tui/src/device_login_tests.rs
+expression: terminal.backend().to_string()
+---
+  登录你的网关
+
+  1. 在浏览器中打开此链接
+
+  https://login.example.com/device
+
+  2. 按提示输入此一次性代码
+
+  ABCD-EFGH
+
+  仅当你在 Codex 中发起了此次登录时才继续。如果此代码来自网站或他人，请取消。
+
+  按 esc 取消

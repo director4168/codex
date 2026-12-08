@@ -1,0 +1,8 @@
+---
+source: tui/src/app/tests/active_reconnect_tests.rs
+expression: "render_bottom_popup(&app.chat_widget, 80)"
+---
+› kept draft
+
+  gpt-test 默认
+                                                         计划模式 （⇧tab 切换）

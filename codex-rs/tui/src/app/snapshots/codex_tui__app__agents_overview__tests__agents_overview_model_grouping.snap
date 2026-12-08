@@ -1,0 +1,28 @@
+---
+source: tui/src/app/agents_overview_tests.rs
+expression: "render_bottom_popup(&app.chat_widget,\n100).replace(&test_path_display(\"/tmp/project\"),\n\"/tmp/project\").replace(\"fwd del\", \"del\")"
+---
+  智能体控制中心  分组：模型  g
+   全部 4   需要你处理 0   工作中 0   就绪 4   不活跃 0                              tab/⇧tab 筛选
+  ────────────────────────────────────────────────────────────────────────────────────────────────
+      任务                                                │ 任务详情
+  model-a  2                                              │
+    ○ Recent task                                         │ Legacy task
+      就绪                                                │ ○ 就绪
+    ○ Older task                                          │
+      就绪                                                │ 模型：未知
+                                                          │ 推理：未知
+  model-b  1                                              │
+    ○ Other model                                         │ 项目
+      就绪                                                │ /tmp/project
+                                                          │
+  未知  1                                                 │ 提示词
+  › ○ Legacy task                                         │ Legacy task
+      就绪                                                │
+                                                          │
+                                                          │
+                                                          │
+                                                          │
+                                                          │
+                                                          │
+  ? 帮助 · esc 返回 · ↑/↓ 移动 · enter 打开 · n 新建

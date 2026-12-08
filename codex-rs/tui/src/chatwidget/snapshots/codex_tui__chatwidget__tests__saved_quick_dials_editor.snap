@@ -1,0 +1,10 @@
+---
+source: tui/src/chatwidget/tests/quick_dials_tests.rs
+expression: editor.clone()
+---
+  新预设
+
+› Review the current changes
+  for safety
+
+  enter 选择槽位 · esc 返回

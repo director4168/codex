@@ -1,0 +1,5 @@
+---
+source: tui/src/app/tests/mcp_login_tests.rs
+expression: next_history_message(&mut events)
+---
+• MCP 登录正在启动。请等待完成后再重试。

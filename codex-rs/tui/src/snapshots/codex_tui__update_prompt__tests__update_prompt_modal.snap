@@ -1,0 +1,13 @@
+---
+source: tui/src/update_prompt.rs
+expression: terminal.backend()
+---
+
+  有可用更新 · 0.0.0 → 9.9.9
+  发布说明：https://github.com/openai/codex/releases/latest
+
+› 1. 立即更新（运行 `npm install -g @openai/codex`）                            
+  2. 跳过
+  3. 跳过，直到下个版本
+
+  enter 继续 · esc 跳过

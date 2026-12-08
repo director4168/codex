@@ -1,0 +1,12 @@
+---
+source: tui/src/app/tests.rs
+expression: "render_bottom_popup(&app.chat_widget, 80)"
+---
+      替换目标？
+› 让  新目标：New goal
+
+  GP
+    › 1. 替换当前目标  设置新目标并立即开始
+      2. 取消          保留当前目标
+
+      enter 选择 · esc 返回

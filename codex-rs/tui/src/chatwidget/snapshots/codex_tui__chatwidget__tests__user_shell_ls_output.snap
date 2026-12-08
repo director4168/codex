@@ -1,0 +1,7 @@
+---
+source: tui/src/chatwidget/tests/exec_flow.rs
+expression: blob
+---
+• 你运行了 ls
+  └ file1
+    file2

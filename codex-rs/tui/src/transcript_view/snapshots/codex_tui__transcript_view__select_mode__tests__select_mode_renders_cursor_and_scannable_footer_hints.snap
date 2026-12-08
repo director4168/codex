@@ -1,0 +1,118 @@
+---
+source: tui/src/transcript_view/select_mode_tests.rs
+expression: "format!(\"{buffer:?}\\nunmarked wide: {}\\nunmarked:\\n{footer_buffer:?}\\nunmarked narrow: {}\\nmarked:\\n{marked_buffer:?}\\nmarked wide: {}\\nmarked: {}\\nfind:\\n{find_buffer:?}\\nfind footer: {}\\nfind cursor: {:?}\\nfind marked:\\n{find_marked_buffer:?}\",\nunmarked_wide.text, unmarked_narrow.text, marked_wide.text, marked.text,\nfind_footer_text, find_footer.cursor_column,)"
+---
+Buffer {
+    area: Rect { x: 0, y: 0, width: 32, height: 6 },
+    content: [
+        "alpha beta                      ",
+        "gamma                           ",
+        "                                ",
+        "                                ",
+        "                                ",
+        "                                ",
+    ],
+    styles: [
+        x: 0, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 0, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD | REVERSED,
+        x: 1, y: 1, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+    ]
+}
+unmarked wide: 方向键/hjkl/w/b/e 移动 · home/end/0/$/g/G/⌃home/⌃end 首尾 · pgup/pgdn/⌃b/⌃f/⌃u/⌃d 翻页 · v/space/V/shift+方向键 标记 · / 查找 · n/N 下一个 · enter/q/esc 关闭
+unmarked:
+Buffer {
+    area: Rect { x: 0, y: 0, width: 64, height: 1 },
+    content: [
+        "方向键/hjkl 移动 · v/space/V 标记 · / 查找 · enter/q/esc 关闭   ", // hidden by multi-width symbols: [(1, " "), (3, " "), (5, " "), (13, " "), (15, " "), (30, " "), (32, " "), (39, " "), (41, " "), (58, " "), (60, " ")]
+    ],
+    styles: [
+        x: 0, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD,
+        x: 1, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 2, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD,
+        x: 3, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 4, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD,
+        x: 5, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 6, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD,
+        x: 11, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 13, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 14, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 15, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 16, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 19, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD,
+        x: 28, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 30, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 31, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 32, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 33, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 36, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD,
+        x: 37, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 39, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 40, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 41, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 42, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 45, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD,
+        x: 56, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 58, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 59, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: DIM,
+        x: 60, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+    ]
+}
+unmarked narrow: v 标记 · enter/q 关闭
+marked:
+Buffer {
+    area: Rect { x: 0, y: 0, width: 32, height: 6 },
+    content: [
+        "alpha beta                      ",
+        "gamma                           ",
+        "                                ",
+        "                                ",
+        "                                ",
+        "                                ",
+    ],
+    styles: [
+        x: 0, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: REVERSED,
+        x: 5, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD | REVERSED,
+        x: 6, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+    ]
+}
+marked wide: 方向键/hjkl/w/b/e/shift+方向键 移动 · home/end/0/$/g/G/⌃home/⌃end 首尾 · pgup/pgdn/⌃b/⌃f/⌃u/⌃d 翻页 · v/space/V 标记 · o 交换端点 · / 查找 · y/⌃c 复制 · enter 复制并到最新 · esc 清除 · q 关闭
+marked: y/⌃c 复制 · enter 复制并到最新 · esc 清除 · q 关闭
+find:
+Buffer {
+    area: Rect { x: 0, y: 0, width: 32, height: 6 },
+    content: [
+        "alpha beta                      ",
+        "gamma                           ",
+        "                                ",
+        "                                ",
+        "                                ",
+        "                                ",
+    ],
+    styles: [
+        x: 0, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 5, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD | REVERSED,
+        x: 6, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: REVERSED,
+        x: 10, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+    ]
+}
+find footer: 查找：beta
+enter 确认 · ⌃p 更早 · ⌃n 更新 · 完整对话记录 · esc 取消
+find cursor: Some(10)
+find marked:
+Buffer {
+    area: Rect { x: 0, y: 0, width: 32, height: 6 },
+    content: [
+        "alpha beta                      ",
+        "gamma                           ",
+        "                                ",
+        "                                ",
+        "                                ",
+        "                                ",
+    ],
+    styles: [
+        x: 0, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+        x: 6, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: REVERSED,
+        x: 7, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: BOLD | REVERSED,
+        x: 8, y: 0, fg: Reset, bg: Reset, underline: Reset, modifier: NONE,
+    ]
+}

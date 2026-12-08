@@ -1,0 +1,9 @@
+---
+source: tui/src/chatwidget/tests/slash_commands.rs
+expression: popup
+---
+  重命名会话
+
+› Current project title
+
+  enter 提交 · esc 返回

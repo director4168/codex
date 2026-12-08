@@ -1,0 +1,7 @@
+---
+source: tui/src/app/sidebar_open_in_codex_tests.rs
+expression: sidebar.trim_end()
+---
+ 旁支对话             ×   PLAN.md              ×   智能体对话记录       ×   note.md              ×                +  ›
+ 打开 <workspace>/note.md？
+ ⌃x s 聚焦侧栏

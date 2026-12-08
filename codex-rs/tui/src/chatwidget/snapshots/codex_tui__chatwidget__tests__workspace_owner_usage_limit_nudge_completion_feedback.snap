@@ -1,0 +1,11 @@
+---
+source: tui/src/chatwidget/tests/status_and_layout.rs
+expression: "rendered_cases.join(\"\\n---\\n\")"
+---
+• 已申请提高限额。
+
+---
+• 最近已申请过提高限额。
+
+---
+• 无法申请提高限额。请重试。

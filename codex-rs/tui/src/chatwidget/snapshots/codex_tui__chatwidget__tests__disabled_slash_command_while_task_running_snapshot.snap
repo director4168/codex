@@ -1,0 +1,5 @@
+---
+source: tui/src/chatwidget/tests/exec_flow.rs
+expression: blob
+---
+■ 任务进行期间无法使用 '/resume'。

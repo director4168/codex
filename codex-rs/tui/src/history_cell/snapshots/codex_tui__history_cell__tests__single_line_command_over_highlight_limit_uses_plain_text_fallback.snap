@@ -1,0 +1,9 @@
+---
+source: tui/src/history_cell/tests.rs
+expression: rendered
+---
+• 已运行 AAAAAAAAAAAAAAA
+  │ AAAAAAAAAAAAAAA
+  │ AAAAAAAAAAAAAAA
+  │ … +271 行
+  └ （无输出）

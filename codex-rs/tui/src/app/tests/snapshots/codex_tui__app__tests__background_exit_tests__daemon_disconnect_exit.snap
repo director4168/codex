@@ -1,0 +1,11 @@
+---
+source: tui/src/app/tests/background_exit_tests.rs
+expression: output
+---
+归档会话 THREAD_ID 失败：permission denied
+未能确认会话 PENDING_ID 已归档。
+已断开与此任务的连接。正在进行的工作会继续。
+重新连接，请运行：
+  codex resume THREAD_ID
+停止当前轮次：运行 codex agents，选择此任务，然后按 f10。
+当前累计 token 用量：总计=12 输入=10 输出=2

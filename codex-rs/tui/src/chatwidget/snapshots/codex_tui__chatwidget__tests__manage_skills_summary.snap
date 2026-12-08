@@ -1,0 +1,8 @@
+---
+source: tui/src/chatwidget/tests/skills_summary_tests.rs
+expression: "summaries.join(\"\\n\")"
+---
+enable: • 已启用 2 个技能
+disable: • 已禁用 1 个技能
+mixed: • 已启用 2 个技能，已禁用 1 个技能
+no changes:

@@ -1,0 +1,6 @@
+---
+source: tui/src/history_cell/computer_activity_tests.rs
+expression: "render(&cell, 80)"
+---
+• 正在操作计算机 · 2 次操作
+  └ Load the terminal

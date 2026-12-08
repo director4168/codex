@@ -1,0 +1,61 @@
+---
+source: tui/src/app/tests.rs
+expression: "format!(\"Zoomed\\n{zoomed}\\nRestored\\n{restored}\\nEqualized\\n{equalized}\")"
+---
+Zoomed
+ 旁支对话             ×                                                                                                                                                                                                                                                                               +  ›
+• unfinished answer
+
+
+
+
+
+
+
+
+
+
+
+
+› xchild draft!
+
+  GPT-6.2-Sol 默认 · 智能体
+  tab 将消息加入队列 · esc 中断 · 旁支 来自主会话 · ⌃/ 切换 · ⌃c 关闭
+Restored
+parent-24                                                                                                                                                                                            │ 旁支对话             ×                                                                         +  ›
+                                                                                                                                                                                                     │• unfinished answer
+parent-25                                                                                                                                                                                            │
+                                                                                                                                                                                                     │
+parent-26                                                                                                                                                                                            │
+                                                                                                                                                                                                     │
+parent-27                                                                                                                                                                                            │
+                                                                                                                                                                                                     │
+parent-28                                                                                                                                                                                            │
+                                                                                                                                                                                                     │
+parent-29                                                                                                                                                                                            │
+                                                                                                                                                                                                     │
+                                                                                                                                                                                                     │
+                                                                                                                                                                                                     │
+› xparent draft-!                                                                                                                                                                                    │› xchild draft!
+  second line                                                                                                                                                                                        │
+  GPT-6.2-Sol 默认                                                                                                                                                                                   │  GPT-6.2-Sol 默认 · 智能体
+                                                                                                                                                                                                     │  tab 将消息加入队列 · esc 中断 · 旁支 来自主会话 · ⌃/ 切换 · ⌃c 关闭
+Equalized
+parent-24                                                                                          │ 旁支对话             ×                                                                       +  ›
+                                                                                                   │• unfinished answer
+parent-25                                                                                          │
+                                                                                                   │
+parent-26                                                                                          │
+                                                                                                   │
+parent-27                                                                                          │
+                                                                                                   │
+parent-28                                                                                          │
+                                                                                                   │
+parent-29                                                                                          │
+                                                                                                   │
+                                                                                                   │
+                                                                                                   │
+› xparent draft-!                                                                                  │› xchild draft!
+  second line                                                                                      │
+  GPT-6.2-Sol 默认                                                                                 │  GPT-6.2-Sol 默认 · 智能体
+                                                                                                   │  tab 将消息加入队列 · esc 中断 · 旁支 来自主会话 · ⌃/ 切换 · ⌃c 关闭

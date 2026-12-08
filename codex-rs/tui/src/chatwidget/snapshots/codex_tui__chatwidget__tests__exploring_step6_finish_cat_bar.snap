@@ -1,0 +1,7 @@
+---
+source: tui/src/chatwidget/tests/exec_flow.rs
+expression: active_blob(&chat)
+---
+• 已浏览
+  └ 列出 ls -la
+    已读取 foo.txt, bar.txt

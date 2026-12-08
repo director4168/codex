@@ -1,0 +1,20 @@
+---
+source: tui/src/chatwidget/tests/status_surface_previews.rs
+expression: status_line_popup_snapshot(&mut chat)
+---
+  配置状态栏
+  选择要在状态栏中显示的项目。
+
+  输入以搜索
+
+› 选择状态栏提供程序
+  ───────────────────────
+  [x] 使用主题颜色          应用当前 /theme 的颜色
+  ───────────────────────
+  [x] model-with-reasoning  当前模型名称和推理强度
+  [x] current-dir           当前工作目录
+  [x] thread-name           当前会话名称（未命名时隐藏）
+  [ ] model                 当前模型名称
+↓
+  GPT-5.6-Sol 默认 · /tmp/project · 会话名称
+  enter 选择 · esc 返回

@@ -1,0 +1,12 @@
+---
+source: tui/src/chatwidget/tests/status_and_layout.rs
+expression: popup
+---
+  已达到工作区点数上限
+  工作区点数已耗尽。请联系工作区所有者添加点数。是否通知所有者？
+
+
+  1. 是 (y)
+› 2. 否（默认） (n)
+
+  enter 选择 · esc 返回

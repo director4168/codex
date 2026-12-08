@@ -1,0 +1,15 @@
+---
+source: tui/src/chatwidget/tests/status_command_tests.rs
+expression: session
+---
+  >_ 会话状态                                                           vVERSION
+
+   概览   配置   会话
+
+  会话名称:    Investigate request status
+  协作模式:    Default
+  会话:        019fc8ab-1fb2-7000-8000-000000000001
+
+
+
+  ←/→ 标签页 · ↑/↓/j/k 选择 · c 复制全部 · u 用量设置 · esc 关闭

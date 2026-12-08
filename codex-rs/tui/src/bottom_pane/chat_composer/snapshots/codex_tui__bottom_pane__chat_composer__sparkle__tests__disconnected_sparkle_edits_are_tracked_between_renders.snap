@@ -1,0 +1,27 @@
+---
+source: tui/src/bottom_pane/chat_composer/sparkle_tests.rs
+expression: "snapshots.join(\"\\n\\n\")"
+---
+gpt-6-astra
+before disconnect:
+                            ⠈     ⢀     ⠁                 ⠂
+›⠁Ask Codex to do anything         ⠈      ⠁
+       ⢀            ⠠     ⠄         ⠠          ⢀    ⠠     ⡀
+  ? 查看快捷键                                                 上下文剩余 100%
+after typing and erasing without rendering:
+
+› Ask Codex to do anything
+
+  ? 查看快捷键                                                 上下文剩余 100%
+
+gpt-5.5
+before disconnect:
+
+› Ask Codex to do anything
+
+  ? 查看快捷键                                                 上下文剩余 100%
+after typing and erasing without rendering:
+
+› Ask Codex to do anything
+
+  ? 查看快捷键                                                 上下文剩余 100%

@@ -1,0 +1,28 @@
+---
+source: tui/src/app/daemon_menu_tests.rs
+expression: "render_bottom_popup(&app.chat_widget,\nwidth).replace(r\"C:\\cli-build\\bin\\codex\", \"/x/cli-build/bin/codex\")"
+---
+  智能体控制中心  分组：项目  g
+   全部 0   需要你处理 0   工作中 0   就绪 0   不活跃 0                              tab/⇧tab 筛选
+  ────────────────────────────────────────────────────────────────────────────────────────────────
+  暂无任务                                                │
+                                                          │
+                                                          │
+
+                更新后台服务并退出 Codex？
+                使用来自 /x/cli-build/bin/codex 的 CLI 软件包 v0.0.0。复制完整软件包
+                并固定版本，避免自动更新。
+                这可能重启后台服务，并中断正在进行或排队的工作。
+                Codex 将退出并在此终端更新。完成后请重新启动。
+
+
+              › 1. 取消
+                2. 更新并退出
+
+                enter 选择 · esc 返回
+                                                          │
+                                                          │
+                                                          │
+                                                          │
+                                                          │
+  服务 v0.153.0 < Codex CLI v0.154.0 · /daemon

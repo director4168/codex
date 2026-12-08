@@ -1,0 +1,10 @@
+---
+source: tui/src/chatwidget/realtime/recording_controls_tests.rs
+expression: "meters.join(\"\\n\")"
+---
+麦克风 ██████  codex ▅▅▅▅▅▅
+麦克风 █████  codex ▅▅▅▅▅
+麦克风 ████▅▁  codex ▅▅▅▅██
+麦克风 ███▅▁█  codex ▅▅▅██▁
+麦克风 ██▅▁█▁  codex ▅▅██▁▁
+麦克风 ▁▁▁▁▁▁  codex ▁▁▁▁▁▁

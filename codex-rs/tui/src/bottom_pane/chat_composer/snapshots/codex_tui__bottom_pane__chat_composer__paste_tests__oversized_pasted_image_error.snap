@@ -1,0 +1,5 @@
+---
+source: tui/src/bottom_pane/chat_composer/paste_tests.rs
+expression: message
+---
+■ 粘贴图片失败：image exceeds the 1 GiB input limit

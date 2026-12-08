@@ -1,0 +1,15 @@
+---
+source: tui/src/chatwidget/tests/questions_tests.rs
+expression: "render_bottom_popup(&chat, 80)"
+---
+• 排队中的后续输入
+  ↳ older
+  ↳ newer
+
+  第 2 / 2 项
+  Second?
+
+  › 1. Next
+    2. 其他
+
+  ⌃] 跳过   ⇧→ 上一问题   ⇧← 排队消息

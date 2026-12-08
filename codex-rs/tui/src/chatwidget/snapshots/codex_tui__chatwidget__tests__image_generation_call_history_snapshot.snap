@@ -1,0 +1,11 @@
+---
+source: tui/src/chatwidget/tests/exec_flow.rs
+expression: combined
+---
+• Here is the square.
+
+• 生成的图片：
+  └ A tiny blue square
+  └ 保存位置：file:///tmp/ig-1.png
+
+Worked for 2s

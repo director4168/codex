@@ -1,0 +1,22 @@
+---
+source: tui/src/onboarding/gcp_tests.rs
+expression: terminal.backend().to_string()
+---
+> 设置 Google Cloud Vertex AI
+
+  输入运行 Codex 的主机上的绝对文件路
+径，或按 Enter 使用应用默认凭据（ADC）。
+
+  凭据文件（可选）：relative-adc.json
+
+  使用 Google Cloud CLI 设置 ADC，请运行
+  gcloud auth application-default login
+
+
+
+
+
+  enter 设置 · esc 返回
+
+provider credential_file must be an
+absolute path

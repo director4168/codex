@@ -1,0 +1,5 @@
+---
+source: tui/src/clipboard_copy/routing_tests.rs
+expression: "result.err().expect(\"empty selection should fail\")"
+---
+没有可复制的内容：所选内容为空

@@ -1,0 +1,20 @@
+---
+source: tui/src/chatwidget/tests/status_surface_previews.rs
+expression: terminal_title_popup_snapshot(&mut chat)
+---
+  配置终端标题
+  选择要在终端标题中显示的项目。
+
+  输入以搜索
+
+› [x] project-name   项目名称（无项目时使用当前目录名）
+  [x] thread-title   当前会话标题，未命名时显示会话标识符
+  [x] task-progress  update_plan 的最新任务进度（尚无数据时隐藏）
+  [x] daybreak       此会话是否启用了 Daybreak
+  [ ] app-name       Codex 应用名称
+  [ ] current-dir    当前工作目录
+  [ ] activity       工作时显示动画，受阻时显示需要操作的提示
+  [ ] run-state      简短的会话运行状态（就绪、工作中、思考中）
+↓
+  project | Mixed preview thread | 任务 0/0 | Daybreak 开启
+  space 切换 · ←/→ 调整顺序 · enter 保存 · esc 取消

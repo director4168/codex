@@ -1,0 +1,8 @@
+---
+source: tui/src/chatwidget/tests/exec_flow.rs
+expression: "rendered.join(\"\\n---\\n\")"
+---
+• 运行中 sleep 5
+
+---
+• 正在调用 server.tool()

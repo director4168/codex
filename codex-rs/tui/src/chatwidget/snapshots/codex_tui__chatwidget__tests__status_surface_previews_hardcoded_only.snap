@@ -1,0 +1,6 @@
+---
+source: tui/src/chatwidget/tests/status_surface_previews.rs
+expression: snapshot
+---
+status line: my-project · feat/awesome-feature · 会话标题 · 权限未知 · 审批模式未知
+terminal title: 会话标题 | feat/awesome-feature | 任务 0/0

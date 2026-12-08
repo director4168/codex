@@ -1,0 +1,45 @@
+---
+source: tui/src/bottom_pane/multi_select_picker.rs
+expression: "snapshots.join(\"\\n\\n\")"
+---
+height=1
+  space 切 换  · ←/→ 调 整 顺 序  · enter 保 存  · esc 取 消
+
+height=2
+
+  space 切 换  · ←/→ 调 整 顺 序  · enter 保 存  · esc 取 消
+
+height=3
+
+  输 入 以 搜 索
+  space 切 换  · ←/→ 调 整 顺 序  · enter 保 存  · esc 取 消
+
+height=4
+
+  输 入 以 搜 索
+› [ ] field-11
+  space 切 换  · ←/→ 调 整 顺 序  · enter 保 存  · esc 取 消
+
+height=5
+
+  输 入 以 搜 索
+  [ ] field-10
+› [ ] field-11
+  space 切 换  · ←/→ 调 整 顺 序  · enter 保 存  · esc 取 消
+
+height=6
+
+  输 入 以 搜 索
+↑
+› [ ] field-11
+
+  space 切 换  · ←/→ 调 整 顺 序  · enter 保 存  · esc 取 消
+
+height=7
+
+  输 入 以 搜 索
+↑
+  [ ] field-10
+› [ ] field-11
+
+  space 切 换  · ←/→ 调 整 顺 序  · enter 保 存  · esc 取 消

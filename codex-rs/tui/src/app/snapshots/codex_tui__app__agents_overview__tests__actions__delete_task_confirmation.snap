@@ -1,0 +1,28 @@
+---
+source: tui/src/app/agents_overview_actions_tests.rs
+expression: "normalize_agent_center_snapshot(render_bottom_popup(&app.chat_widget, 80))"
+---
+  智能体控制中心  分组：项目  g
+   全部 1   需要你处理 0   工作中 0   就绪 1   不活跃 0
+  ────────────────────────────────────────────────────────────────────────────
+      任务                                                     状态  更新时间
+  /tmp/project  1
+  › ○ Current task                                             就绪  2 分钟前
+
+
+      永久删除“Current task”？
+      这将停止正在进行的工作，并永久删除此任务、子智能体及已保存的旁支对
+      话。
+
+
+    › 1. 取消
+      2. 永久删除任务和历史记录
+
+      enter 选择 · esc 返回
+
+
+
+
+
+
+  ? 帮助 · esc 返回 · ↑/↓ 移动 · enter 打开 · n 新建

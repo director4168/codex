@@ -1,0 +1,10 @@
+---
+source: tui/src/transcript_view/footer_tests.rs
+expression: "hints.join(\"\\n\")"
+---
+32 columns, LoadingOlder: 正在搜索更早的历史… · esc 取消
+32 columns, LoadingBeginning: 正在搜索更早的历史… · esc 取消
+32 columns, Failed: 历史不可用 · ⌃p 重试 · esc 取消
+12 columns, LoadingOlder: esc 取消
+12 columns, LoadingBeginning: esc 取消
+12 columns, Failed: esc 取消

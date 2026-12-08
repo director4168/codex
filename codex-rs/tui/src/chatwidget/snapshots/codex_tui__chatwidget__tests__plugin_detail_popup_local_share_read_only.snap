@@ -1,0 +1,20 @@
+---
+source: tui/src/chatwidget/tests/popups_and_settings.rs
+expression: strip_osc8_for_snapshot(&popup)
+---
+  插件
+  Docs · 可安装 · 本地
+  与此应用共享的数据受其以下条款约束：服务条款和隐私政策. 了解更多.
+  Workspace docs.
+
+
+› 1. 返回插件列表  返回插件列表
+  2. 安装插件      立即安装此插件
+     来源          本地
+     身份验证      安装时验证
+     版本          远程 7
+     共享          私有 · 创建者 Test User · https://chatgpt.com/codex/plugins/share/docs
+     技能          无插件技能
+     钩子          无插件钩子
+↓
+  esc 关闭

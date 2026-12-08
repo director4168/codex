@@ -1,0 +1,13 @@
+---
+source: tui/src/bottom_pane/warnings_view_tests.rs
+expression: "draw(&view, 32, 9)"
+---
+
+  警告 · 1 / 2 · MCP · example
+
+  Review https://github.com/
+  openai/codex/pull/12345?
+  diff=split before
+  continuing.
+
+  k 保留并查看下一条

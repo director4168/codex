@@ -1,0 +1,10 @@
+---
+source: tui/src/chatwidget/tests/exec_flow.rs
+expression: combined
+---
+$ just fix
+
+• 已等待后台终端 · just fix
+
+↳ 已与后台终端交互 · just fix
+  └ ls

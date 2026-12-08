@@ -1,0 +1,5 @@
+---
+source: tui/src/app/tests.rs
+expression: rendered
+---
+⚠ 出于安全考虑，网络安全模型默认使用“代我审批”。

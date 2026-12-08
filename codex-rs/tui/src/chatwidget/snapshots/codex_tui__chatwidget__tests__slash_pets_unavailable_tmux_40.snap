@@ -1,0 +1,14 @@
+---
+source: tui/src/chatwidget/tests/slash_commands.rs
+expression: "render_bottom_popup(&chat, 40)"
+---
+  宠物不可用
+  此 tmux
+  窗格无法使用宠物。请以全屏运行 Codex
+  并设置 allow-passthrough all，或在
+  tmux 外运行。
+
+
+› 1. 关闭
+
+  enter 选择 · esc 返回

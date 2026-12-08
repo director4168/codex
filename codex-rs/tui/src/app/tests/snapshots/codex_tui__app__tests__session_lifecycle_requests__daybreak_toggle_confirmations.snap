@@ -1,0 +1,7 @@
+---
+source: tui/src/app/tests/session_lifecycle_requests.rs
+expression: "confirmations.join(\"\\n\\n\")"
+---
+• Daybreak 开启。对新轮次生效。
+
+• Daybreak 关闭。对新轮次生效。

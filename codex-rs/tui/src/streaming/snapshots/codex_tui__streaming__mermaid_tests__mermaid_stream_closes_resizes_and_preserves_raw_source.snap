@@ -1,0 +1,84 @@
+---
+source: tui/src/streaming/mermaid_tests.rs
+expression: "stages.join(\"\\n\\n---\\n\\n\")"
+---
+Before.
+
+
+---
+
+Before.
+
+flowchart LR
+A["Codex reply<br/>completed"] --> B["Rendered in Ghostty"]
+
+---
+
+Before.
+
+┌─────────────┐  ┌─────────────────────┐
+│ Codex reply │  │ Rendered in Ghostty │
+│ completed   │  │                     │
+└┬────────────┘  └┬────────────────────┘
+ │                ▲
+ │                │
+ │                │
+ │                │
+ └────────────────┘
+
+---
+
+Before.
+
+┌─────────────┐  ┌─────────────────────┐
+│ Codex reply │  │ Rendered in Ghostty │
+│ completed   │  │                     │
+└┬────────────┘  └┬────────────────────┘
+ │                ▲
+ │                │
+ │                │
+ │                │
+ └────────────────┘
+
+After.
+
+---
+
+Before.
+
+此
+Mermaid
+图无法适
+应当前终
+端宽度。
+flowchart LR
+A["Codex reply<br/>completed"] --> B["Rendered in Ghostty"]
+
+After.
+
+---
+
+Before.
+
+```mermaid
+flowchart LR
+A["Codex reply<br/>completed"] --> B["Rendered in Ghostty"]
+```
+
+After.
+
+---
+
+Before.
+
+┌─────────────┐  ┌─────────────────────┐
+│ Codex reply │  │ Rendered in Ghostty │
+│ completed   │  │                     │
+└┬────────────┘  └┬────────────────────┘
+ │                ▲
+ │                │
+ │                │
+ │                │
+ └────────────────┘
+
+After.

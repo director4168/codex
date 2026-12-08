@@ -1,0 +1,16 @@
+---
+source: tui/src/model_migration.rs
+expression: terminal.backend()
+---
+
+  Codex 已升级。欢迎使用 gpt-5.1-codex-max。
+
+  Upgrade to gpt-5.2-codex for the latest and greatest
+  agentic coding model.
+
+  你也可以继续使用 gpt-5.1-codex-mini。
+
+› 1. 尝试新模型                                             
+  2. 使用现有模型
+
+  enter/esc 确认 · ⌃c 退出

@@ -1,0 +1,10 @@
+---
+source: tui/src/chatwidget/tests/permissions.rs
+expression: "render_bottom_popup(&chat, 80)"
+---
+  更新模型权限
+
+
+›    正在加载权限配置…
+
+  enter 选择 · esc 返回

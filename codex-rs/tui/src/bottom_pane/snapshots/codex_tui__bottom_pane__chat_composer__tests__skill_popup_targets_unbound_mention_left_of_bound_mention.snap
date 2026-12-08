@@ -1,0 +1,13 @@
+---
+source: tui/src/bottom_pane/chat_composer.rs
+expression: terminal.backend()
+---
+"                                                                                                    "
+"› unbound-skill  [技能] Example skill used in tests.                                                " Hidden by multi-width symbols: [(19, " "), (21, " ")]
+"                                                                                                    "
+"  enter 插入 · esc 关闭                                                                             " Hidden by multi-width symbols: [(9, " "), (11, " "), (20, " "), (22, " ")]
+"                                                                                                    "
+"› $unbound-skill  $bound-skill continue                                                             "
+"                                                                                                    "
+"                                                                                                    "
+"                                                                                   上下文剩余 100%  " Hidden by multi-width symbols: [(84, " "), (86, " "), (88, " "), (90, " "), (92, " ")]

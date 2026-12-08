@@ -1,0 +1,28 @@
+---
+source: tui/src/app/agents_overview_tests.rs
+expression: "render_bottom_popup(&app.chat_widget,\n96).replace(&format!(\"{project}  2\"),\n&normalized_group).replace(&project, \"/tmp/project\")"
+---
+  智能体控制中心  分组：项目  g
+   全部 2   需要你处理 1   工作中 0   就绪 0   不活跃 1                          tab/⇧tab 筛选
+  ────────────────────────────────────────────────────────────────────────────────────────────
+      任务                                            │ 任务详情
+  /tmp/project  2                                     │
+    ● Repair authentication                           │ Investigate parser
+      需要输入                                        │ ○ 不活跃
+  › ○ Investigate parser                              │
+      不活跃                                          │ 模型：provider/provider/provider/prov…
+                                                      │ 推理：deliberatedeliberatedeliberated…
+                                                      │
+                                                      │ 项目
+                                                      │ /tmp/project
+                                                      │
+                                                      │ 最后一条消息
+                                                      │ Found the regression in the parser.
+                                                      │ Found the regression in the parser.
+                                                      │ Found the regression in the parser.
+                                                      │ …
+                                                      │
+                                                      │ 提示词
+                                                      │ Investigate parser
+                                                      │ …
+  ? 帮助 · esc 返回 · ↑/↓ 移动 · enter 打开 · n 新建

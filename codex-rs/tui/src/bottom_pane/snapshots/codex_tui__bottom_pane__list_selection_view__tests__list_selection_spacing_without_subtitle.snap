@@ -1,0 +1,11 @@
+---
+source: tui/src/bottom_pane/list_selection_view.rs
+expression: render_lines(&view)
+---
+  Select Approval Mode                          
+                                                
+                                                
+› 1. Read Only （当前）  Codex can read files   
+  2. Full Access         Codex can edit files   
+                                                
+  按 enter 确认，或按 esc 返回

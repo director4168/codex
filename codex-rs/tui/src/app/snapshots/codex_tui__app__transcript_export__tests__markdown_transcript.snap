@@ -1,0 +1,39 @@
+---
+source: tui/src/app/transcript_export_tests.rs
+expression: "render_markdown_transcript(&cells).expect(\"exported transcript\")"
+---
+# Codex 对话
+
+## 用户
+
+Explain **the change**
+
+## 助手
+
+```rust
+let answer = 42;
+```
+
+## 计划
+
+completed plan
+
+## 活动
+
+    $ cargo test
+
+## 活动
+
+    ■ Export failed: missing parent
+
+## 活动
+
+    • Try pasting. If the text isn’t there, use /export to save the chat.
+
+## 用户
+
+[Image #1]
+
+## 用户
+
+[Image #1] describe this

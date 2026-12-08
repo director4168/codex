@@ -1,0 +1,20 @@
+---
+source: tui/src/bottom_pane/hooks_browser_view.rs
+expression: text
+---
+
+  钩子
+  来自配置和已启用插件的生命周期钩子。
+
+  事件                活跃/已安装
+↑
+  UserPromptSubmit    0/0
+  SubagentStart       0/0
+  SubagentStop        0/0
+  Stop                0/0
+  Interrupt           0/0
+  PreModelRequest     0/0
+› PostModelRequest    0/0
+
+
+  enter 详情 · esc 关闭

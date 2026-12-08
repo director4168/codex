@@ -1,0 +1,8 @@
+---
+source: tui/src/onboarding/gateway_tests.rs
+expression: "screen(&widget, 4)"
+---
+› 保存
+请输入环境变量名称，例如 TEAM_API_KEY。
+
+* 必填

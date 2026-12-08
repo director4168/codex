@@ -1,0 +1,21 @@
+---
+source: tui/src/app/tests.rs
+expression: "format!(\"Archived:\\n{archived_picker}\\nUnarchived:\\n{}\",\nrender_bottom_popup(&app.chat_widget,\n80)).replace(&archived_thread_id.to_string(), \"[archived]\")"
+---
+Archived:
+  子智能体
+  选择要查看的智能体。⌥← 上一个，⌥→ 下一个。
+
+
+› 1. • 主会话 [默认] （当前）  00000000-0000-0000-0000-000000000123
+
+  enter 选择 · esc 返回
+Unarchived:
+  子智能体
+  选择要查看的智能体。⌥← 上一个，⌥→ 下一个。
+
+
+› 1. • 主会话 [默认] （当前）   00000000-0000-0000-0000-000000000123
+  2. • Missed archive [worker]  [archived]
+
+  enter 选择 · esc 返回

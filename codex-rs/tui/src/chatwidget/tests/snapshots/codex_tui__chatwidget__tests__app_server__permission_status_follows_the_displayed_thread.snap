@@ -1,0 +1,7 @@
+---
+source: tui/src/chatwidget/tests/app_server.rs
+expression: "format!(\"{before}\\n{unknown}\\n{confirmed}\")"
+---
+只读 · never | 只读（never）
+<hidden> | 未知
+restricted · 代我审批 | 配置 restricted（代我审批）

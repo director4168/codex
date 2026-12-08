@@ -1,0 +1,28 @@
+---
+source: tui/src/app/agents_overview_tests.rs
+expression: "normalize_agent_center_snapshot(render_bottom_popup(&app.chat_widget, 80,))"
+---
+  智能体控制中心  分组：项目
+   全部 0   需要你处理 0   工作中 0   就绪 0   不活跃 0
+  ────────────────────────────────────────────────────────────────────────────
+  暂无任务
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  正在创建工作树…

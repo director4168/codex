@@ -1,0 +1,34 @@
+---
+source: tui/src/analytics/chat_panel_tests.rs
+expression: output
+---
+" 用量 · Enterprise                                                                                            " Hidden by multi-width symbols: [(2, " "), (4, " ")]
+"  1 概览   2 点数   3 Tokens   4 插件   5 技能   6 对话                                                       " Hidden by multi-width symbols: [(5, " "), (7, " "), (14, " "), (16, " "), (34, " "), (36, " "), (43, " "), (45, " "), (52, " "), (54, " ")]
+" ──────────────────────────────────────────────────────────────────────────────────────────────────────────── "
+"                                                                                                              "
+"                                                                                                              "
+" 过去 30 天内活跃 · 按累计点数排序                                                                            " Hidden by multi-width symbols: [(2, " "), (4, " "), (10, " "), (12, " "), (14, " "), (16, " "), (21, " "), (23, " "), (25, " "), (27, " "), (29, " "), (31, " "), (33, " ")]
+" 2 个对话的预估用量不可用                                                                                     " Hidden by multi-width symbols: [(4, " "), (6, " "), (8, " "), (10, " "), (12, " "), (14, " "), (16, " "), (18, " "), (20, " "), (22, " "), (24, " ")]
+"                                                                                                              "
+"   对话                                                                                  累计点数             " Hidden by multi-width symbols: [(4, " "), (6, " "), (90, " "), (92, " "), (94, " "), (96, " ")]
+" › Create a comprehensive list of areas to investigate across the runtime and describe ho… 120.00             "
+"   ──────────────────────────────────────────────────────────────────────────────────────────────             "
+"     Create a comprehensive list of areas to investigate across the runtime and describe how each             "
+"     area affects performance in a long conversation                                                          "
+"   模型                                                推理强度      速度                    点数             " Hidden by multi-width symbols: [(4, " "), (6, " "), (56, " "), (58, " "), (60, " "), (62, " "), (70, " "), (72, " "), (94, " "), (96, " ")]
+"   GPT-5.6-Sol                                         高            标准                  120.00             " Hidden by multi-width symbols: [(56, " "), (70, " "), (72, " ")]
+"                                                                                                              "
+"   对话用量不可用                                                                               —             " Hidden by multi-width symbols: [(4, " "), (6, " "), (8, " "), (10, " "), (12, " "), (14, " "), (16, " ")]
+"   对话用量不可用                                                                               —             " Hidden by multi-width symbols: [(4, " "), (6, " "), (8, " "), (10, " "), (12, " "), (14, " "), (16, " ")]
+"   Launch readiness review                                                                  85.00             "
+"   Plan the week                                                                             0.00             "
+"                                                                                                              "
+" 显示 1–5 / 5 个对话                                                                                          " Hidden by multi-width symbols: [(2, " "), (4, " "), (15, " "), (17, " "), (19, " ")]
+" 本地对话 · 不含已归档对话及子智能体用量                                                                      " Hidden by multi-width symbols: [(2, " "), (4, " "), (6, " "), (8, " "), (13, " "), (15, " "), (17, " "), (19, " "), (21, " "), (23, " "), (25, " "), (27, " "), (29, " "), (31, " "), (33, " "), (35, " "), (37, " "), (39, " ")]
+"                                                                                                              "
+"                                                                                                              "
+"                                                                                                              "
+"                                                                                                              "
+"                                                                                                              "
+" ↑/↓ 行 · enter 详情 · esc 返回                                                                               " Hidden by multi-width symbols: [(6, " "), (17, " "), (19, " "), (28, " "), (30, " ")]
+" tab/1–6 报表 · z 总览 · ? 帮助 · R 刷新                                                                      " Hidden by multi-width symbols: [(10, " "), (12, " "), (19, " "), (21, " "), (28, " "), (30, " "), (37, " "), (39, " ")]

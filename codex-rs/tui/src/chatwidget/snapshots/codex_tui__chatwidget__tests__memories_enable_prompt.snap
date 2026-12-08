@@ -1,0 +1,13 @@
+---
+source: tui/src/chatwidget/tests/popups_and_settings.rs
+expression: "render_bottom_popup(&chat, 80)"
+---
+      启用记忆？
+› 让  此 TUI 会话中已禁用记忆。
+
+  GP
+    › 1. 是，启用  保存到服务器并用于新会话，不更改此会话
+      2. 暂不      保持记忆禁用
+
+      了解更多：https://developers.openai.com/codex/memories
+      enter 选择 · esc 返回

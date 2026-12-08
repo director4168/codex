@@ -1,0 +1,5 @@
+---
+source: tui/src/history_cell/search_tests.rs
+expression: "display[0].to_string()"
+---
+• 已搜索 在 https://example.com…

@@ -1,0 +1,13 @@
+---
+source: tui/src/chatwidget/tests/usage.rs
+expression: "render_bottom_popup(&chat, 80)"
+---
+      使用此重置机会？
+  用  Full reset (Weekly + 5 hr) · 于 09:39（18 Jun 2026）过期
+  1
+
+      1. 是，使用重置机会  Reset your weekly and 5-hour usage limits.
+› 1.› 2. 否，返回          选择其他重置机会
+  2.
+      enter 确认 · esc 返回
+  enter 选择 · esc 返回

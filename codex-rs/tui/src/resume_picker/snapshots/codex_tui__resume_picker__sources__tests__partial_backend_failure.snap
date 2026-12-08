@@ -1,0 +1,5 @@
+---
+source: tui/src/resume_picker/sources_tests.rs
+expression: terminal.backend().to_string()
+---
+无法加载某个后端。请重新打开选择器重试。

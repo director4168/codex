@@ -1,0 +1,10 @@
+---
+source: tui/src/inline_visualization_tests.rs
+expression: snapshot_text
+---
+• Before
+
+  在浏览器中打开 chart 可视化
+  file://<viewer-path>
+
+  After

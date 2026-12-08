@@ -1,0 +1,28 @@
+---
+source: tui/src/app/warning_notice_tests.rs
+expression: screen(&tui)
+---
+
+
+
+
+
+
+
+
+
+
+
+
+  警告 · 1 / 1 · 启动
+
+  当前以管理员身份运行：共享后台服务已禁用。如需启用，请在无管理员权限的终端中
+  重启 Codex。
+
+
+
+
+
+
+
+  k 保留并查看下一条 · ⌃c 忽略并关闭

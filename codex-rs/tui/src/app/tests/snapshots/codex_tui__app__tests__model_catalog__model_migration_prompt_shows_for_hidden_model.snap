@@ -1,0 +1,11 @@
+---
+source: tui/src/app/tests/model_catalog.rs
+expression: model_migration_copy_to_plain_text(&copy)
+---
+Codex 已升级。欢迎使用 GPT-5.5。
+
+建议从 gpt-5.2 切换到 gpt-5.5。
+
+旧版编程模型。
+
+你也可以继续使用 gpt-5.2。

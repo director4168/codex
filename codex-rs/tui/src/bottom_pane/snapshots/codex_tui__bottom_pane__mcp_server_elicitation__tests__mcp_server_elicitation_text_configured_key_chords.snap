@@ -1,0 +1,13 @@
+---
+source: tui/src/bottom_pane/mcp_server_elicitation.rs
+expression: snapshot
+---
+
+  字 段  1/1（ 1 个 必 填 项 未 填 写 ）
+  服 务 器 ： server-1
+
+  Enter a name
+
+  › 输 入 你 的 回 答
+
+  ⌃x enter 提 交  | f6 拒 绝  | esc 取 消

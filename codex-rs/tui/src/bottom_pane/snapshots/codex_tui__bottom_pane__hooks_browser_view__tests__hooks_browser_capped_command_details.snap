@@ -1,0 +1,22 @@
+---
+source: tui/src/bottom_pane/hooks_browser_view.rs
+expression: "render_lines(&view, 44)"
+---
+                                            
+  PreToolUse 个钩子                         
+  开启或关闭钩子。更改会自动保存。          
+                                            
+› [x]  1  Check shell commands before allow…
+                                            
+  事件      PreToolUse                      
+  匹配器    Bash                            
+  来源      用户配置 - /tmp/h.json          
+  命令      one two three four five six     
+            seven eight nine ten eleven     
+            twelve thirteen fourteen…       
+  模式      同步                            
+  超时      30s                             
+  信任      已信任                          
+                                            
+                                            
+  space/enter 切换 · esc 返回

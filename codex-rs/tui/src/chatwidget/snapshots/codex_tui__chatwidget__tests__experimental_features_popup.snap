@@ -1,0 +1,15 @@
+---
+source: tui/src/chatwidget/tests/popups_and_settings.rs
+expression: popup
+---
+  实验性功能
+  勾选表示已配置启用。部分实验性功能仅对新任务生效，或需要重启 Codex 服务。
+
+
+› [ ] JavaScript 交互环境  启用基于 Node 的持久 JavaScript REPL，用于交互式网站
+                           调试及其他内联 JavaScript 执行功能。
+  [x] Shell 工具           允许模型执行 shell 命令。
+  [ ] 语音对话             通过 /voice 与 Codex 语音交流。
+
+
+  space 切换 · enter 保存 · esc 取消

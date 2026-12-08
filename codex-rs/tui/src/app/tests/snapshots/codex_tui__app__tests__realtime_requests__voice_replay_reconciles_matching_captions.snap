@@ -1,0 +1,30 @@
+---
+source: tui/src/app/tests/realtime_requests.rs
+expression: "normalize_voice_snapshot_directory(&rendered, &app.config.cwd)"
+---
+
+  >_ OpenAI Codex (v0.0.0)
+     /tmp/project
+
+  欢迎使用Codex，此版本由director_Carter（邮箱：director4168@163.com）汉化。您可
+以描述一个任务，或尝试一下命令
+
+  /init - 创建包含 Codex 项目说明的 AGENTS.md 文件
+  /status - 显示当前会话配置
+  /permissions - 选择 Codex 可以执行的操作
+  /model - 选择模型和推理强度
+  /review - 审查修改并查找问题
+
+› show <code> & tests
+
+• spoken answer
+
+› typed words
+
+
+› show <code> & tests
+
+
+› typed words
+
+• different caption

@@ -1,0 +1,11 @@
+---
+source: tui/src/chatwidget/tests/permissions.rs
+expression: "render_bottom_popup(&chat, 100)"
+---
+  更新模型权限
+  服务器未返回权限配置。
+
+
+›    current-profile （当前） （已禁用）  当前权限配置（已禁用：此服务器不支持）
+
+  enter 选择 · esc 返回

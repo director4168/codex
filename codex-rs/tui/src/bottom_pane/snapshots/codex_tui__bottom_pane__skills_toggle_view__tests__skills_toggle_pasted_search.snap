@@ -1,0 +1,15 @@
+---
+source: tui/src/bottom_pane/skills_toggle_view.rs
+expression: rendered
+---
+                                                                                                
+  启 用 /禁 用 技 能                                                                                  
+  开 启 或 关 闭 技 能 。 更 改 会 自 动 保 存 。                                                               
+                                                                                                
+  completion                                                                                    
+                                                                                                
+› [ ] superpowers-verification-before-completion (polish)  Verify completion before claiming su…
+                                                                                                
+                                                                                                
+                                                                                                
+  space/enter 切 换  · esc 关 闭

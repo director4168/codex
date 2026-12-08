@@ -1,0 +1,12 @@
+---
+source: tui/src/onboarding/gateway_tests.rs
+expression: "screen(&widget, 8)"
+---
+  使用自定义提供商或网关
+
+
+  ○ Office                office
+› ○ Team gateway          team-gateway
+  创建自定义提供商或网关
+
+  按 enter 设为默认 或 esc 返回

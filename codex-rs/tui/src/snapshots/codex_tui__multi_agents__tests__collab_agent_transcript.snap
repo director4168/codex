@@ -1,0 +1,28 @@
+---
+source: tui/src/multi_agents.rs
+expression: snapshot
+---
+• 已创建 Robie [explorer] (gpt-5 高)
+  └ Compute 11! and reply with just the integer result.
+
+• 已发送输入给 Robie [explorer]
+  └ Please continue and return the answer only.
+
+• 正在等待 Robie [explorer]
+
+• 等待结束
+  └ Robie [explorer]: 已完成 - 39916800
+    Bob [worker]: 错误 - tool timeout
+
+• 等待结束，发生错误
+  └ Robie [explorer]: 已完成 - 39916800
+
+• 已关闭 Robie [explorer]
+
+• 等待中
+
+• 已等待
+
+• 等待失败
+
+• 已中断

@@ -1,0 +1,70 @@
+---
+source: tui/src/bottom_pane/experimental_features_view_tests.rs
+expression: "snapshots.join(\"\\n\\n\")"
+---
+width=68
+
+  实验性功能
+  勾选表示已配置启用。部分实验性功能仅对新任务生效，或需要重启
+  Codex 服务。
+
+
+› [x] First feature  A description that fits exactly at this
+                     boundary.
+  [ ] Last feature   Keep this choice visible.
+
+
+  space 切换 · enter 保存 · esc 取消
+
+width=69
+
+  实验性功能
+  勾选表示已配置启用。部分实验性功能仅对新任务生效，或需要重启
+  Codex 服务。
+
+
+› [x] First feature  A description that fits exactly at this
+                     boundary.
+  [ ] Last feature   Keep this choice visible.
+
+
+  space 切换 · enter 保存 · esc 取消
+
+width=70
+
+  实验性功能
+  勾选表示已配置启用。部分实验性功能仅对新任务生效，或需要重启 Codex
+  服务。
+
+
+› [x] First feature  A description that fits exactly at this boundary.
+  [ ] Last feature   Keep this choice visible.
+
+
+  space 切换 · enter 保存 · esc 取消
+
+width=71
+
+  实验性功能
+  勾选表示已配置启用。部分实验性功能仅对新任务生效，或需要重启 Codex
+  服务。
+
+
+› [x] First feature  A description that fits exactly at this boundary.
+  [ ] Last feature   Keep this choice visible.
+
+
+  space 切换 · enter 保存 · esc 取消
+
+width=72
+
+  实验性功能
+  勾选表示已配置启用。部分实验性功能仅对新任务生效，或需要重启 Codex
+  服务。
+
+
+› [x] First feature  A description that fits exactly at this boundary.
+  [ ] Last feature   Keep this choice visible.
+
+
+  space 切换 · enter 保存 · esc 取消

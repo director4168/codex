@@ -1,0 +1,8 @@
+---
+source: tui/src/history_cell/computer_activity_tests.rs
+expression: "render(&cell, 90)"
+---
+• 已操作计算机 · 3 次操作 · 1 次失败
+  ├ Inspect page
+  ├ Reload page
+  └ 失败：Inspect refreshed page — Browser state changed

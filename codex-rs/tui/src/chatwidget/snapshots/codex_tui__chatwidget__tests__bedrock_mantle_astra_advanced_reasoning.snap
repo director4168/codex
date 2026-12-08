@@ -1,0 +1,12 @@
+---
+source: tui/src/chatwidget/tests/bedrock_catalog_tests.rs
+expression: "render_bottom_popup(&chat, 100)"
+---
+  高级推理
+  ⚠ 会更快消耗额度
+
+
+› 1. 最高  适用于质量优先于速度的难题 · 用量较高
+  2. 超强  适用于需要多个智能体的复杂工作 · 用量最高
+
+  enter 默认 · s 当前会话 · esc 返回

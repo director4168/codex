@@ -1,0 +1,22 @@
+---
+source: tui/src/app/agent_center_tests.rs
+expression: rendered
+---
+  智能体控制中心  分组：项目
+   全部 1   需要你处理 0   工作中 0  ›
+  ────────────────────────────────────
+  重命名 › 界界界界界界界日本語 é 👩‍💻
+      任务
+  /tmp/project  1
+  › ○ Retained task
+      就绪
+
+
+
+
+
+
+
+
+
+  esc 返回 · enter 重命名

@@ -1,0 +1,1 @@
+文件系统沙箱（Filesystem sandboxing）定义了哪些文件可以读取或写入。`sandbox_mode` 为 `read-only`：沙箱仅允许读取文件。网络访问（Network access）为 {{ network_access }}。

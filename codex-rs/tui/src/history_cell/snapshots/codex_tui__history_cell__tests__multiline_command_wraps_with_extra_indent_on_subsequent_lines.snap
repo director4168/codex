@@ -1,0 +1,8 @@
+---
+source: tui/src/history_cell/tests.rs
+expression: rendered
+---
+• 已运行 set -o pipefail
+  │ cargo test -p codex-tui
+  │ --quiet
+  └ （无输出）

@@ -1,0 +1,5 @@
+---
+source: tui/src/chatwidget/tests/permissions.rs
+expression: lines_to_single_string(&cell.display_lines(80))
+---
+■ 未知权限配置 `unknown-profile`。运行 `/permissions` 查看可用配置。

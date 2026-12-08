@@ -1,0 +1,21 @@
+---
+source: tui/src/bottom_pane/chat_composer/status_surface_tests.rs
+expression: "frames.join(\"\\n\\n\")"
+---
+height 8
+|                                |
+|› [Image #1]draft               |
+|                                |
+|  one…                          |
+|         计划模式 （⇧tab 切换） |
+
+height 9
+|                                |
+|  [Image                        |
+|  #1]                           |
+|                                |
+|                                |
+|› [Image #1]draft               |
+|                                |
+|  one…                          |
+|         计划模式 （⇧tab 切换） |

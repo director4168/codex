@@ -1,0 +1,13 @@
+---
+source: tui/src/transcript_view/select_mode_tests.rs
+expression: "format!(\"{}\\n{}\", selected.trim_end(), hints.join(\"\\n\"))"
+---
+• ## Release notes
+
+  Read the 界  changes
+  before updating.
+
+  Read the 界  changes
+  before updating.
+Markdown 章节 · ←→/hl 移动 · ↑↓/jk 扩展 · ⇧tab 缩小 · v 标记文本 · y 复制 · esc 清除
+章节 · ←→ 移动 · ↑↓ 扩展 · y 复制

@@ -1,0 +1,11 @@
+---
+source: tui/src/app/tests/background_task_defaults_tests.rs
+expression: "rendered.replace(&unused.root.display().to_string(), \"<worktree>\")"
+---
+  无法完成操作
+  启动会话失败：thread/start failed during TUI bootstrap: thread/start failed: replacement unavailable (code -32603) 检出目录已保留在 <worktree>；如不再需要，可在源仓库中运行 `git worktree remove <checkout-path>` 移除。
+
+
+› 1. 返回控制中心
+
+  enter 选择 · esc 返回

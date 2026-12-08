@@ -1,0 +1,11 @@
+---
+source: tui/src/history_cell/tests.rs
+expression: rendered
+---
+/mcp
+
+🔌  MCP 工具
+
+  • plugin_docs: 未知 (1 个工具)
+
+  使用 /mcp verbose 查看工具和资源。

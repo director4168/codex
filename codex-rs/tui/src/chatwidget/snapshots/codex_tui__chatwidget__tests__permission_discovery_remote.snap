@@ -1,0 +1,14 @@
+---
+source: tui/src/chatwidget/tests/permissions.rs
+expression: "render_bottom_popup(&chat, 110)"
+---
+  更新模型权限
+
+
+› 1. 请求审批 （当前）    读取和编辑工作区文件并运行命令；访问网络或编辑工作区外文件需要批准
+     代我审批 （已禁用）  仅对检测到的潜在不安全操作询问（已禁用：已被约束禁用）
+     完全访问 （已禁用）  谨慎使用：Codex 无需批准即可编辑工作区外的文件并访问网络（已禁用：已被约束禁用）
+     只读 （已禁用）      读取工作区文件；编辑文件或访问网络需要批准（已禁用：已被约束禁用）
+  2. server-only          Description from the connected server.
+
+  enter 选择 · esc 返回

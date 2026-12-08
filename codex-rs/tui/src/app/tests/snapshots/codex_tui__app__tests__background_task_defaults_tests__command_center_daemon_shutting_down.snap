@@ -1,0 +1,12 @@
+---
+source: tui/src/app/tests/background_task_defaults_tests.rs
+expression: "crate::chatwidget::tests::helpers::render_bottom_popup(&app.chat_widget, 80,)"
+---
+  Codex 后台服务正在关闭
+  等待活动轮次完成或取消期间，新会话已暂停。默认关闭等待时间最长为一分钟。 如
+  果服务器重启，Codex 将自动重连。
+
+
+› 1. 返回控制中心
+
+  enter 选择 · esc 返回

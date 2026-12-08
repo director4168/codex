@@ -1,0 +1,14 @@
+---
+source: tui/src/chatwidget/tests/bedrock_catalog_tests.rs
+expression: "render_bottom_popup(&chat, 100)"
+---
+  选择 GPT-6-Astra 的推理强度
+
+
+› 1. 低 （默认）    使用较少推理，快速响应
+  2. 中             平衡速度与推理深度，适合日常任务
+  3. 高             深入推理，适合复杂问题
+  4. 极高           更深入地推理，处理复杂问题
+  5. 更高推理强度…  最高 和 超强会更快消耗额度
+
+  enter 默认 · s 当前会话 · esc 返回

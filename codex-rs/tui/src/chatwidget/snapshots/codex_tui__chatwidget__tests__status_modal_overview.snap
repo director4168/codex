@@ -1,0 +1,42 @@
+---
+source: tui/src/chatwidget/tests/status_command_tests.rs
+expression: "format!(\"Open\\n{open}\\n\\nFirst j or ↓\\n{first}\\n\\nFirst k or ↑\\n{last}\")"
+---
+Open
+  >_ 会话状态                                                           vVERSION
+
+   概览   配置   会话
+
+  模型:        GPT-5.5 (推理强度 中, 摘要 自动)
+  Token 用量:  0 总计  (0 输入 + 0 输出)
+  上下文窗口:  [███████░░░░░░░░░░░░░] 剩余 35% (172K 已用 / 258K)
+  限额:        暂无数据
+
+
+  ←/→ 标签页 · ↑/↓/j/k 选择 · c 复制全部 · u 用量设置 · esc 关闭
+
+First j or ↓
+  >_ 会话状态                                                           vVERSION
+
+   概览   配置   会话
+
+› 模型:        GPT-5.5 (推理强度 中, 摘要 自动)
+  Token 用量:  0 总计  (0 输入 + 0 输出)
+  上下文窗口:  [███████░░░░░░░░░░░░░] 剩余 35% (172K 已用 / 258K)
+  限额:        暂无数据
+
+
+  ←/→ 标签页 · ↑/↓/j/k 选择 · enter 复制 · c 复制全部 · u 用量设置 · esc 关闭
+
+First k or ↑
+  >_ 会话状态                                                           vVERSION
+
+   概览   配置   会话
+
+  模型:        GPT-5.5 (推理强度 中, 摘要 自动)
+  Token 用量:  0 总计  (0 输入 + 0 输出)
+  上下文窗口:  [███████░░░░░░░░░░░░░] 剩余 35% (172K 已用 / 258K)
+› 限额:        暂无数据
+
+
+  ←/→ 标签页 · ↑/↓/j/k 选择 · enter 复制 · c 复制全部 · u 用量设置 · esc 关闭

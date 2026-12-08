@@ -1,0 +1,5 @@
+---
+source: tui/src/app/tests.rs
+expression: rendered
+---
+■ 确定恢复会话的工作目录失败：failed to determine the working directory recorded for the selected session

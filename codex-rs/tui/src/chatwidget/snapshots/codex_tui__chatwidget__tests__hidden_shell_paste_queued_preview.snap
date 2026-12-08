@@ -1,0 +1,14 @@
+---
+source: tui/src/chatwidget/tests/composer_submission.rs
+expression: "normalize_snapshot_paths(render_bottom_popup(&chat, 80))"
+---
+• 工作中 （0s • esc 中断）
+
+• 排队中的后续输入
+  ↳ [粘贴内容：1006 个字符]
+    ⇧← 编辑最后一条排队消息
+
+› 让 Codex 帮你完成任务
+
+  GPT-5.6-Sol 默认 · /tmp/project
+  ? 查看快捷键

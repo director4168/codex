@@ -1,0 +1,14 @@
+---
+source: tui/src/status/tests.rs
+expression: rendered
+---
+  >_ OpenAI Codex (v0.0.0)
+
+  模型:        gpt-5.6-sol (推理强度 无, 摘要 自动)
+  模型提供商:  server-ollama
+  目录:        [[workspace]]
+  权限:        未知
+  Agents.md:   <none>
+
+  Token 用量:  0 总计  (0 输入 + 0 输出)
+  限额:        暂无数据

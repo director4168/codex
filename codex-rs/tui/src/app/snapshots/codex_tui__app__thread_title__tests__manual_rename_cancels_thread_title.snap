@@ -1,0 +1,8 @@
+---
+source: tui/src/app/thread_title_tests.rs
+expression: normalize_snapshot_paths(popup)
+---
+› 让 Codex 帮你完成任务
+
+  gpt-5.2 默认 · /tmp/project · Keep this title
+  ← 打开智能体 · ? 查看快捷键

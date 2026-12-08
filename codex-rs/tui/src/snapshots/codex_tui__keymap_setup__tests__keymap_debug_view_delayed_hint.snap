@@ -1,0 +1,9 @@
+---
+source: tui/src/keymap_setup.rs
+expression: rendered
+---
+按键检查器
+按任意键查看 Codex 收到的内容。Esc 也可检查；Ctrl+C 关闭。
+仍在等待？如果按键后没有变化，说明终端未将该键发送给 Codex。只能为收到的按键分配快捷键。
+
+等待按键…

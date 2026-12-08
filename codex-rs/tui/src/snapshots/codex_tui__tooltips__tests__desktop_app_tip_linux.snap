@@ -1,0 +1,7 @@
+---
+source: tui/src/tooltips.rs
+expression: rendered
+---
+Line::from_iter([Span::from("提示：").fg(Color::Reset).bold(), Span::from(" 使用"), Span::from("桌面应用").fg(Color::Reset).bold(), Span::from("。从")]) []
+Line::from(Span::from("https://learn.chatgpt.com/docs/linux/linux-app").fg(Color::Reset).underlined()) [TerminalHyperlink { columns: 0..46, destination: "https://learn.chatgpt.com/docs/linux/linux-app", destination_kind: Web }]
+Line::from_iter([Span::from("安装，然后运行 "), Span::from("chatgpt").fg(Color::Rgb(166, 227, 161)), Span::from("。")]) []

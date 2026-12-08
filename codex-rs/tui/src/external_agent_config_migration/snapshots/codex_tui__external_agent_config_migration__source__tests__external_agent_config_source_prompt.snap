@@ -1,0 +1,13 @@
+---
+source: tui/src/external_agent_config_migration/source_tests.rs
+expression: terminal.backend()
+---
+
+选择导入来源
+
+  选择要导入设置的应用。
+
+› 1. Claude Code                                                                
+  2. Cursor
+
+  enter 继续 · esc 取消

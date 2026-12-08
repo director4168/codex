@@ -1,0 +1,11 @@
+---
+source: tui/src/bottom_pane/chat_composer/status_surface_tests.rs
+expression: frame(&buf)
+---
+|› /model     选择模型和推理强度                                                 |
+|  /memories  配置记忆的使用和生成                                               |
+|  /mention   引用文件                                                           |
+|                                                                                |
+|› /m                                                                            |
+|                                                                                |
+|  one…                                                                          |

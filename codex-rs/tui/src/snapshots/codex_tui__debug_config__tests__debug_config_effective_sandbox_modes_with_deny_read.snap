@@ -1,0 +1,12 @@
+---
+source: tui/src/debug_config.rs
+expression: rendered.as_str()
+---
+/debug-config
+
+配置层级（低优先级在前）：
+  <无>
+
+约束要求：
+  - allowed_sandbox_modes: read-only, workspace-write (source: /etc/codex/requirements.toml)
+  - permissions.filesystem.deny_read: /home/alice/.gitconfig (source: /etc/codex/requirements.toml)

@@ -1,0 +1,11 @@
+---
+source: tui/src/chatwidget/tests/session_model_selection_tests.rs
+expression: popup
+---
+  选择模型和推理强度
+  更改仅适用于此会话。
+
+
+› 1. GPT-5.5 （当前）  旧版编程模型。
+
+  enter 当前会话 · esc 返回

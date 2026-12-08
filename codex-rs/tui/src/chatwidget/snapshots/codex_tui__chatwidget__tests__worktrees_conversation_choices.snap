@@ -1,0 +1,12 @@
+---
+source: tui/src/chatwidget/tests/worktree_picker_tests.rs
+expression: popup
+---
+  工作树
+
+
+› 1. 继续当前对话  在新的检出目录中保留此对话
+  2. 开始新对话    在新的检出目录中开始全新对话
+  3. 浏览工作树    恢复所属会话或复制工作目录
+
+  enter 选择 · esc 返回

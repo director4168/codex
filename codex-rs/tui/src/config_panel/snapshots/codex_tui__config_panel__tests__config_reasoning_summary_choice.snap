@@ -1,0 +1,15 @@
+---
+source: tui/src/config_panel/config_panel_tests.rs
+expression: "render(&picker, 100)"
+---
+
+  推理摘要
+  选择新会话的推理摘要样式
+
+
+› 1. 自动（默认） （当前）
+  2. 简洁
+  3. 详细
+  4. 无
+
+  enter 选择 · esc 返回

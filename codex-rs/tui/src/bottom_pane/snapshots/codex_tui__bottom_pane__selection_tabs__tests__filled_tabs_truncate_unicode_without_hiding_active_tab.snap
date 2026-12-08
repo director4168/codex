@@ -1,0 +1,8 @@
+---
+source: tui/src/bottom_pane/selection_tabs_tests.rs
+expression: "strips.join(\"\\n\")"
+---
+…
+ 文…
+‹  文…  ›
+‹  文件系统 p… ›

@@ -1,0 +1,24 @@
+---
+source: tui/src/app/sidebar_agent_status_tests.rs
+expression: "crate::chatwidget::tests::helpers::normalize_agent_center_snapshot(screen.replace(&child.to_string(),\n\"[agent id]\"))"
+---
+                                                                                                                       │ reviewer      ×                                      +  ›
+  >_ OpenAI Codex (v0.0.0)                                                                                             │esc 返回智能体列表 · 仅查看
+     /tmp/project                                                                                                      │
+                                                                                                                       │  >_ OpenAI Codex (v0.0.0)
+  欢迎使用Codex，此版本由director_Carter（邮箱：director4168@163.com）汉化。您可以描述一个任务，或尝试一下命令         │     /
+                                                                                                                       │
+  /init - 创建包含 Codex 项目说明的 AGENTS.md 文件                                                                     │
+  /status - 显示当前会话配置                                                                                           │› Review result
+  /permissions - 选择 Codex 可以执行的操作                                                                             │
+  /model - 选择模型和推理强度                                                                                          │
+  /review - 审查修改并查找问题                                                                                         │• 无法实时恢复智能体会话 00000000-0000-4000-8000-
+                                                                                                                       │000000000001。正在回放已保存的记录。
+• 已开始 `/root/reviewer`                                                                                              │
+                                                                                                                       │
+                                                                                                                       │
+                                                                                                                       │
+›                                                                                                                      │
+                                                                                                                       │
+  GPT-6.2-Sol 默认 · /tmp/project                                                                                      │
+                                                                                                                       │↑/↓ 阅读 · f3 查找 · ⌃x [ 选择

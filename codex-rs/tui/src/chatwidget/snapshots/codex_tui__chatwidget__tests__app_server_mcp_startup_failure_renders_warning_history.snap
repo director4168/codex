@@ -1,0 +1,14 @@
+---
+source: tui/src/chatwidget/tests/mcp_startup.rs
+expression: normalize_snapshot_paths(term.backend().vt100().screen().contents())
+---
+
+
+⚠ notes（环境 env-a）: MCP client for `notes` failed to start: handshake failed
+⚠ MCP 启动未完成（失败：notes（环境 env-a））
+
+
+› 让 Codex 帮你完成任务
+
+  GPT-5.6-Sol 默认 · /tmp/project
+  ? 查看快捷键

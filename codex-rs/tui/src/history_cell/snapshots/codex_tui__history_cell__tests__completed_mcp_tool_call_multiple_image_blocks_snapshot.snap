@@ -1,0 +1,7 @@
+---
+source: tui/src/history_cell/tests.rs
+expression: rendered
+---
+• 已调用 image.generate({"prompt":"tiny image"})
+  └ 已返回图片
+    已返回图片

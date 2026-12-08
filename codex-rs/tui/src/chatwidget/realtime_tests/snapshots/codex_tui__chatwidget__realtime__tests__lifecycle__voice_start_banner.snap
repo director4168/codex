@@ -1,0 +1,5 @@
+---
+source: tui/src/chatwidget/realtime_tests/lifecycle.rs
+expression: "cell.display_lines(80).into_iter().map(|line|\nline.to_string()).collect::<Vec<_>>().join(\"\\n\")"
+---
+• 语音对话已开始。 使用 /voice mute 静音，或使用 /voice 停止。

@@ -1,0 +1,5 @@
+---
+source: tui/src/clipboard_copy/worker_tests.rs
+expression: "feedback.join(\"\\n\")"
+---
+• 剪贴板正忙；请重试

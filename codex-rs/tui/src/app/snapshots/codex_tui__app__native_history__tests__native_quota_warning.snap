@@ -1,0 +1,5 @@
+---
+source: tui/src/app/native_history_tests.rs
+expression: "inserted.iter().map(|line|\nline.line.to_string()).collect::<Vec<_>>().join(\"\\n\")"
+---
+⚠ 提醒：你的5h额度剩余不足 25%。 运行 /status 查看明细。

@@ -1,0 +1,10 @@
+---
+source: tui/src/bottom_pane/custom_prompt_view_tests.rs
+expression: "hints.join(\"\\n\")"
+---
+  enter 提交 · esc 返回
+  enter 提交 · esc 普通模式                                        Vim：插入
+  enter 提交 · esc 普通模式                    Vim：插入
+  enter 提交
+  enter 提交 · esc 返回                                            Vim：普通
+  enter 提交 · esc 普通模式                                        Vim：替换

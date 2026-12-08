@@ -1,0 +1,15 @@
+---
+source: tui/src/bottom_pane/experimental_features_view_tests.rs
+expression: buffer_text(&buffer)
+---
+
+  实验性功能
+  勾选表示已配置启用。部分实验性功能仅对新任务生效，或需要重启 Codex 服务。
+  服务器实验性功能不可用。请重新打开 /experimental 重试；如请求持续无响应，请
+  重启此 Codex 客户端。
+
+
+  暂无可用的实验性功能
+
+
+  space 切换 · enter 保存 · esc 取消

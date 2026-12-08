@@ -1,0 +1,54 @@
+---
+source: tui/src/app/owned_transcript_input_tests.rs
+expression: "format!(\"Before first draw:\\n{before_draw}\\n\\nAfter flush:\\n{}\", screen(&tui))"
+---
+Before first draw:
+Before paste
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+› 让 Codex 帮你完成任务
+
+  GPT-5.6-Sol 默认 · /tmp/project
+  ? 查看快捷键
+
+After flush:
+After paste
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+› [粘贴内容：2084 个字符]
+
+  GPT-5.6-Sol 默认 · /tmp/project

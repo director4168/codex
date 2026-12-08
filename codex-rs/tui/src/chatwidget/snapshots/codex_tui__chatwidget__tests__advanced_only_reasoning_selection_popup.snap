@@ -1,0 +1,10 @@
+---
+source: tui/src/chatwidget/tests/popups_and_settings.rs
+expression: popup
+---
+  选择 GPT-5.5 的推理强度
+
+
+› 1. 更高推理强度…  超强会更快消耗额度
+
+  enter 选择 · esc 返回

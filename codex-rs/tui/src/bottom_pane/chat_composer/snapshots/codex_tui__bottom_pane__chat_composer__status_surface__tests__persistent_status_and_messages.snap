@@ -1,0 +1,59 @@
+---
+source: tui/src/bottom_pane/chat_composer/status_surface_tests.rs
+expression: "states.join(\"\\n---\\n\")"
+---
+
+
+
+
+
+
+
+
+
+› Ask Codex
+
+  MODEL · ~/project · Context 20% used
+  ? 查看快捷键                           计划模式 （⇧tab 切换）
+---
+
+
+
+
+
+
+
+
+
+› Ask Codex
+
+  MODEL · ~/project · Context 20% used
+  Copied selection                      计划模式 （⇧tab 切换）
+---
+
+
+
+
+
+
+
+
+
+› Ask Codex
+
+  MODEL · ~/project · Context 20% used
+  Ctrl+X waiting for chord              计划模式 （⇧tab 切换）
+---
+
+
+
+
+
+
+
+
+
+› Continue the task
+
+  MODEL · ~/project · Context 20% used
+  tab 将消息加入队列                                   计划模式

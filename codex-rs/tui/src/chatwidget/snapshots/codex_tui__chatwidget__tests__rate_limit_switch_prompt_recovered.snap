@@ -1,0 +1,11 @@
+---
+source: tui/src/chatwidget/tests/status_and_layout.rs
+expression: popup
+---
+  你的用量已不再接近上限。
+  5 秒后关闭…
+
+
+› 1. 关闭
+
+  enter 选择 · esc 返回

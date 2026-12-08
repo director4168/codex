@@ -1,0 +1,15 @@
+---
+source: tui/src/chatwidget/tests/popups_and_settings.rs
+expression: popup
+---
+  选择 GPT-5.5 的推理强度
+
+
+  1. 低             使用较少推理，快速响应
+  2. 中 （默认）    平衡速度与推理深度，适合日常任务
+› 3. 高 （当前）    深入推理，适合复杂问题
+  4. 极高           更深入地推理，处理复杂问题
+  5. 持续           Continue working until put to sleep
+  6. 更高推理强度…  最高 和 超强会更快消耗额度
+
+  enter 默认 · s 当前会话 · esc 返回

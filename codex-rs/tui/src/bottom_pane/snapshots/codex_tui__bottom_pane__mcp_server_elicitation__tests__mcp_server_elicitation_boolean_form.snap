@@ -1,0 +1,19 @@
+---
+source: tui/src/bottom_pane/mcp_server_elicitation.rs
+expression: "render_snapshot(&overlay, Rect::new(0, 0, 120, 16))"
+---
+                                                                                                                        
+  字 段  1/1（ 1 个 必 填 项 未 填 写 ）                                                                                           
+  服 务 器 ： server-1（ 环 境  env-b）                                                                                         
+                                                                                                                        
+  Allow this request?                                                                                                   
+                                                                                                                        
+  Confirm                                                                                                               
+  Approve the pending action.                                                                                           
+  › 1. 是                                                                                                                
+    2. 否                                                                                                                
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+  enter 提 交  | f6 拒 绝  | esc 取 消

@@ -1,0 +1,12 @@
+---
+source: tui/src/chatwidget/tests/usage.rs
+expression: "render_bottom_popup(&chat, 40)"
+---
+  用量
+  账户用量与重置。
+
+
+› 1. 查看分析
+  2. 使用重置机会
+
+  enter 打开 · esc 返回

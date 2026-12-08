@@ -1,0 +1,21 @@
+---
+source: tui/src/bottom_pane/hooks_browser_view.rs
+expression: "render_lines(&view, 112)"
+---
+                                                                                                                
+  钩子                                                                                                          
+  来自配置和已启用插件的生命周期钩子。                                                                          
+                                                                                                                
+  事件                  已安装      活跃        说明                                                            
+↑                                                                                                               
+  SessionEnd            0           0           会话结束前                                                      
+  UserPromptSubmit      0           0           用户提交提示词时                                                
+  SubagentStart         0           0           创建子智能体时                                                  
+  SubagentStop          0           0           子智能体结束本轮前                                              
+  Stop                  0           0           Codex 结束本轮前                                                
+  Interrupt             0           0           中断的轮次终止前                                                
+  PreModelRequest       0           0           模型请求前                                                      
+› PostModelRequest      0           0           模型请求后（包括失败）                                          
+                                                                                                                
+                                                                                                                
+  enter 详情 · esc 关闭

@@ -1,0 +1,17 @@
+---
+source: tui/src/chatwidget/tests/bedrock_catalog_tests.rs
+expression: "render_bottom_popup(&chat, 100)"
+---
+  选择模型和推理强度
+
+
+› 1. GPT-6.2 Sol （当前）  适合编程和日常工作的快速常用模型。
+  2. GPT-6.2 Astra         能力最强的模型，适合复杂编程和专业工作。
+  3. GPT-6.1 Terra         擅长视觉理解和计算机操作的高效模型。
+  4. GPT-6.1 Sol           适合编程和日常工作的上一代模型。
+  5. GPT-6-Astra           适合复杂编程和专业工作的上一代模型。
+  6. GPT-6 Sol             适合编程和日常工作的旧版模型。
+  7. GPT-6 Luna            快速且经济，适合较简单的任务。
+  8. GPT-5.6 Sol           适合编程和日常工作的旧版模型。
+↓
+  enter 选择 · esc 返回

@@ -1,0 +1,16 @@
+---
+source: tui/src/daemon_startup_tests.rs
+expression: text
+---
+⚠ Running without the shared background server: --strict-config requires
+  embedded mode.
+⚠ Running without the shared background server: 位于 Windows 挂载盘的 WSL
+  CODEX_HOME（DrvFS/9p） requires embedded mode.
+⚠ Running without the shared background server: 命令行配置覆盖（-c、--enable 或
+  --disable） requires embedded mode.
+⚠ Running without the shared background server: 自定义提供商或网关登录 requires
+  embedded mode.
+⚠ Running without the shared background server: --oss 与 CODEX_OSS_BASE_URL 或
+  CODEX_OSS_PORT requires embedded mode.
+⚠ Running without the shared background server: --oss 与自定义提供商 requires
+  embedded mode.

@@ -1,0 +1,21 @@
+---
+source: tui/src/app/transcript_export_tests.rs
+expression: "render_markdown_transcript(&cells).expect(\"exported transcript\")"
+---
+# Codex 对话
+
+## 推理
+
+Inspect **the saved result**.
+
+## 活动
+
+    已打开 https://example.com/long/path?query=full#details
+
+## 活动
+
+    已搜索 在 https://example.com/long/path 中查找 'needle'
+
+## 活动
+
+    已查看图片 C:\workspace\assets\screenshot.png

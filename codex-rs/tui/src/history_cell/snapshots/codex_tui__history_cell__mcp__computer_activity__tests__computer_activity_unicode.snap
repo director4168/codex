@@ -1,0 +1,7 @@
+---
+source: tui/src/history_cell/computer_activity_tests.rs
+expression: "render(&cell, 24)"
+---
+• 已操作计算机 · 1 次操
+  作 · 1 次失败
+  └ 失败：diagnostic di…

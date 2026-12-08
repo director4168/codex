@@ -1,0 +1,8 @@
+---
+source: tui/src/chatwidget/tests/status_and_layout.rs
+expression: "rendered_cases.join(\"\\n---\\n\")"
+---
+■ 点数已耗尽。工作区没有剩余点数。请添加点数以继续使用 Codex。
+
+---
+■ 已达用量上限。请提高限额以继续使用 Codex。

@@ -1,0 +1,41 @@
+---
+source: tui/src/external_agent_config_migration/flow_tests.rs
+expression: messages
+---
+• 导入已开始。 导入期间你可以继续工作。
+  导入的设置将对新对话生效。
+  正在导入：
+    设置: 1
+    记忆: 2 — project-a, project-b
+    技能: 4 — triage, release-notes, risk-check，另有 1 项
+    MCP 服务器: 2 — docs, issues
+    对话会话: 3 — Alpha rollout, Beta review, Gamma notes
+    插件: 2 — formatter, reviewer
+• 导入已开始。 导入期间你可以继续工作。
+  导入的设置将对新对话生效。
+  正在导入：
+    设置: 1
+    记忆: 2 — project-a, project-b
+    技能: 4 — triage, release-notes, risk-check，另有 1 项
+    MCP 服务器: 2 — docs, issues
+    对话会话: 3 — Alpha rollout, Beta review, Gamma notes
+    插件: 2 — formatter, reviewer
+  还剩 1 项。完成后，请再次运行 /import 查看。
+• 导入已开始。 导入期间你可以继续工作。
+  导入的设置将对新对话生效。
+  正在导入：
+    设置: 1
+    记忆: 2 — project-a, project-b
+    技能: 4 — triage, release-notes, risk-check，另有 1 项
+    MCP 服务器: 2 — docs, issues
+    对话会话: 3 — Alpha rollout, Beta review, Gamma notes
+    插件: 2 — formatter, reviewer
+  还剩 2 项。完成后，请再次运行 /import 查看。
+• 导入完成：已导入 4 项, 1 项失败.
+  按类型列出的结果：
+    设置: 已导入 1 项, 0 项失败
+    记忆: 已导入 2 项, 0 项失败
+    插件: 已导入 1 项, 1 项失败
+  再次运行 /import 以检查其他项目。
+未找到兼容的可导入设置。
+之前的外部智能体导入仍在运行。请完成后再导入。

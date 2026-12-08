@@ -1,0 +1,5 @@
+---
+source: tui/src/history_cell/patches_tests.rs
+expression: "compact[0].line.to_string()"
+---
+• 已查看图片 very-long-screensh…

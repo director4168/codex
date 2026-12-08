@@ -1,0 +1,19 @@
+---
+source: tui/src/status_indicator_widget/effects_tests.rs
+expression: "snapshots.join(\"\\n\\n\")"
+---
+animations=true, shimmer=false, progress=false
+工作中 （0s • esc 中断）
+[Span::from("工作中"), Span::from(" "), Span::from("（0s • ").dim(), Span::from("esc").fg(Color::Rgb(240, 240, 240)).bold().not_dim(), Span::from(" 中断）").dim()]
+
+animations=true, shimmer=false, progress=true
+• 工作中 （0s • esc 中断）
+[Span::from("工作中"), Span::from(" "), Span::from("（0s • ").dim(), Span::from("esc").fg(Color::Rgb(240, 240, 240)).bold().not_dim(), Span::from(" 中断）").dim()]
+
+animations=true, shimmer=true, progress=false
+工作中 （0s • esc 中断）
+[Span::from("工").fg(Color::Rgb(128, 128, 128)), Span::from("作").fg(Color::Rgb(128, 128, 128)), Span::from("中").fg(Color::Rgb(128, 128, 128)), Span::from(" "), Span::from("（0s • ").dim(), Span::from("esc").fg(Color::Rgb(240, 240, 240)).bold().not_dim(), Span::from(" 中断）").dim()]
+
+animations=false, shimmer=true, progress=true
+工作中 （0s • esc 中断）
+[Span::from("工作中"), Span::from(" "), Span::from("（0s • ").dim(), Span::from("esc").fg(Color::Rgb(240, 240, 240)).bold().not_dim(), Span::from(" 中断）").dim()]

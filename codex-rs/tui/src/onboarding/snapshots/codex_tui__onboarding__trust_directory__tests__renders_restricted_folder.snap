@@ -1,0 +1,16 @@
+---
+source: tui/src/onboarding/trust_directory.rs
+expression: terminal.backend()
+---
+
+  文件夹访问权限
+  /workspace/project                                                
+
+  不受信任文件夹中的配置、钩子和执行策略将保持禁用。受信任的项目文件
+  夹仍可提供设置。技能仍会加载，工具将遵循你的权限设置。打开文件夹不
+  会更改已保存的信任状态。
+
+› 1. 以受限模式打开                                                   
+  2. 返回智能体控制中心
+
+  enter 继续 · esc 返回

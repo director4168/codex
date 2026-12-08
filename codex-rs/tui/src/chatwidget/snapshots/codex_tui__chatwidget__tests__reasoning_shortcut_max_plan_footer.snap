@@ -1,0 +1,10 @@
+---
+source: tui/src/chatwidget/tests/popups_and_settings.rs
+expression: snapshot
+---
+"                                                                                "
+"                                                                                "
+"› 让 Codex 帮你完成任务                                                         " Hidden by multi-width symbols: [(3, " "), (12, " "), (14, " "), (16, " "), (18, " "), (20, " "), (22, " ")]
+"                                                                                "
+"  GPT-5.5 最高                                                                  " Hidden by multi-width symbols: [(11, " "), (13, " ")]
+"  ? 查看快捷键                                           计划模式 （⇧tab 切换） " Hidden by multi-width symbols: [(5, " "), (7, " "), (9, " "), (11, " "), (13, " "), (58, " "), (60, " "), (62, " "), (64, " "), (67, " "), (74, " "), (76, " "), (78, " ")]

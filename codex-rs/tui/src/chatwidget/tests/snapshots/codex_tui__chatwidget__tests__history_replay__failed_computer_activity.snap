@@ -1,0 +1,6 @@
+---
+source: tui/src/chatwidget/tests/history_replay.rs
+expression: lines_to_single_string(lines)
+---
+• 已操作计算机 · 1 次操作 · 1 次失败
+  └ 失败：Inspect workspace — permission denied

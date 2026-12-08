@@ -1,0 +1,17 @@
+---
+source: tui/src/keymap_setup.rs
+expression: snapshot
+---
+聚焦主输入框 | leader c (ctrl-x c) | 全局 focus_main_composer 聚焦主输入框 聚焦主对话输入框。在控制中心中，匹配的智能体快捷键优先。 leader c (ctrl-x c) 默认
+侧栏标签页 | leader t (ctrl-x t) | 全局 focus_sidebar_tabs 侧栏标签页 打开侧栏标签页选择器。 leader t (ctrl-x t) 默认
+聚焦侧栏内容 | leader s (ctrl-x s) | 全局 focus_sidebar_content 聚焦侧栏内容 聚焦旁支对话；已聚焦时将其隐藏。 leader s (ctrl-x s) 默认
+隐藏面板 | leader - (ctrl-x -) | 全局 hide_pane 隐藏面板 隐藏当前聚焦的侧栏面板。 leader - (ctrl-x -) 默认
+关闭侧栏标签页 | leader w (ctrl-x w) | 全局 close_sidebar_tab 关闭侧栏标签页 关闭当前侧栏标签页。 leader w (ctrl-x w) 默认
+上一个侧栏标签页 | leader shift-tab (ctrl-x shift-tab), leader up (ctrl-x up), leader k (ctrl-x k) | 全局 sidebar_up 上一个侧栏标签页 切换到上一个侧栏标签页。 leader shift-tab (ctrl-x shift-tab), leader up (ctrl-x up), leader k (ctrl-x k) 默认
+下一个侧栏标签页 | leader tab (ctrl-x tab), leader down (ctrl-x down), leader j (ctrl-x j) | 全局 sidebar_down 下一个侧栏标签页 切换到下一个侧栏标签页。 leader tab (ctrl-x tab), leader down (ctrl-x down), leader j (ctrl-x j) 默认
+聚焦左侧面板 | leader left (ctrl-x left), leader h (ctrl-x h) | 全局 focus_pane_left 聚焦左侧面板 聚焦父对话。 leader left (ctrl-x left), leader h (ctrl-x h) 默认
+聚焦右侧面板 | leader right (ctrl-x right), leader l (ctrl-x l) | 全局 focus_pane_right 聚焦右侧面板 聚焦已打开的旁支对话。 leader right (ctrl-x right), leader l (ctrl-x l) 默认
+最小面板宽度 | leader , (ctrl-x ,) | 全局 minimize_pane_width 最小面板宽度 将当前面板宽度最小化。 leader , (ctrl-x ,) 默认
+最大面板宽度 | leader . (ctrl-x .) | 全局 maximize_pane_width 最大面板宽度 将当前面板宽度最大化。 leader . (ctrl-x .) 默认
+等宽面板 | leader = (ctrl-x =) | 全局 equalize_pane_widths 等宽面板 使可见面板等宽。 leader = (ctrl-x =) 默认
+调整面板大小 | leader r (ctrl-x r) | 全局 resize_panes 调整面板大小 进入键盘调整分隔线模式。 leader r (ctrl-x r) 默认

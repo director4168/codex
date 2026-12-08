@@ -1,0 +1,9 @@
+---
+source: tui/src/bottom_pane/approval_overlay.rs
+expression: visible
+---
+原因：
+https://github.com/openai/codex/
+pull/12345?diff=split
+
+$ echo hi

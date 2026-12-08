@@ -1,0 +1,14 @@
+---
+source: tui/src/chatwidget/tests/questions_tests.rs
+expression: "render_bottom_popup(&chat, 100)"
+---
+• 排队中的后续输入
+  ↳ queued
+
+  第 1 / 4 项
+
+  Which way?
+
+  输入你的回答
+
+  enter 提交   ⌃] 跳过   ⌥↓ 主输入框   ⌥↑ 下一问题

@@ -1,0 +1,56 @@
+---
+source: tui/src/app/tests/session_lifecycle_requests.rs
+expression: "rendered_receipts.join(\"\\n\\n\")"
+---
+── Started ──
+
+› follow up
+
+■ 对话已中断。如遇到问题，请使用 /feedback 反馈
+• 工作中 （0s • esc 中断）
+
+
+› 让 Codex 帮你完成任务
+
+  gpt-test 默认 · /tmp/project
+  ? 查看快捷键
+
+── Steered ──
+■ 对话已中断。如遇到问题，请使用 /feedback 反馈
+■ 对话已中断。如遇到问题，请使用 /feedback 反馈
+› follow up
+
+  gpt-test 默认 · /tmp/project
+
+── Unconfirmed ──
+■ 无法确认云端提交：cloud/submitUserMessage transport error: cloud backend dropped its response
+■ 对话已中断。如遇到问题，请使用 /feedback 反馈
+• 排队中的后续输入
+  ↳ follow up
+    ⇧← 编辑最后一条排队消息
+
+› 让 Codex 帮你完成任务
+
+  gpt-test 默认 · /tmp/project
+  ? 查看快捷键
+
+── Rejected ──
+■ reply stream closed before submission
+• 工作中 （0s • esc 中断）
+
+
+› follow up
+
+  gpt-test 默认 · /tmp/project
+  tab 将消息加入队列
+
+── Duplicate ──
+■ 对话已中断。如遇到问题，请使用 /feedback 反馈
+• 排队中的后续输入
+  ↳ follow up
+    ⇧← 编辑最后一条排队消息
+
+› 让 Codex 帮你完成任务
+
+  gpt-test 默认 · /tmp/project
+  ? 查看快捷键

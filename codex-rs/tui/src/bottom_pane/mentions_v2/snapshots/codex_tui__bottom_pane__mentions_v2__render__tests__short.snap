@@ -1,0 +1,11 @@
+---
+source: tui/src/bottom_pane/mentions_v2/render_tests.rs
+expression: text(&buffer)
+---
+  引用
+  文件、目录、插件、技能和任务
+   全部结果   仅文件系统   插件
+  输入以搜索引用
+  界.rs      src/                   文件
+› plain.rs   src/                   文件
+  enter/tab 插入 · esc 关闭 · ↑/↓ 选…

@@ -1,0 +1,11 @@
+---
+source: tui/src/chatwidget/tests/slash_commands.rs
+expression: "render_bottom_popup(&chat, 80)"
+---
+  复制到剪贴板
+
+
+› 1. 完整回复  Here is the command:
+  2. sh 代码   echo current
+
+  enter 选择 · esc 返回

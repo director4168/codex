@@ -1,0 +1,21 @@
+---
+source: tui/src/bottom_pane/hooks_browser_view.rs
+expression: "render_lines(&view, 112)"
+---
+                                                                                                                
+  PreToolUse 个钩子                                                                                             
+  开启或关闭钩子。更改会自动保存。                                                                              
+                                                                                                                
+  [x]  1  未命名钩子                                                                                            
+› [x]  2  未命名钩子                                                                                            
+                                                                                                                
+  事件      PreToolUse                                                                                          
+  匹配器    Bash                                                                                                
+  来源      管理员配置                                                                                          
+  命令      /enterprise/hooks/pre-tool-use-2.sh                                                                 
+  模式      同步                                                                                                
+  超时      30s                                                                                                 
+  信任      受管理                                                                                              
+                                                                                                                
+                                                                                                                
+  受管理（始终开启） · esc 返回

@@ -1,0 +1,12 @@
+---
+source: tui/src/app/statusline_picker_tests.rs
+expression: "render_bottom_popup(&app.chat_widget, 67)"
+---
+  选择状态栏提供程序
+  连接断开时插件提供程序不可用。
+
+
+     calendar（不可用） （当前）  work / calendar
+› 1. 默认状态栏
+
+  enter 选择 · esc 返回

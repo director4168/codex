@@ -1,0 +1,20 @@
+---
+source: tui/src/app/owned_transcript_tests.rs
+expression: "normalize_snapshot_paths(buffer_text(crate::custom_terminal::test_support::last_rendered_buffer(&tui.terminal)))"
+---
+
+› first question
+
+› second question
+
+› third question
+
+
+
+
+
+
+› 让 Codex 帮你完成任务
+
+  gpt-test 默认 · /tmp/project
+  浏览对话记录 · ↑↓/jk 滚动 · ←→/hl 提示词 · ⌃t details · ↵ 回退 · esc 返回

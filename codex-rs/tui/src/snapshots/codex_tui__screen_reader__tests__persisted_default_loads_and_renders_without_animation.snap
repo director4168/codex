@@ -1,0 +1,5 @@
+---
+source: tui/src/screen_reader_tests.rs
+expression: terminal.backend()
+---
+"Reading the terminal output （0s • esc 中断）               " Hidden by multi-width symbols: [(29, " "), (40, " "), (42, " "), (44, " ")]

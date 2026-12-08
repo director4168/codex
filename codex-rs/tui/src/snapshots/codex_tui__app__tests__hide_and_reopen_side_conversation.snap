@@ -1,0 +1,63 @@
+---
+source: tui/src/app/tests.rs
+expression: "frames.join(\"\\n\\n\")"
+---
+100 columns, hidden
+                                                                                                 ‹
+parent-24
+
+parent-25
+
+parent-26
+
+parent-27
+
+parent-28
+
+parent-29
+                                     新活动 · ↓ 返回底部 · esc
+
+› parent draft
+
+  GPT-6.2-Sol 默认 · 主会话 [默认]
+  新活动 · esc 最新
+
+100 columns, reopened
+parent-24                                                      │ 旁支对话   ×                 +  ›
+                                                               │
+parent-25                                                      │child-25
+                                                               │
+parent-26                                                      │child-26
+                                                               │
+parent-27                                                      │child-27
+                                                               │
+parent-28                                                      │child-28
+                                                               │
+parent-29                                                      │child-29
+                                                               │
+                                                               │
+                                                               │
+› parent draft-                                                │› child draft!
+                                                               │
+  GPT-6.2-Sol 默认                                             │  GPT-6.2-Sol 默认 · 智能体
+                                                               │
+
+99 columns, reopened
+ 旁支对话             ×                                                                      +  ›
+
+child-25
+
+child-26
+
+child-27
+
+child-28
+
+child-29
+
+
+
+› child draft!
+
+  GPT-6.2-Sol 默认 · 智能体
+  旁支 来自主会话 · ⌃/ 切换 · ⌃c 关闭

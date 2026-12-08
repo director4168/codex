@@ -1,0 +1,20 @@
+---
+source: tui/src/app/tests.rs
+expression: transcript
+---
+  /init - 创 建 包 含  Codex 项 目 说 明 的  AGENTS.md 文 件
+  /status - 显 示 当 前 会 话 配 置
+  /permissions - 选 择  Codex 可 以 执 行 的 操 作
+  /model - 选 择 模 型 和 推 理 强 度
+  /review - 审 查 修 改 并 查 找 问 题
+
+
+› retained prompt
+
+  [Image #1]
+  [Image #2]
+
+› selected prompt [Image #1]
+
+
+• 对 话 已 回 退 到 此 处 。 文 件 更 改 保 持 不 变 。

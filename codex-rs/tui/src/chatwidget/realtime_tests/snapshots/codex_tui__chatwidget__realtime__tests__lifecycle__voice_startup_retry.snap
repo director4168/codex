@@ -1,0 +1,5 @@
+---
+source: tui/src/chatwidget/realtime_tests/lifecycle.rs
+expression: "rendered.join(\"\\n\")"
+---
+• 语音连接超时。清理后将重试一次。

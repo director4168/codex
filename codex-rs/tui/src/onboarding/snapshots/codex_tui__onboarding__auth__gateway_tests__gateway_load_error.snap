@@ -1,0 +1,9 @@
+---
+source: tui/src/onboarding/gateway_tests.rs
+expression: error
+---
+  使用自定义提供商或网关
+  默认提供商已由配置策略或启动参数指定。
+
+
+› 1. 返回

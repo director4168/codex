@@ -1,0 +1,8 @@
+---
+source: tui/src/chatwidget/tests/exec_flow.rs
+expression: active_combined
+---
+$ just fix
+
+↳ 已与后台终端交互 · just fix
+  └ pwd

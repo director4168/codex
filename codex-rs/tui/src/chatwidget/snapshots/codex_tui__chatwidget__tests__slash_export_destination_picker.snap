@@ -1,0 +1,12 @@
+---
+source: tui/src/chatwidget/tests/slash_commands.rs
+expression: popup
+---
+  导出对话
+  将完整对话保存为 Markdown
+
+
+› 1. 复制到剪贴板  复制完整的 Markdown 对话记录
+  2. 保存到文件    选择 Markdown 文件名
+
+  enter 选择 · esc 返回

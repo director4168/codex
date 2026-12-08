@@ -1,0 +1,17 @@
+---
+source: tui/src/bottom_pane/approval_overlay.rs
+expression: "render_overlay_lines(&view, 80)"
+---
+
+  Codex 无法显示来自 test-server 的此表单。
+
+  服务器：test-server
+
+  Need more information
+
+
+› 1. 接受，跳过可选字段 (y)
+  2. 拒绝并继续 (n)
+  3. 取消此请求 (esc)
+
+  按 enter 确认 或 q 取消

@@ -1,0 +1,19 @@
+---
+source: tui/src/onboarding/trust_directory.rs
+expression: terminal.backend()
+---
+
+  文件夹访问权限
+  /workspace/project/long-nested-folde
+  r                                   
+
+  不受信任文件夹中的配置、钩子和执行策
+  略将保持禁用。受信任的项目文件夹仍可
+  提供设置。技能仍会加载，工具将遵循你
+  的权限设置。打开文件夹不会更改已保存
+  的信任状态。
+
+› 1. 以受限模式打开                     
+  2. 返回智能体控制中心
+
+  enter 继续 · esc 返回

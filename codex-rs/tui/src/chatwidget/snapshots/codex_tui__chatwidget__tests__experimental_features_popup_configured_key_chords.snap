@@ -1,0 +1,12 @@
+---
+source: tui/src/chatwidget/tests/popups_and_settings.rs
+expression: popup
+---
+  实验性功能
+  勾选表示已配置启用。部分实验性功能仅对新任务生效，或需要重启 Codex 服务。
+
+
+› [x] Shell 工具  允许模型执行 shell 命令。
+
+
+  space 切换 · ⌃x enter 保存 · esc 取消

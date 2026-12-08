@@ -1,0 +1,7 @@
+---
+source: tui/src/history_cell/tests.rs
+expression: "render_lines(&cell.transcript_lines(80)).join(\"\\n\")"
+---
+⚠ `[features].shell_zsh_fork` 已弃用并被忽略。
+修改版 zsh 后端已移除。Shell 命令现在使用标准 shell 执行器。请从 config.toml
+或配置方案文件的 [features] 中移除 `shell_zsh_fork`。

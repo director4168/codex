@@ -1,0 +1,106 @@
+use codex_protocol::config_types::CollaborationModeMask;
+
+use crate::app_event::AppEvent;
+use crate::bottom_pane::SelectionAction;
+use crate::bottom_pane::SelectionItem;
+use crate::bottom_pane::SelectionViewParams;
+use crate::bottom_pane::popup_consts::standard_popup_hint_line;
+
+pub(super) const PLAN_IMPLEMENTATION_TITLE: &str = "执行此计划？";
+const PLAN_IMPLEMENTATION_YES: &str = "是，执行此计划";
+const PLAN_IMPLEMENTATION_CLEAR_CONTEXT: &str = "是，清空上下文后执行";
+const PLAN_IMPLEMENTATION_NO: &str = "否，保持计划模式";
+pub(super) const PLAN_IMPLEMENTATION_CODING_MESSAGE: &str = "Implement the plan.";
+pub(super) const PLAN_IMPLEMENTATION_DEFAULT_UNAVAILABLE: &str = "默认模式不可用";
+pub(super) const PLAN_IMPLEMENTATION_NO_APPROVED_PLAN: &str = "没有已批准的计划";
+
+/// Builds the confirmation prompt shown after a plan is approved in Plan mode.
+///
+/// The optional usage label is already phrased for display, such as `89% used`
+/// or `123K used`. This module only decides where that label belongs in the
+/// decision copy so action wiring stays separate from token accounting.
+pub(super) fn selection_view_params(
+    default_mask: Option<CollaborationModeMask>,
+    plan_markdown: Option<&str>,
+    clear_context_usage_label: Option<&str>,
+) -> SelectionViewParams {
+    let (implement_actions, implement_disabled_reason) = match default_mask.clone() {
+        Some(mask) => {
+            let user_text = PLAN_IMPLEMENTATION_CODING_MESSAGE.to_string();
+            let actions: Vec<SelectionAction> = vec![Box::new(move |tx| {
+                tx.send(AppEvent::FollowTranscript);
+                tx.send(AppEvent::SubmitUserMessageWithMode {
+                    text: user_text.clone(),
+                    collaboration_mode: mask.clone(),
+                });
+            })];
+            (actions, None)
+        }
+        None => (
+            Vec::new(),
+            Some(PLAN_IMPLEMENTATION_DEFAULT_UNAVAILABLE.to_string()),
+        ),
+    };
+
+    let (clear_context_actions, clear_context_disabled_reason) = match (default_mask, plan_markdown)
+    {
+        (None, _) => (
+            Vec::new(),
+            Some(PLAN_IMPLEMENTATION_DEFAULT_UNAVAILABLE.to_string()),
+        ),
+        (Some(_), Some(plan_markdown)) if !plan_markdown.trim().is_empty() => {
+            let plan = plan_markdown.to_owned();
+            let actions: Vec<SelectionAction> = vec![Box::new(move |tx| {
+                tx.send(AppEvent::ImplementPlanInFreshSession { plan: plan.clone() });
+            })];
+            (actions, None)
+        }
+        (Some(_), _) => (
+            Vec::new(),
+            Some(PLAN_IMPLEMENTATION_NO_APPROVED_PLAN.to_string()),
+        ),
+    };
+
+    let clear_context_description = clear_context_usage_label.map_or_else(
+        || "使用此计划开始新会话".to_string(),
+        |label| format!("开始新会话（当前上下文：{label}）"),
+    );
+
+    SelectionViewParams {
+        title: Some(PLAN_IMPLEMENTATION_TITLE.to_string()),
+        subtitle: None,
+        footer_hint: Some(standard_popup_hint_line()),
+        items: vec![
+            SelectionItem {
+                name: PLAN_IMPLEMENTATION_YES.to_string(),
+                description: Some("切换到默认模式并开始编程".to_string()),
+                selected_description: None,
+                is_current: false,
+                actions: implement_actions,
+                disabled_reason: implement_disabled_reason,
+                dismiss_on_select: true,
+                ..Default::default()
+            },
+            SelectionItem {
+                name: PLAN_IMPLEMENTATION_CLEAR_CONTEXT.to_string(),
+                description: Some(clear_context_description),
+                selected_description: None,
+                is_current: false,
+                actions: clear_context_actions,
+                disabled_reason: clear_context_disabled_reason,
+                dismiss_on_select: true,
+                ..Default::default()
+            },
+            SelectionItem {
+                name: PLAN_IMPLEMENTATION_NO.to_string(),
+                description: Some("继续与模型规划".to_string()),
+                selected_description: None,
+                is_current: false,
+                actions: Vec::new(),
+                dismiss_on_select: true,
+                ..Default::default()
+            },
+        ],
+        ..SelectionViewParams::picker()
+    }
+}

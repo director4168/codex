@@ -1,0 +1,12 @@
+---
+source: tui/src/chatwidget/tests/permissions.rs
+expression: popup
+---
+  更新模型权限
+
+
+› 1. 请求审批  读取和编辑工作区文件并运行命令；访问网络或编辑工作区外文件需要批
+               准
+  2. 完全访问  谨慎使用：Codex 无需批准即可编辑工作区外的文件并访问网络
+
+  enter 选择 · esc 返回

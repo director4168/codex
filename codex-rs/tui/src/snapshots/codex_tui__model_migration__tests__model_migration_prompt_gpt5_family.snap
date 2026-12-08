@@ -1,0 +1,13 @@
+---
+source: tui/src/model_migration.rs
+expression: terminal.backend()
+---
+
+  Codex 已升级。欢迎使用 gpt-5.1。
+
+  建议从 gpt-5 切换到 gpt-5.1。
+
+  Broad world knowledge with strong general reasoning. 了解
+  gpt-5.1，请访问 https://www.codex.com/models/gpt-5.1
+
+  enter/esc 继续 · ⌃c 退出

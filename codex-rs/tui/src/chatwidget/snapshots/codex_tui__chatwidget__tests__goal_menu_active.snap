@@ -1,0 +1,12 @@
+---
+source: tui/src/chatwidget/tests/goal_menu.rs
+expression: rendered_goal_summary(&mut rx)
+---
+目标
+状态：进行中
+目标：Keep improving the bare goal command until it feels calm and useful.
+已用时间：1m
+已用 token：12.5K
+Token 预算：80K
+
+命令：/goal edit、/goal pause、/goal clear

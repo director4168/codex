@@ -1,0 +1,6 @@
+---
+source: tui/src/app/startup_warnings_tests.rs
+expression: text
+---
+⚠ NFS 上的部分 Codex SQLite 文件权限不是 0600。迁移会保留这些权限，需要你确认。
+  运行 `codex migrate-nfs-db` 前，请停止所有使用这些数据库的主机上的 Codex。

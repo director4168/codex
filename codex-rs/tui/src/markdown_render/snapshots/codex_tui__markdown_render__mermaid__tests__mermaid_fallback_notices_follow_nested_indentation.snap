@@ -1,0 +1,15 @@
+---
+source: tui/src/markdown_render/mermaid_tests.rs
+expression: "markdown_text(source, 40)"
+---
+> 此 Mermaid 图使用了终端渲染器不支持的
+> 功能。
+> pie
+> "Cats": 2
+
+• Diagram:
+
+  此 Mermaid 图使用了终端渲染器不支持的
+  功能。
+  pie
+  "Cats": 2

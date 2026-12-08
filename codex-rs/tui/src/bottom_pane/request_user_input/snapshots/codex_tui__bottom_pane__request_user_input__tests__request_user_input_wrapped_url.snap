@@ -1,0 +1,21 @@
+---
+source: tui/src/bottom_pane/request_user_input/mod.rs
+expression: visible
+---
+
+  问题 1/1（1 个未回答）
+  Review the release
+
+  Review https://github.com/openai/
+  codex/pull/12345?diff=split before
+  choosing.
+
+  › 输入你的回答（可选）
+
+
+
+
+
+
+
+  enter 提交回答 | esc 中断

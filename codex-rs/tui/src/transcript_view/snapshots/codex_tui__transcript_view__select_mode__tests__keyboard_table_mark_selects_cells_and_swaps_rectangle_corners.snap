@@ -1,0 +1,11 @@
+---
+source: tui/src/transcript_view/select_mode_tests.rs
+expression: "format!(\"{before}\\n{highlight}\\n{}\", footer(&view))"
+---
+m 标记单元格 · q 关闭
+
+
+   alpha    Beta
+
+   @amma    delta
+方向键扩展 · v 标记文本 · y 复制

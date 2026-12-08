@@ -1,0 +1,9 @@
+---
+source: tui/src/history_cell/tests.rs
+expression: rendered
+---
+• 已运行 seq 1 10 1>&2 && false
+  └ 1
+    2
+    3
+    +7 行 (⌃t 查看对话记录)

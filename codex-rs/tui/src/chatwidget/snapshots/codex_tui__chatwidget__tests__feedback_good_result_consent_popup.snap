@@ -1,0 +1,22 @@
+---
+source: tui/src/chatwidget/tests/popups_and_settings.rs
+expression: popup
+---
+      包含日志和会话历史吗？
+› 让
+      保存 ZIP 不会向 OpenAI 提交反馈。
+  GP  文件可能包含提示词、命令和工具输出：
+        • codex-logs.log
+        • client-logs.txt（如有）
+        • codex-doctor-report.json
+        • codex-apps-tools-cache.json（如有）
+        • codex-app-directory-cache.json（如有）
+        • guardian-message-board.json（智能体树，如有）
+        • auto-review-rollout-thread-1.jsonl
+        • codex-connectivity-diagnostics.txt
+
+
+    › 1. 是  在报告中包含会话日志和诊断信息
+      2. 否  仅保留你的备注和报告元数据
+
+      enter 选择 · esc 返回

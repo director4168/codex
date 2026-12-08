@@ -1,0 +1,9 @@
+---
+source: tui/src/chatwidget/tests/status_and_layout.rs
+expression: "hints.join(\"\\n\")"
+---
+"  esc 中断                                                  " Hidden by multi-width symbols: [(7, " "), (9, " ")]
+"  tab 将消息加入队列 · esc 中断                             " Hidden by multi-width symbols: [(7, " "), (9, " "), (11, " "), (13, " "), (15, " "), (17, " "), (19, " "), (28, " "), (30, " ")]
+"  tab 加入队列 · esc 中断 " Hidden by multi-width symbols: [(7, " "), (9, " "), (11, " "), (13, " "), (22, " "), (24, " ")]
+"  esc 连按两次中断                                Vim：插入 " Hidden by multi-width symbols: [(7, " "), (9, " "), (11, " "), (13, " "), (15, " "), (17, " "), (54, " "), (56, " "), (58, " ")]
+"  esc 中断                                        Vim：普通 " Hidden by multi-width symbols: [(7, " "), (9, " "), (54, " "), (56, " "), (58, " ")]

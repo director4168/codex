@@ -1,0 +1,15 @@
+---
+source: tui/src/chatwidget/tests/exec_flow.rs
+expression: normalize_snapshot_paths(rendered)
+---
+• 运行中 cargo test -p codex-core -- --exact
+  │ some::very::long::test::name
+
+• 正在等待后台终端 （0s • esc 中断） · 1 个后台…
+  └ cargo test -p codex-core -- --exact…
+
+
+› 让 Codex 帮你完成任务
+
+  GPT-5.6-Sol 默认 · /tmp/project
+  ? 查看快捷键

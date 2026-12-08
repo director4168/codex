@@ -1,0 +1,33 @@
+---
+source: tui/src/transcript_view_tests.rs
+expression: "frames.join(\"\\n\\n\")"
+---
+three visible
+• 已运行 echo
+  └ a
+    b
+    c
+
+one hidden
+• 已运行 echo
+  └ b
+    c
+    d
+    + 1 行 （⌃t 展开）
+
+clipped line
+• 已运行 echo
+  └ abcdefghijklmno…
+    + 1 行
+
+command only
+• 已运行 echo a …
+  └ （无输出）
+    + 显示详情
+
+storage truncated
+• 运行中 echo
+  └ x
+    x
+    x
+    + 97 行 （⌃t 展开）

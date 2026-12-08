@@ -1,0 +1,5 @@
+---
+source: tui/src/chatwidget/tests/slash_commands.rs
+expression: "lines_to_single_string(&cells[0])"
+---
+■ Daybreak 需要 OpenAI 提供商，并使用 ChatGPT 登录或已启用 Daybreak 支持的 API 密钥。

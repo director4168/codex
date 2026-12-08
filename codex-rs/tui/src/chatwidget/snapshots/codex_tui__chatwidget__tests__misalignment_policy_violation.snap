@@ -1,0 +1,12 @@
+---
+source: tui/src/chatwidget/tests/misalignment_policy_tests.rs
+expression: popup
+---
+  为防范风险，对话已停止
+  我们无法确认智能体是否在安全地执行任务并遵循你的指令。若要继续，请开始或恢复
+  其他对话。
+
+
+› 1. 新建对话
+  2. 智能体控制中心
+  3. 恢复其他对话

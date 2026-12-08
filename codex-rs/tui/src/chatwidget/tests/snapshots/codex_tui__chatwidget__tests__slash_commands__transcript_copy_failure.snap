@@ -1,0 +1,16 @@
+---
+source: tui/src/chatwidget/tests/slash_commands.rs
+expression: "normalize_snapshot_paths(render_bottom_popup(&chat, 80))"
+---
+  警告 · 1 / 1 · 警告
+
+  selected café
+
+
+
+
+
+
+
+
+  复制失败：clipboard unavailable

@@ -1,0 +1,8 @@
+---
+source: tui/src/chatwidget/rendering_tests.rs
+expression: rendered
+---
+  🔒  此对话已在另一个应用中打开                                                            r 重试
+      在另一处关闭后按 R，即可在此继续。
+
+   r 重试   f 创建分支   ←/esc 控制中心   ⌃c/q 退出   ⌃t 对话记录

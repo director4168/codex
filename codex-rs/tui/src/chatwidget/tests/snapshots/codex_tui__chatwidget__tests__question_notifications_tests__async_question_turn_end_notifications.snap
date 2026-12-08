@@ -1,0 +1,20 @@
+---
+source: tui/src/chatwidget/tests/question_notifications_tests.rs
+expression: outcomes
+---
+[
+    (
+        Completed,
+        Some(
+            "智能体已完成本轮",
+        ),
+    ),
+    (
+        Interrupted,
+        None,
+    ),
+    (
+        Failed,
+        None,
+    ),
+]

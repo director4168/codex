@@ -1,0 +1,1 @@
+文件系统沙盒隔离（Filesystem sandboxing）定义了哪些文件可以读取或写入。`sandbox_mode` 为 `danger-full-access`：不进行文件系统沙盒隔离——允许执行所有命令。网络访问（Network access）为 {{ network_access }}。

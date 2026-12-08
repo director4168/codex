@@ -1,0 +1,12 @@
+---
+source: tui/src/chatwidget/tests/app_server.rs
+expression: combined
+---
+• 正在等待 2 个智能体
+  └ Robie [explorer]
+    Ada [reviewer]
+
+
+• 等待结束
+  └ Robie [explorer]: 已完成 - Done
+    Ada [reviewer]: 运行中

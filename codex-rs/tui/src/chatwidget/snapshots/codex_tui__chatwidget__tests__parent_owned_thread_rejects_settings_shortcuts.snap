@@ -1,0 +1,7 @@
+---
+source: tui/src/chatwidget/tests/composer_submission.rs
+expression: rendered
+---
+■ 此子智能体由其父智能体控制，无法直接输入。
+■ 此子智能体由其父智能体控制，无法直接输入。
+■ 此子智能体由其父智能体控制，无法直接输入。

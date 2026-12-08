@@ -1,0 +1,31 @@
+---
+source: tui/src/app/tests/realtime_requests.rs
+expression: "normalize_voice_snapshot_directory(&format!(\"Other task:\\n{other_ui}\\nRestored owner:\\n{}\\n{rendered}\",\nrender_bottom_popup(&app.chat_widget, 80)), &app.config.cwd,)"
+---
+Other task:
+› 让 Codex 帮你完成任务
+
+  gpt-test 默认 · /tmp/project
+  ? 查看快捷键
+Restored owner:
+ 语音 ● 正在聆听                                      f9 静音       /voice stop
+   麦克风 ▁▁▁▁▁▁  codex ▁▁▁▁▁▁
+
+› 让 Codex 帮你完成任务
+
+  gpt-test 默认 · /tmp/project
+  ? 查看快捷键
+
+  >_ OpenAI Codex (v0.0.0)
+     /tmp/project
+
+  欢迎使用Codex，此版本由director_Carter（邮箱：director4168@163.com）汉化。您可
+以描述一个任务，或尝试一下命令
+
+  /init - 创建包含 Codex 项目说明的 AGENTS.md 文件
+  /status - 显示当前会话配置
+  /permissions - 选择 Codex 可以执行的操作
+  /model - 选择模型和推理强度
+  /review - 审查修改并查找问题
+
+› spoken partial completed

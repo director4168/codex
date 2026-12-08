@@ -1,0 +1,15 @@
+---
+source: tui/src/bottom_pane/tests/actionable_banner_tests.rs
+expression: rendered
+---
+                                                                      
+  Usage limit reached                                                 
+                                                                      
+› 1. View usage                                                       
+                                                                      
+  按数字键选择 · esc 关闭 · 输入以继续                                
+                                                                      
+                                                                      
+› Ask Codex to do anything                                            
+                                                                      
+  esc esc 编辑上一条消息

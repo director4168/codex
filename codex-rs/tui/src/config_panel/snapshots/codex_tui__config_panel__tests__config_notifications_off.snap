@@ -1,0 +1,18 @@
+---
+source: tui/src/config_panel/config_panel_tests.rs
+expression: "render(&panel, 100)"
+---
+
+  配置
+  更改会自动保存
+
+   外观   通知   输入   会话   文本选择
+
+  通知           [ ] 关闭             本轮完成或需要审批时，让终端通知你
+  通知时机       不可用               开启通知后可选择通知时机
+› 测试通知       5 秒后发送           5 秒后发送，便于在通知出现前切换应用
+
+
+
+
+  left/right 分组 · / 搜索 · enter 测试 · esc 清空搜索/关闭

@@ -1,0 +1,27 @@
+---
+source: tui/src/bottom_pane/hooks_browser_view.rs
+expression: "render_lines(&view, 112)"
+---
+                                                                                                                
+  PreToolUse 个钩子                                                                                             
+  开启或关闭钩子。更改会自动保存。                                                                              
+↑                                                                                                               
+  [x]  3  Check tool 3                                                                                          
+  [x]  4  未命名钩子                                                                                            
+  [x]  5  Check tool 5                                                                                          
+  [x]  6  未命名钩子                                                                                            
+  [x]  7  Check tool 7                                                                                          
+  [x]  8  未命名钩子                                                                                            
+  [x]  9  Check tool 9                                                                                          
+› [x] 10  未命名钩子                                                                                            
+↓                                                                                                               
+  事件      PreToolUse                                                                                          
+  匹配器    Bash                                                                                                
+  来源      用户配置 - /tmp/hooks.json                                                                          
+  命令      /tmp/hook-9.sh                                                                                      
+  模式      同步                                                                                                
+  超时      30s                                                                                                 
+  信任      已信任                                                                                              
+                                                                                                                
+                                                                                                                
+  space/enter 切换 · esc 返回

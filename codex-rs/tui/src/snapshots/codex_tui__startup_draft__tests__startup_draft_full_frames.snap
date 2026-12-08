@@ -1,0 +1,63 @@
+---
+source: tui/src/startup_draft_tests.rs
+expression: "snapshots.join(\"\\n---\\n\")"
+---
+empty (48 columns):
+
+  >_ OpenAI Codex (v<VERSION>)
+     正 在 加 载
+
+
+› 让  Codex 帮 你 完 成 任 务
+
+  ? 查 看 快 捷 键
+---
+configured (48 columns):
+
+  >_ OpenAI Codex (v<VERSION>)
+     workspace
+
+
+› 让  Codex 帮 你 完 成 任 务
+
+  ? 查 看 快 捷 键
+---
+resuming (48 columns):
+
+  >_ OpenAI Codex (v<VERSION>)
+     正 在 加 载
+  正 在 恢 复 会 话 …
+
+› 让  Codex 帮 你 完 成 任 务
+
+  ? 查 看 快 捷 键
+---
+forking (48 columns):
+
+  >_ OpenAI Codex (v<VERSION>)
+     正 在 加 载
+  正 在 创 建 会 话 分 支 …
+
+› draft while loading
+
+---
+multiline (48 columns):
+
+  >_ OpenAI Codex (v<VERSION>)
+     正 在 加 载
+
+
+› first startup line
+  second startup line
+
+---
+narrow (18 columns):
+
+  >_ OpenAI Codex…
+     正 在 加 载
+
+
+› first startup
+  line
+  second startup
+  line

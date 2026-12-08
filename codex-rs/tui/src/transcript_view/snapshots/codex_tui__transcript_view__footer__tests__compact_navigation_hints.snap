@@ -1,0 +1,16 @@
+---
+source: tui/src/transcript_view/footer_tests.rs
+expression: "snapshots.join(\"\\n\")"
+---
+26 columns, LoadingOlder: ↑ 正在加载… · esc 最新
+26 columns, LoadingBeginning: ↑ 正在加载… · esc 最新
+26 columns, Failed: 重试：⌥</⌃home
+26 columns, Complete: 新活动 · esc 最新
+38 columns, LoadingOlder: ↑ 正在加载… · esc 最新
+38 columns, LoadingBeginning: ↑ 正在加载… · esc 最新
+38 columns, Failed: 新活动 · 重试历史：⌥</⌃home.  esc 最新
+38 columns, Complete: 新活动 · esc 最新
+78 columns, LoadingOlder: ↑ 正在加载更早的消息… · 新活动 · esc 最新
+78 columns, LoadingBeginning: ↑ 正在加载更早的消息… · 新活动 · esc 最新
+78 columns, Failed: 新活动 · 重试历史：⌥</⌃home.  esc 最新
+78 columns, Complete: 新活动 · esc 最新

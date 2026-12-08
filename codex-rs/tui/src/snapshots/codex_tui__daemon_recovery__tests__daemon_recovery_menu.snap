@@ -1,0 +1,18 @@
+---
+source: tui/src/daemon_recovery_tests.rs
+expression: text
+---
+
+  后台服务的功能设置不兼容
+  This session requires api_key_model_discovery to be enabled
+  这些设置会持久保存，并可能禁用其他客户端的功能。重启可能中断活动或排队中的工作。
+  重启将使用以下共享功能设置：
+    api_key_model_discovery = true
+    code_mode_host = true
+    instant_interrupt = true
+    以及其他 1 项
+
+
+  1. 本次不使用后台服务运行
+  2. 使用这些设置重启（推荐）
+› 3. 取消

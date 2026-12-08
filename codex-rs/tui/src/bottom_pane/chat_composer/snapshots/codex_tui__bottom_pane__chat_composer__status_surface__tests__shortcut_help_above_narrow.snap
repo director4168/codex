@@ -1,0 +1,46 @@
+---
+source: tui/src/bottom_pane/chat_composer/status_surface_tests.rs
+expression: text
+---
+
+
+
+
+
+
+
+
+  键盘快捷键
+
+  输入
+  /        命令
+  @        引用文件
+  !        Shell 命令
+  ⌃j       换行
+  ⌃v       粘贴图片
+  ⌃g       外部编辑器
+  ⌃r       搜索历史
+  esc esc  编辑上一条消息
+
+  会话
+  tab      发送消息
+  ⌥,       降低推理强度
+  ⌥.       提高推理强度
+  ⌥← / ⌥→  子智能体（输入框为空时）
+  f4       查看活动
+  ⌃c       退出
+
+  对话记录（需先打开）
+  ⌃t            打开对话记录
+  f3            查找文本
+  pgup / pgdn   滚动
+  ⌃space        开始选择
+  ⌃home / ⌃end  顶部 / 最新
+  ⇧⌥, / ⇧⌥.     顶部 / 最新
+
+  /keymap 自定义
+
+› Ask Codex
+
+  MODEL · ~/project · Context 20% used
+  ? / esc 关闭

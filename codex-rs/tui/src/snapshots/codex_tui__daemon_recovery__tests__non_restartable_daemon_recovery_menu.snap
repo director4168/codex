@@ -1,0 +1,12 @@
+---
+source: tui/src/daemon_recovery_tests.rs
+expression: text
+---
+
+  无法使用后台服务
+  code-mode host fallback policy requires embedded mode
+
+
+  1. 本次不使用后台服务运行
+     使用这些设置重启 （已禁用）  重启无法解决此兼容性问题。
+› 2. 取消

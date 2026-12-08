@@ -1,0 +1,6 @@
+---
+source: tui/src/chatwidget/tests/app_server.rs
+expression: blob
+---
+• 你运行了 python3 -c 'print("Hello, world!")'
+  └ Hello, world!

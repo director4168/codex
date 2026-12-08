@@ -1,0 +1,6 @@
+---
+source: tui/src/onboarding/gateway_tests.rs
+expression: "screen(&widget, 4)"
+---
+Gateway sign-in expired.
+按 Enter 重试，或按 Ctrl+C 退出。

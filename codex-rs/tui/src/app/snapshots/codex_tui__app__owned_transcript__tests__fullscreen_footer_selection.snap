@@ -1,0 +1,28 @@
+---
+source: tui/src/app/owned_transcript_tests.rs
+expression: "normalize_snapshot_paths(buffer_text(crate::custom_terminal::test_support::last_rendered_buffer(&tui.terminal)))"
+---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                        正在选择文本 · esc 取消
+
+› draft stays here
+
+  GPT-5.6-Sol 默认 · /tmp/project
+                                                           ⚠ 1 条警告 · f2 查看

@@ -1,0 +1,11 @@
+---
+source: tui/src/onboarding/gcp_tests.rs
+expression: terminal.backend().to_string()
+---
+  使用其他方式登录
+
+  1. 使用 OpenAI API 密钥
+  2. 使用 Amazon Bedrock
+> 3. 使用 Google Cloud Vertex AI
+  按 enter 继续
+  按 esc 返回

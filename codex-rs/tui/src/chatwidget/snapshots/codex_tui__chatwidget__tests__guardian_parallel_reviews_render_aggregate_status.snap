@@ -1,0 +1,13 @@
+---
+source: tui/src/chatwidget/tests/guardian.rs
+expression: normalize_snapshot_paths(rendered)
+---
+• 正在审查 2 个审批请求 （0s • esc 中断）
+  └ • rm -rf '/tmp/guardian target 1'
+    • rm -rf '/tmp/guardian target 2'
+
+
+› 让 Codex 帮你完成任务
+
+  GPT-5.6-Sol 默认 · /tmp/project
+  ? 查看快捷键

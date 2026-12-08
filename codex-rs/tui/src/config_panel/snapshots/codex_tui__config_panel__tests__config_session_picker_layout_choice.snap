@@ -1,0 +1,13 @@
+---
+source: tui/src/config_panel/config_panel_tests.rs
+expression: "render(&picker, 100)"
+---
+
+  会话选择器布局
+  继续会话和创建分支时，选择紧凑行距或宽松列表
+
+
+› 1. 紧凑 （当前）
+  2. 宽松
+
+  enter 选择 · esc 返回

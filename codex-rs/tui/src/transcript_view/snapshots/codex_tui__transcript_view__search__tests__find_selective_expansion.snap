@@ -1,0 +1,19 @@
+---
+source: tui/src/transcript_view/search_tests.rs
+expression: "crate::transcript_view::tests::text(&buffer)"
+---
+• 运行中 'echo visible …
+  └ （无输出）
+    + 显示详情
+
+• 运行中 'echo visible …
+  └ （无输出）
+    + 显示详情
+
+$ 'echo visible
+    echo hidden newer needle'
+    − 隐藏详情
+
+$ 'echo visible
+    echo hidden manual'
+    − 隐藏详情

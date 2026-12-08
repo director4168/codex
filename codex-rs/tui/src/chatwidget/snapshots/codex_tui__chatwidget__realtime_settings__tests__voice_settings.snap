@@ -1,0 +1,11 @@
+---
+source: tui/src/chatwidget/realtime_settings_tests.rs
+expression: "render_bottom_popup(&chat, 80)"
+---
+  语音设置
+
+
+› 1. 设置音频设备
+  2. 选择音色
+
+  enter 选择 · esc 返回

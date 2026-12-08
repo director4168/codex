@@ -1,0 +1,6 @@
+---
+source: tui/src/chatwidget/tests/status_surface_previews.rs
+expression: snapshot
+---
+status line: 每月 剩余 65% · 每周 剩余 50%
+terminal title: 每月 剩余 65% | 每周 剩余 50%

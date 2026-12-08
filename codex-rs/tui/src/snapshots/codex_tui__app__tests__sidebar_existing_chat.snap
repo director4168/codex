@@ -1,0 +1,22 @@
+---
+source: tui/src/app/tests.rs
+expression: "chooser.lines().filter_map(|line|\nline.split_once('│').map(|(_, sidebar)|\nsidebar.trim_end())).collect::<Vec<_>>().join(\"\\n\")"
+---
+ 旁支对话   ×                 +  ›
+
+ 在侧栏打开
+
+   + 新旁支对话
+     从此对话开始
+
+ 旁支对话  1
+
+ › ○ 旁支对话
+
+
+
+
+
+
+
+ enter 打开 · esc 返回 …

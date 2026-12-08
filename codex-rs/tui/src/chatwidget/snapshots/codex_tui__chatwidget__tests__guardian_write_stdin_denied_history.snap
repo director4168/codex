@@ -1,0 +1,5 @@
+---
+source: tui/src/chatwidget/tests/guardian.rs
+expression: lines_to_single_string(denial)
+---
+✗ 请求已拒绝：Codex 将向终端 42 发送输入："confirm\n"

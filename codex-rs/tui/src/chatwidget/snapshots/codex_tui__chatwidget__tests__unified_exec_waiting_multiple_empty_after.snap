@@ -1,0 +1,13 @@
+---
+source: tui/src/chatwidget/tests/exec_flow.rs
+expression: combined
+---
+Chat:
+• 运行中 just fix
+  已工作 [duration] • [completion time]
+
+Transcript:
+$ just fix
+
+• 已等待后台终端 · just fix
+  已工作 [duration] • [completion time]

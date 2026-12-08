@@ -1,0 +1,8 @@
+---
+source: tui/src/chatwidget/tests/slash_commands.rs
+expression: "normalize_snapshot_paths(render_bottom_popup(&chat, 80))"
+---
+› 让 Codex 帮你完成任务
+
+  GPT-5.6-Sol 默认 · /tmp/project
+  已将选区复制到剪贴板

@@ -1,0 +1,5 @@
+---
+source: tui/src/chatwidget/tests/permissions.rs
+expression: lines_to_single_string(&cell.display_lines(80))
+---
+■ 权限配置 `:read-only` 不可用：已被约束禁用。

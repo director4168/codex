@@ -1,0 +1,14 @@
+---
+source: tui/src/startup_hooks_review.rs
+expression: "render_lines(&view, 40)"
+---
+
+  钩 子 需 要 审 查
+  2 个 钩 子 为 新 增 或 已 更 改 。
+  信 任 后 ， 钩 子 可 以 在 沙 箱 外 运 行 。
+  正 在 信 任 钩 子 …
+
+
+›    审 查 钩 子
+     全 部 信 任 并 继 续
+     不 信 任 并 继 续 （ 钩 子 不 会 运 行 ）

@@ -1,0 +1,9 @@
+---
+source: tui/src/chatwidget/tests/exec_flow.rs
+expression: snapshot
+---
+cells=2
+• 运行中 just fix
+
+
+■ 对话已中断。如遇到问题，请使用 /feedback 反馈

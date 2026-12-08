@@ -1,0 +1,14 @@
+---
+source: tui/src/app/provider_tests.rs
+expression: "render_bottom_popup(&app.chat_widget, 100)"
+---
+  模型提供商
+  当前对话：test-provider · 新对话默认值：gateway
+
+
+› 1. ● Example Gateway       gateway
+  2. ○ OpenAI                openai
+  3. 创建自定义提供商或网关
+
+  新对话现在使用 Example Gateway。
+  enter 详情 · esc 返回

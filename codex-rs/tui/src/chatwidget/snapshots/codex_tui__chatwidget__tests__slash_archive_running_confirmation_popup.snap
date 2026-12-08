@@ -1,0 +1,12 @@
+---
+source: tui/src/chatwidget/tests/slash_commands.rs
+expression: popup
+---
+• 工  归档此会话？
+      这将停止当前轮次并归档会话。
+
+› 让
+    › 1. 否，不归档  返回当前会话
+  GP  2. 是，归档    立即归档此会话
+
+      enter 选择 · esc 返回

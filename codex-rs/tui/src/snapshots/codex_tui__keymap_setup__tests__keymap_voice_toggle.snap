@@ -1,0 +1,22 @@
+---
+source: tui/src/keymap_setup.rs
+expression: "render_picker(build_keymap_action_menu_params(\"chat\".into(),\n\"toggle_voice\".into(), &RuntimeKeymap::defaults(), &TuiKeymap::default(),),\n80,)"
+---
+
+  编辑快捷键
+  切换语音对话 · 对话
+  当前 f8 · 默认快捷键配置
+  配置 `tui.keymap.chat.toggle_voice`
+  开始或停止语音对话。
+
+
+› 1. 替换绑定                   捕获替换 `f8` 的按键
+  2. 添加备用绑定               保留 `f8` 并添加其他按键
+  3. 使用前导键…                捕获配置的前导键之后的按键
+  4. 替换为连续组合键           将 `f8` 替换为两次连续按键
+  5. 添加备用连续组合键         保留 `f8` 并添加两次连续按键
+  –  移除自定义绑定 （已禁用）  没有可移除的自定义顶层覆盖
+  6. 返回快捷键列表             返回快捷键列表
+
+  更改将写入顶层 `tui.keymap.*` 覆盖设置。
+  enter 选择 · esc 返回

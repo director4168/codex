@@ -1,0 +1,22 @@
+---
+source: tui/src/bottom_pane/async_questions/state_tests.rs
+expression: "format!(\"Full height:\\n{}\\n\\nClipped:\\n{}\", buffer_text(&buffer),\nbuffer_text(&clipped),)"
+---
+Full height:
+
+  Second
+
+  › 1. abcdefgh
+       ijklmno
+    2. pqrstuvw
+       xyzabcd
+    3. 其他
+
+  ⌃] 跳过
+  ⇧→ 主输入框
+
+
+Clipped:
+
+  Second
+  › 1. abcdefgh

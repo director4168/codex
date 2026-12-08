@@ -1,0 +1,14 @@
+---
+source: tui/src/keymap_setup.rs
+expression: rendered
+---
+按键检查器
+按任意键查看 Codex 收到的内容。Esc 也可检查；Ctrl+C 关闭。
+提示：Codex 只能检查终端发送的按键。
+
+检测到：f8
+配置键：f8
+原始事件：code=F(8), modifiers=none, kind=Press
+
+已分配的操作：
+  - chat.toggle_voice (切换语音对话) - 开始或停止语音对话。 [默认]

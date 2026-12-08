@@ -1,0 +1,14 @@
+---
+source: tui/src/status_indicator_widget/effects_tests.rs
+expression: "frames.join(\"\\n\")"
+---
+99 ms
+"工作中 （0s） · running hook  " Hidden by multi-width symbols: [(1, " "), (3, " "), (5, " "), (8, " "), (12, " ")]
+
+100 ms
+"Ch                    （0s）  " Hidden by multi-width symbols: [(23, " "), (27, " ")]
+"  └ running hook              "
+
+1000 ms
+"Checking dependencies （1s）  " Hidden by multi-width symbols: [(23, " "), (27, " ")]
+"  └ running hook              "

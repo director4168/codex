@@ -1,0 +1,18 @@
+---
+source: tui/src/bottom_pane/approval_overlay.rs
+expression: "normalize_snapshot_paths(render_overlay_lines(&view, 120))"
+---
+
+  是否授予这些权限？
+
+  原因： need workspace access
+
+  权限规则：网络; 读取 `/tmp/readme.txt`; 写入 `/tmp/out.txt`
+
+
+› 1. 是，为本轮授予这些权限 (y)
+  2. 是，为本轮授予权限并启用严格自动审批 (r)
+  3. 是，为此会话授予这些权限 (a)
+  4. 否，不授予权限并继续 (d)
+
+  按 enter 确认 或 esc 取消

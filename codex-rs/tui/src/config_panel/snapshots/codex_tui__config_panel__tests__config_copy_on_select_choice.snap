@@ -1,0 +1,14 @@
+---
+source: tui/src/config_panel/config_panel_tests.rs
+expression: "render(&picker, 100)"
+---
+
+  选中即复制
+  松开鼠标时复制对话记录、页脚和输入框选区；自动遵循终端默认行为
+
+
+› 1. 自动（默认） （当前）
+  2. 开启
+  3. 关闭
+
+  enter 选择 · esc 返回

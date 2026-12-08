@@ -1,0 +1,7 @@
+---
+source: tui/src/chatwidget/tests/status_and_layout.rs
+expression: "lines_to_single_string(&cells[0])"
+---
+⚠ 配置中已启用代码模式，但模型 `gpt-5.4` 未声明支持代码模式。这可能降低模型性
+  能。请关闭 `features.code_mode` 和 `features.code_mode_only`，或选择元数据中启
+  用了代码模式的模型。

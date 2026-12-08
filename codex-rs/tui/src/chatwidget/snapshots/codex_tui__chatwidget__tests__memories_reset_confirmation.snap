@@ -1,0 +1,14 @@
+---
+source: tui/src/chatwidget/tests/popups_and_settings.rs
+expression: popup
+---
+  重置所有记忆？
+  这将清除当前 Codex 主目录中的本地记忆文件和会话摘要。
+
+
+› 重置所有记忆  删除本地记忆文件和会话摘要
+  返回          返回记忆设置
+
+
+
+  enter 选择 · esc 返回
