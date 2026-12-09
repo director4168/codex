@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Bounded experimental-feature discovery and persistence through existing RPCs.
 //! Dropping a popup stops discovery, but submitted writes finish independently.
 //! Readback describes configured enablement; reserved IDs bound unanswered requests.

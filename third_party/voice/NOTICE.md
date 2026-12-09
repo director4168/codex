@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # Codex 发布包中的原生语音库（Native voice libraries）
 
 包含语音功能的 Codex 发布包内含动态链接（dynamically linked）的 GStreamer 和 GLib

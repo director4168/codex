@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Keyboard-owned transcript cursor and mark state over the existing selection snapshot.
 //!
 //! An empty `Selection` is the caret. Marking only records its fixed and active anchors here;

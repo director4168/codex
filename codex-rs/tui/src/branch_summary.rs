@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Branch and pull-request metadata for TUI status-line items.
 //!
 //! This module owns the git and GitHub probes behind the TUI `git-branch`, `pull-request-number`,

@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Local managed-worktree operations invoked through authenticated TUI tool calls.
 //! Durable ownership and attachments survive the bounded, process-local operation registry.
 //! Creation does not change the caller's cwd or grant filesystem permissions.

@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Paint a glimmer across the visible terminal cells of a status heading.
 //! On a handoff, fade the outgoing text before revealing the new heading
 //! during its first sweep. Later sweeps only change its brightness.

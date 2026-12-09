@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 记忆（Memories）
 
 此目录负责可复用的记忆包（crate）以及记忆流水线（pipeline）文档。

@@ -1,4 +1,6 @@
-# Codex TUI 简体中文版本
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese Codex CLI distribution, localization and documentation updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
+# Codex CLI 简体中文版本
 
 此目录将终端交互界面的内置提示改为简体中文。覆盖登录和初始化、命令说明、输入框与快捷键、模型与权限选择、审批、会话管理、智能体和旁支对话、工作树、技能与插件、MCP、状态与用量、语音、导入向导、对话记录及反馈页面。
 
@@ -6,7 +8,7 @@
 
 ## 范围与约定
 
-- 仅修改 `codex-rs/tui`。共享协议、核心执行逻辑和其他客户端保持原有语言与接口。
+- 运行时汉化范围为 `codex-rs/tui`；另有中文文档与许可声明。共享协议、核心执行逻辑和其他客户端保持原有语言与接口。
 - `/model`、`/permissions` 等命令、快捷键名称、配置键、模型 ID、工具名、路径和用户内容保留原值。
 - 模型回复、服务器动态错误、远程公告，以及第三方技能、插件和 MCP 提供的任意说明，不会自动翻译。未知目录内容原样显示。
 - 服务器返回文本中用于解析的标记仍须保持英文，例如 `Reconnecting... `、`Script completed\n`、`Script error:`。应先解析，再翻译显示结果。
@@ -31,17 +33,31 @@ cargo test --locked -p codex-tui --lib
 
 本次按要求使用 `server` 命令传输 lz4 项目归档，并在 `/home/_Codex/codex-main` 构建。工具链安装在 `/home/_Codex/build-tools`。仓库指定 Rust 1.99.1。
 
-`codex-tui` 是独立 TUI 入口；主 `codex` CLI 也会使用同一个 TUI crate。构建独立入口：
+对外产品名称为 Codex CLI。`codex-tui` 是上游独立终端交互入口的构建目标；主 `codex` CLI 也使用同一个界面 crate。这些源码名称保持原值。本次发布包使用独立入口，启动时加 `--no-daemon`，不包含主 CLI 的所有子命令。
+
+在 `codex-rs` 下构建与本次发布相同的优化配置：
 
 ```sh
-cargo build --locked -p codex-tui --bin codex-tui
+export CARGO_INCREMENTAL=0
+export CARGO_PROFILE_RELEASE_OPT_LEVEL=3
+export CARGO_PROFILE_RELEASE_LTO=thin
+export CARGO_PROFILE_RELEASE_CODEGEN_UNITS=4
+export CARGO_PROFILE_RELEASE_DEBUG=0
+export CARGO_PROFILE_RELEASE_STRIP=symbols
+cargo build --release --locked -p codex-tui --bin codex-tui
 ```
 
-开发构建时可设置 `CARGO_INCREMENTAL=0`、`CARGO_PROFILE_DEV_DEBUG=0`，减少服务器磁盘占用。构建和测试的最终结果以实际日志为准。
+ARM64 交叉编译另加 `--target aarch64-unknown-linux-gnu`，并准备对应的 Rust 目标、交叉链接器、目标系统库和 OpenSSL 3 sysroot。发布包的 `scripts/` 保存服务器实际使用的构建与验证脚本；重建时需要按自己的环境调整路径。构建和测试结果以实际日志为准。
 
-## 本次交付验证记录
+## r5 release 验证记录
 
-严格 TUI 库测试结果：
+双架构均采用上述 release 配置。x86_64 原生运行定向库测试及中文帮助、PTY 界面检查；ARM64 通过 QEMU 检查中文帮助与 PTY 界面。具体通过数量、构建参数、程序哈希和日志见发布包的 `validation/`。本轮未运行完整库测试集、未在实体 ARM64 设备测试、未登录真实账号或发送模型请求。
+
+发布包名称为 `codex-cli-zh-CN-linux-x86_64-r5-release.tar.lz4` 和 `codex-cli-zh-CN-linux-arm64-r5-release.tar.lz4`。运行环境要求及安装方法见根 [README](../../README.md)；修改者与许可记录见 [NOTICE](../../NOTICE) 和 [MODIFICATIONS.md](../../MODIFICATIONS.md)。
+
+## 早期开发版验证记录（历史）
+
+以下记录来自此前开发版，不是 r5 release 的测试结果。此前严格界面库测试结果：
 
 ```text
 test result: ok. 6608 passed; 0 failed; 4 ignored; 0 measured; 0 filtered out; finished in 475.50s
@@ -51,4 +67,4 @@ test result: ok. 6608 passed; 0 failed; 4 ignored; 0 measured; 0 filtered out; f
 
 4 个忽略项分别是 Windows 专用 AltGr 测试，以及由父测试调用的 3 个 PTY 子进程入口。统计范围为 TUI 库测试，不代表整个仓库或各平台的所有测试。
 
-Linux x86_64 程序使用 dev profile（未优化、关闭调试信息、已 strip），需要 glibc 2.39+、OpenSSL 3 和 UTF-8 终端。真实 PTY 已验证中文欢迎页、登录选项、方向键和 Ctrl+C 正常退出；未登录账号或发送实际模型请求。完整证据位于外层交付目录的 `validation/`。
+此前 Linux x86_64 程序使用 dev profile（未优化、关闭调试信息、已 strip）。此前 PTY 已验证中文欢迎页、登录选项、方向键和 Ctrl+C 正常退出；未登录账号或发送实际模型请求。历史证据随旧交付保留。

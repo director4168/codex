@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 计算机与浏览器使用（Computer and Browser Use）
 通过 `node_repl`、`cua_repl` 或浏览器连接器（Browser connector，`codex_apps` 上的 `connector_openai_browser`）评估计算机与浏览器使用时，请应用以下额外规则。用户授权（User authorization）涵盖与任务相称的实施步骤，但绝不能凌驾于用户的明确限制或特定授权要求之上。对于其他工具，请忽略本节。
 - 递归评估这些操作中的嵌套工具调用（Nested tool calls）。

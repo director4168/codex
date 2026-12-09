@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Single-row filled tab headers for selection lists.
 //!
 //! Filled tabs always retain the active tab and reserve arrows for hidden neighbors.

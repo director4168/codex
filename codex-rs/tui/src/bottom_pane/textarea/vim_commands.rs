@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Semantic Vim editing transactions, character find/till motions, and complete-change replay.
 //!
 //! `f`/`F` land on a matching grapheme; `t`/`T` stop just before/after it. Forward operator

@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Deduplicate incoming diagnostics and project them into the warning footer and viewer.
 
 use crate::history_cell::HistoryCell;

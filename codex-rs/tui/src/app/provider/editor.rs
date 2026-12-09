@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Single-screen provider form. Validation preserves the draft and each field owns its editing history.
 
 use super::CREATE_CUSTOM_PROVIDER;

@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Shared shortcut groups align keys and flow into three, two, or one column.
 //! Surface owners provide runtime bindings and handle titles, footers, and height limits.
 

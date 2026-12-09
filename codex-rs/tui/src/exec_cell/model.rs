@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Data model for grouped exec-call history cells in the TUI transcript.
 //!
 //! An `ExecCell` can represent either a single command or an "exploring" group of related read/

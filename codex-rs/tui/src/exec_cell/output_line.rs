@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Resolve progress writes within one LF-delimited command output row before layout.
 //! CR returns to column zero. Erasing the line discards the unwritten suffix.
 

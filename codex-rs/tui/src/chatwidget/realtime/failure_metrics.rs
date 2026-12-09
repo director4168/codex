@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Bounded failure classification for locally owned voice sessions.
 //! Each session records at most one cause, while lifecycle phase remains an independent fact.
 

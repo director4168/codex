@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # codex-core
 
 此软件包（crate）实现了 Codex 的业务逻辑，供各种使用 Rust 编写的 Codex 用户界面（UI）使用。

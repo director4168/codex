@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Server collaboration-mode discovery and TUI-visible selection. Missing discovery adds no presets.
 
 use codex_app_server_client::AppServerRequestHandle;

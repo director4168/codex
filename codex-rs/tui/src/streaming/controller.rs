@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Two-region streaming controllers for agent messages and proposed plans.
 //!
 //! Each stream partitions rendered markdown into a *stable region* (committed

@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Daily history with a stable chart and a compact, separated breakdown table.
 //! Chart series rank by the full range; table rows rank by the selected day and retain series colors.
 //! Wide focused reports place their breakdown beside the plot; narrow reports stack it.

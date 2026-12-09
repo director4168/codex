@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Markdown links to threads on the current app server. These are handled inside the TUI;
 //! they must never be emitted as terminal OSC 8 links, which would launch the desktop app.
 

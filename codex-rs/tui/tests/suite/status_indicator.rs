@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Regression test: ensure that `StatusIndicatorWidget` sanitises ANSI escape
 //! sequences so that no raw `\x1b` bytes are written into the backing
 //! buffer.  Rendering logic is tricky to unit‑test end‑to‑end, therefore we

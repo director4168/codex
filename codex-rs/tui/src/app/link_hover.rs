@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Match pointer and foreground feedback to the last painted click targets.
 //! Recheck on repaint so scrolling and live output cannot leave hover on stale content.
 //! Keep passive link drags with their original view.

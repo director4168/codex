@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Draws a US QWERTY tenkeyless keyboard and routes box-drawing leaders from the
 //! rendered key faces to their actions. Leaders reserve each other's columns
 //! so adjacent shortcuts can share a row without crossing.

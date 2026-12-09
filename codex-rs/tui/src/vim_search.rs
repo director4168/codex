@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Surface-independent literal Vim search queries. Matches span complete graphemes;
 //! callers own navigation, operator ranges, and the lifetime of accepted versus pending input.
 

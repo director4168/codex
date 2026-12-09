@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Closing a tab keeps saved chats in the picker. Archiving also removes the saved entry.
 //! Confirmation belongs to the parent and does not select the target tab.
 

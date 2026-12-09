@@ -1,3 +1,4 @@
+# Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI localization and attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 # Tips support Markdown: **emphasis**, `code`, and [label](https://example.com) links.
 # Tips may use {key:context.action} to insert the configured primary key or chord.
 # A tip is skipped if any referenced action is unbound or unavailable.

@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 ## 记忆（Memory）
 
 你可以访问一个记忆文件夹，其中包含先前运行留下的指导信息。它可以节省

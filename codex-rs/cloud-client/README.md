@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # Codex 云客户端（cloud client）
 
 可复用的 Rust 客户端，通过 HTTP/2 使用原生 ThreadService gRPC，不依赖文本用户界面（TUI）、

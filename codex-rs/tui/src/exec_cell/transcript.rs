@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Expanded command history with source-backed selection and chronological activity details.
 //! Raw history omits transcript-only reasoning while retaining full command output.
 

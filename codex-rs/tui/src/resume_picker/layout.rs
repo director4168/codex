@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Session-picker chrome shares its geometry with paging and rendering.
 //! Decorative gaps collapse before the list loses room for two comfortable rows.
 

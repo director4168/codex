@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # Windows 远程环境（remote-environment）测试
 
 这个仅支持 Bazel 的 `test_codex` 集成测试（integration test）在固定版本的 Wine 下运行 Windows exec-server 测试夹具（fixture），并测试常规模型工具调用（tool-call）和远程执行（remote-execution）路径。

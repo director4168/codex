@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 ## 获取最新的 GPT-6 提示指导
 
 使用已可调用的官方文档搜索和获取功能，或立即使用限定官方域名的网页搜索和获取功能，从以下地址获取最新的 GPT-6 提示（prompting）指导：

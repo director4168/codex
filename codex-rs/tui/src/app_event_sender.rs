@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Convenience sender for app events and common outbound TUI commands.
 //!
 //! This wraps the raw channel so call sites can submit typed `AppCommand`s

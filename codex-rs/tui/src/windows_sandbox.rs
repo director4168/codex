@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Windows sandbox configuration, managed requirements, and executor selection for the TUI.
 
 use codex_app_server_client::AppServerRequestHandle;

@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 ## 环境配置（Environment Profile）
 - 组织：默认的通用组织 / 个人用户。
 - 将此策略应用于当前计划执行的操作。先前的 Guardian 决策仅供参考，不构成先例。

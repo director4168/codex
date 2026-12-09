@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Session configuration and thread-header orchestration for `ChatWidget`.
 //! Confirmed model-picker changes can offer the flourish only on their original task; the app
 //! checks the previous model when it applies the final selection.

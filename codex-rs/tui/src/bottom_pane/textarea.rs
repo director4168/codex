@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! The textarea owns editable composer text, placeholder elements, cursor/wrap state, and a
 //! single-entry kill buffer, including atomic ranges; rich payloads remain composer-owned.
 //! A pending image reservation follows nonoverlapping edits with left affinity at its boundary;

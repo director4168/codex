@@ -4,6 +4,8 @@ description: Install Codex skills into $CODEX_HOME/skills from a curated list or
 metadata:
   short-description: Install curated skills from openai/skills or other repos
 ---
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 
 # 技能（Skill）安装器
 

@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Platform-specific app actions and small global shortcuts.
 //!
 //! This module owns platform state used by `App`, the side-conversation return shortcut predicate,

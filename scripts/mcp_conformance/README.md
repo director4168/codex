@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # MCP 客户端一致性（client conformance）
 
 此目录使用官方模型上下文协议（Model Context Protocol）客户端一致性测试套件，测试实际的 Codex 可执行文件。测试覆盖随产品发布的旧版、中间版本 `2025-11-25` 和现代版本 `2026-07-28` 协议、本地主机（localhost）HTTP、标准输入/输出（stdio）、OAuth，以及额外的传输与安全回归测试夹具（regression fixtures）。

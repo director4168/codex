@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Live compaction status. Its wall clock is separate from the turn's running time,
 //! and only a matching live completion contributes a duration to the transcript.
 

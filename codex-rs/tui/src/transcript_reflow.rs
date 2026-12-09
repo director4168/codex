@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Tracks when Codex-owned transcript scrollback must be repaired after terminal resize.
 //!
 //! Terminal scrollback is not a retained widget tree: once Codex writes wrapped lines into the

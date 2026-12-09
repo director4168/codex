@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # Codex 自我认知（self-knowledge）
 
 仅在确实涉及广泛的 Codex 设置、入门、自定义、故障排查、本地状态指导，或跨技能（skills）、插件（plugins）、MCP、钩子（hooks）、`AGENTS.md`、自动化（automations）和产品界面（product surfaces）的系统全貌综合梳理时，使用这条手册优先的路径。涉及 Chat/Work/Codex 的混合比较则应使用 `official-docs.md`。

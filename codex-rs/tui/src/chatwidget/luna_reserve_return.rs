@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Persist the account-bound return model for a task before automatically entering Reserve.
 //! Task IDs scope the cache across reconnects/resumes without changing global model defaults.
 

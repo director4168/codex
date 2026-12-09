@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 `image_gen.imagegen` 工具支持根据描述生成图像（image generation），以及根据具体指令编辑现有图像（image editing）。在以下情况下使用此工具：
 
 - 用户请求根据场景描述生成图像，例如示意图、肖像、漫画、表情包或其他任何视觉内容。

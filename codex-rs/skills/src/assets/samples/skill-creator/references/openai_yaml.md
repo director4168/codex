@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # openai.yaml 字段（完整示例及说明）
 
 `agents/openai.yaml` 是一种产品专用的扩展配置（config），供机器/运行框架（harness）读取，而非供智能体（agent）读取。其他产品专用配置也可以存放在 `agents/` 文件夹中。

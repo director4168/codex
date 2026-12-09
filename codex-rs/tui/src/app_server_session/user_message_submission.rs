@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Route composer input and distinguish admission, rejection, and uncertainty.
 //! A duplicate or an unconfirmed response must never trigger an automatic resend.
 

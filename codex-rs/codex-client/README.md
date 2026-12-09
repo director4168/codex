@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # codex-client
 
 在 `codex-http-client` 之上构建的高层请求策略（request policy），不包含任何 Codex/OpenAI API 专用逻辑。

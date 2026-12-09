@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Server-backed feature persistence. Configured readback never replaces task state,
 //! and an accepted save finishes even if its popup closes or the user navigates.
 

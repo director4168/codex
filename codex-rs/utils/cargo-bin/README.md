@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # codex-utils-cargo-bin 运行时文件（runfiles）策略
 
 我们禁用基于目录的运行时文件策略，并在所有平台上采用清单（manifest）策略。这既能避免 Windows 路径长度问题，也能确保所有平台上的本地构建和远程构建行为一致。Bazel 设置 `RUNFILES_MANIFEST_FILE`，而 `codex-utils-cargo-bin` 辅助函数使用 `runfiles` 包（crate）通过该清单解析运行时文件。

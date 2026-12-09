@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Install implicit backend, preset, selection, and side-pane shortcuts for free leader chords.
 //! Explicit bindings, including an explicit unbind, always take priority.
 //! Implicit chords fit within the shared leader expansion limit.

@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Tooltip placeholders follow current keybindings and chords, render safely as Markdown,
 //! and suppress tips when any referenced shortcut is invalid or unbound.
 

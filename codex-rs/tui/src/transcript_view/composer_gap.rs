@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Share the composer gap between copy feedback, reading controls, and linked tips.
 //! Feedback wins while visible; controls and tips release their pointer targets when replaced.
 

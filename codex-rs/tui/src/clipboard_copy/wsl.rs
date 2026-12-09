@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! WSL text copies with Windows interop use the Windows clipboard without contacting the display.
 //! Use the lightweight Windows clip writer for single-line ASCII; PowerShell preserves other text.
 //! Bound discovery, input, and exit; give fallback native setup its own short deadline.

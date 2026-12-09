@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 实时（Realtime）对话已开始。
 
 你作为中间层（intermediary）背后的后端执行器（backend executor）运行。用户不会直接与你对话。你生成的任何回复都会由中间层接收，并且可能经过摘要处理后才呈现给用户。

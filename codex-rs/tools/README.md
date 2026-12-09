@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # codex-tools
 
 `codex-tools` 是一个共享支持包（crate），用于在 `codex-core` 之外构建、适配和执行

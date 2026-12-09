@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Embed the composer in question rows, resetting history navigation when drafts change.
 //! Recovered appends cancel pending Vim commands before moving the cursor and stay out of dot repeat.
 //! Normal-mode recovery is one undoable edit; active insert/replace sessions keep their grouping.

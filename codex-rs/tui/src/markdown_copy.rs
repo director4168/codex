@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Semantic copy annotations in rendered-byte coordinates, independent of terminal styling.
 //!
 //! Wrapping and selection snapshots share each logical line's annotations. Only copying

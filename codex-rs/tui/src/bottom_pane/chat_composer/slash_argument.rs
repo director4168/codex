@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Completion of positional arguments and named settings for enabled slash commands.
 //! Positional suggestions stay on the first line. Named settings can span multiple lines.
 //! Named values complete after either `--name=` or `--name ` when choices are known.

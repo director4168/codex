@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 加载本地看板（board）模板
 
 创建一个空聊天（chat），然后在启动智能体（agent）之前加载其初始频道（channel）：

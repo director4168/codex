@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Keeps the single voice owner's live widget and subscription across navigation.
 //! Parked widgets process their own events; only voice and account updates leave their sender.
 

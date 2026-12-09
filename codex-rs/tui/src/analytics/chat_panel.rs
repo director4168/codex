@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Bounded chat tables with inline credit breakdowns and a viewport-sized row window.
 //! Zero-credit groups are optional; missing dimensions and signed adjustments stay distinct.
 

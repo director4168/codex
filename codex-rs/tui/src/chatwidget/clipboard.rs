@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Handle clipboard feedback and image paste after the app checks worker availability.
 //! Pending feedback belongs to this widget, so switching conversations discards it.
 

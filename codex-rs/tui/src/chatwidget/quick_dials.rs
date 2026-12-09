@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Numbered reusable inputs with one HUD and pickers for editing, saving, and deleting.
 //! Saving leaves the draft untouched; recall preserves drafts and obeys normal command gates.
 //! The shared-leader submenu respects popup ownership, cancellation, and held-key repeats.

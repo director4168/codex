@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Checks incoming event ownership before consulting native-thread caches or UI state.
 //! Connection-wide lifecycle and account events may only update the displayed conversation's UI.
 

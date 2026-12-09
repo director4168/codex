@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 权限请求（Permission Requests）
 
 命令在执行前可能需要用户批准。应优先请求沙箱（sandbox）内的附加权限，而不是请求完全在沙箱外运行。

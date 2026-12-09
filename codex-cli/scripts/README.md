@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # npm 发布
 
 使用仓库（repository）根目录中的暂存辅助工具（staging helper）为发布版本生成 npm 压缩包（tarball）。例如，为版本 `0.6.0` 暂存命令行界面（CLI）、响应代理（responses proxy）和软件开发工具包（SDK）包：

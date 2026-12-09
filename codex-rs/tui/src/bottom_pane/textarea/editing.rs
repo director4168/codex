@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Resolve the replacement range once for context-sensitive edits, then consume it on insertion.
 //! Targets respect character and atomic-element boundaries and must be used before another edit
 //! or cursor/selection change. Text insertion retains Vim Replace and repeat policies; atomic

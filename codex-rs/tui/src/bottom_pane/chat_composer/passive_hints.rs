@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Fit whole composer hints with navigation and actions on the left and indicators on the right.
 //! Request a second row only when a compact input mode (Shell, Vim, Plan) and a
 //! current action (queue or active side conversation) fit separately but not together.

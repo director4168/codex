@@ -1,4 +1,5 @@
 ---
+# Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 source: tui/src/app/sidebar_document/diff_tests.rs
 expression: "format!(\"Focused at 42 columns\\n{small}\\n\\nRefreshing at 42 columns\\n{refreshing}\\n\\nRefreshed beside chat\\n{sidebar}\\n\\nRefreshing a clean tree beside chat\\n{refreshing_clean}\")"
 ---

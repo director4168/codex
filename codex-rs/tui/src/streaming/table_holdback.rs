@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Pipe-table holdback scanner for source-backed agent streams.
 //!
 //! Agent streams with markdown tables keep the active table as mutable tail so

@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Reads the TUI host's accessibility preference once at launch.
 //!
 //! Detection never changes persisted configuration or consults the app server. An unavailable

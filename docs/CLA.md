@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 个人贡献者许可协议（Individual Contributor License Agreement） (v1.0, OpenAI)
 
 _基于 Apache 软件基金会（Apache Software Foundation）的个人贡献者许可协议（CLA）v 2.2。_

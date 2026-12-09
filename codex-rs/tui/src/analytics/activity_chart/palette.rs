@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Builds terminal-aware styles and glyph choices for token activity charts.
 //!
 //! The palette adapts theme colors to the active terminal color level while

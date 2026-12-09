@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! First-frame owned layout: the banner stays at the top and the normal composer at the bottom.
 //! Measurement, paint, and cursor placement use the same bottom rectangle, including both footers.
 //! Only a new conversation paints decoration in the unused area, so it cannot enter scrollback.

@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Reserve the owned transcript's hint row immediately above the composer.
 //! The app paints its shared hints and reading controls into the per-frame layout rectangle.
 

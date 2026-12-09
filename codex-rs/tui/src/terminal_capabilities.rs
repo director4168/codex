@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Derives TUI capabilities from terminal identity and session environment.
 //! Keep identity heuristics and probe interpretation private. Callers request capabilities
 //! independently so rendering never starts an input probe or freezes live session settings.

@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 原生语音源码输入（Native voice source inputs）
 
 此阶段为私有捆绑的、基于 GStreamer 的音频运行时（audio runtime）固定并准备源码，包括其原生依赖项（native dependencies）和构建工具。此阶段不会编译原生库（native libraries）、将其链接到 Codex，也不会启用语音功能。

@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 线程存储（Thread Store）
 
 `codex-thread-store` 是 Codex 线程的存储边界。它定义了 `ThreadStore` 特征（trait），并提供本地和内存实现。其他存储实现可以位于此仓库之外。

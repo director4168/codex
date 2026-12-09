@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Grouped live tasks with shared identity colors and stable title, status and age columns.
 //! Narrow lists put status and branch on a second row.
 //! The final cell stays blank inside the full-width selection highlight.

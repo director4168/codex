@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # `rusty_v8` 使用方产物
 
 此目录将 `v8` 包（crate）关联到精确版本的 Bazel 输入。Bazel

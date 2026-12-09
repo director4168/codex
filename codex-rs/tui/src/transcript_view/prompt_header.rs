@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Keep the prompt associated with the first visible answer in a presentation-only top row.
 //! The header is never transcript content, so copying, searching and exporting stay exact.
 //! A header that yields at a turn boundary stays hidden while that viewport and top row are held.

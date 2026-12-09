@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Command Center grouping, including restoration and client-local preference persistence.
 //! Directory is view-local so selecting it never writes a value that older clients reject.
 //! Saved paths are sufficient for navigation while local workspace identities resolve.

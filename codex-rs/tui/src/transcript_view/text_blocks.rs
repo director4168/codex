@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Index Markdown ancestry in the same logical byte offsets as the transcript caret.
 //! Section ranges share the index. They are added after the parser's blocks so marking
 //! a caret still finds a block, while expansion can opt into heading-aware navigation.

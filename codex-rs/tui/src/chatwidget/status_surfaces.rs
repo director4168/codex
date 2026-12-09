@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Status-line and terminal-title rendering helpers for `ChatWidget`.
 //!
 //! Keeping this logic in a focused submodule makes the additive title/status

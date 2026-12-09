@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 原生 Windows MXC 沙箱（sandbox）
 
 此软件包（crate）通过当前的 Codex 可执行文件，将命令直接路由到 Microsoft 的公开 MXC V1 SDK，并继承标准输入输出（stdio）。它要求 Windows 进程安全环境（process security environment，PSEC）正常可用。它绝不会调用 MXC 的 AppContainer 分发器、编辑主机访问控制列表（ACL）、创建沙箱用户、运行初始化设置或请求权限提升。现有的 Codex Windows 沙箱仍作为独立的后端（backend）存在。

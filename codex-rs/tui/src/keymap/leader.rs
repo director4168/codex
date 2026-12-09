@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Resolves and validates the shared shortcut prefix without assigning action bindings.
 //! The default yields to explicit shortcuts; active consumers determine whether a menu opens.
 

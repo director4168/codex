@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Return-to-latest affordance in the owned transcript's existing composer gap.
 //! The control is hidden whenever the current final transcript row is visible.
 //! Rendering owns the hit rectangle; hidden controls never intercept pointer input.

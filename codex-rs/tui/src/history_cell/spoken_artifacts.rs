@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Workspace-confined OSC 8 file links for spoken assistant transcript cells.
 
 use crate::terminal_hyperlinks::HyperlinkLine;

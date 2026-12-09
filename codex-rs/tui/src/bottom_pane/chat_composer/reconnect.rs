@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Restricted editing retains drafts and limits slash dispatch to local commands.
 //! A reconnect can replace the composer. Preserve the slash selection with the draft.
 //! Unavailable threads also allow recovery and other local commands.

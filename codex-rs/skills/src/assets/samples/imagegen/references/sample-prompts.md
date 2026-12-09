@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 示例提示词（Sample prompts）（复制/粘贴）
 
 这些提示词方案适用于该技能（skill）的两种顶层模式：

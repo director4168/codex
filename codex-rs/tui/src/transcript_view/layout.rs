@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Width-specific layouts for the visible transcript and nearby history.
 //!
 //! Mutable cells refresh each frame, then share that frame's layout across measurement and paint.

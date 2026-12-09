@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Link and divider hover own the mouse shape only while Codex captures pointer input.
 //! Remember motion across repaints, but discard coordinates across focus and geometry changes.
 //! Cleanup is independent of Tui so panic, suspend, and editor handoffs also restore the shape.

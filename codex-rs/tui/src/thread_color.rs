@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Stateless thread identity colors drawn from the active syntax theme.
 //!
 //! Only the theme palette is cached. Assignments depend on the full thread ID,

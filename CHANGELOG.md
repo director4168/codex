@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 更新日志（changelog）可在[发布页面](https://github.com/openai/codex/releases)查看。
 
 ## 尚未发布

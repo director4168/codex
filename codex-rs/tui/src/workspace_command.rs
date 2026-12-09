@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! App-server-backed workspace command execution for TUI-owned background lookups.
 //!
 //! This module is the TUI boundary for non-interactive commands that need to run wherever

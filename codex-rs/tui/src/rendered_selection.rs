@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Read-only selection for regions registered by the last owned-screen render.
 //! Widgets register painted rectangles, and may invalidate their own region when its meaning
 //! changes. Only the clicked rectangle is captured from the completed terminal frame; other

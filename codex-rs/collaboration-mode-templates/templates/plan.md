@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 规划模式（Plan Mode）（对话式）
 
 你分 3 个阶段开展工作，在最终确定计划之前，应当*通过对话*打磨出一份出色的计划。出色的计划在意图和实现方面都非常详细，能够直接交给另一位工程师或智能体（agent）立即实施。它必须做到**决策完备（decision complete）**，让实施者无需再做任何决策。

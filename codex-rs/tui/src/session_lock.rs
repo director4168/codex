@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Observe the local session lock for one explicit realtime call, including its transport retries.
 //!
 //! Setup takes an initial snapshot before audio starts. Dropping the returned future unregisters

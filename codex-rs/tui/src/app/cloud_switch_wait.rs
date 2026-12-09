@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Keeps the composer editable while a Cloud backend switch owns navigation.
 //!
 //! Handles editing and redraws. The original handoff owns

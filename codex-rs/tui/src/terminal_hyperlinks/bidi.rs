@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Visual order for message prose on terminals that leave ordering to the application. Resolve direction on
 //! the logical paragraph, then permute graphemes only after wrapping. The terminal
 //! still supplies glyph shaping. Never use the visual line as a copy or reflow source.

@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # `codex-config` 加载器（loader）
 
 本模块是**加载和描述 Codex 配置层（configuration layers）**（用户配置、命令行界面（CLI）/会话覆盖项（overrides）、云端托管配置、托管配置以及移动设备管理（MDM）托管的偏好设置）的权威入口，并用于生成：

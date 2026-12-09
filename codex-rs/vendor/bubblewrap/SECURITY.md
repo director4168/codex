@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 ## bubblewrap 项目的安全与信息披露政策（Security and Disclosure Information Policy）
 
 bubblewrap 项目遵循 Containers 项目的[安全与信息披露政策](https://github.com/containers/common/blob/HEAD/SECURITY.md)。

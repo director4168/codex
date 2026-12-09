@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 ## 参与贡献
 
 我们欢迎社区通过 [openai/codex 问题跟踪器（issue tracker）](https://github.com/openai/codex/issues)参与贡献。缺陷（bug）报告、根因分析（root-cause analysis）和功能请求（feature request）有助于我们了解哪些需求最重要，并改进 Codex。

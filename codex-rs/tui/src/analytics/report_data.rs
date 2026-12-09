@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Projects endpoint-specific backend models into inputs for display normalization.
 //! This representation is never used to deserialize HTTP responses.
 //! Optional fields select the inputs used by each report; missing backend values stay missing.

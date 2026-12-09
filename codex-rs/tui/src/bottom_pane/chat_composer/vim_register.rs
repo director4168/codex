@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Composer payloads for the textarea's single-entry register. Copy captures original targets;
 //! paste allocates fresh element identities and placeholder labels, without re-resolving targets.
 //! Captured Ctrl-Y actions retain their original register generation through dot-repeat and undo.

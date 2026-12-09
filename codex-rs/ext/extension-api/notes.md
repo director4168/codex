@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 一切都采用良好的贡献者（contributor）设计，我们需要哪些贡献者？
 
 | 领域                        | 贡献者                                                        |

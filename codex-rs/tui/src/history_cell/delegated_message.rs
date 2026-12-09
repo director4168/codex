@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Render incoming thread messages with literal attribution and a Markdown body.
 
 use super::messages::normalize_whitespace_only_hyperlink_lines;

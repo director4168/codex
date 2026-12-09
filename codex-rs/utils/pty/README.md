@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # codex-utils-pty
 
 用于在伪终端（PTY，pseudo terminal）或常规管道（pipes）中启动交互式进程（interactive processes）的轻量级辅助工具。公共应用程序编程接口（API）保持精简，并在两种后端（backends）上提供一致的接口，使调用方可以根据需要切换（例如，启用或禁用终端（TTY））。

@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Translate known server diagnostics only at the TUI presentation boundary.
 //! Callers retain original messages as warning identities. Variable values and unknown
 //! diagnostics remain intact, including provider errors appended to known summaries.

@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! The draft thumbnail strip keeps only visible rasters between draws and places them
 //! in textarea reference order. Attachment numbering and submission order are independent.
 

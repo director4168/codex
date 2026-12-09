@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Content preferences shared by streaming and completed Markdown renderers.
 //!
 //! Seed before startup previews, then refresh when resolved session settings become active.

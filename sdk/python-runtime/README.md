@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 用于 Python SDK 的 Codex CLI 运行时（Runtime）
 
 供已发布的 `openai-codex` 使用的平台专用运行时包。

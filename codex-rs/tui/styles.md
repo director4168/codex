@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 标题（Headers）、主要文本（Primary text）和次要文本（Secondary text）
 
 - **标题：** 使用 `bold`。对于具有不同标题层级的 Markdown，保留 `#` 符号。

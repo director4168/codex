@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Compose the owned transcript above the composer and route their selection gestures.
 //! A docked side conversation paints the captured neighbor before the centered dialog.
 //! Painting records the screen regions used by selection and pointer input.

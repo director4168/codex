@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Resolve informative foregrounds against their actual background before palette reduction.
 //! Missing background samples preserve the requested palette color; unknown color capabilities
 //! and user-defined ANSI palettes retain the terminal's default foreground.

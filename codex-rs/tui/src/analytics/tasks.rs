@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Consumer task queries preserve missing amounts and require complete descendant groups.
 use super::client::Live;
 use codex_app_server_client::AppServerRequestHandle;

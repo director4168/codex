@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! One-shot celebration animations shown inside the composer band when the
 //! active reasoning effort changes to Max or Ultra, plus the persistent
 //! prompt accent that remains while one of those tiers is active.

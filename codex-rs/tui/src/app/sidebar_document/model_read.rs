@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Bounded, sandboxed reads for model-requested previews on the embedded backend.
 
 use crate::app_server_session::fs::AppServerFileSystem;

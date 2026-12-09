@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Recognize math before Markdown consumes TeX escapes, retaining exact source offsets.
 //!
 //! Only the rendering copy is masked. Unsupported expressions are restored verbatim; code,

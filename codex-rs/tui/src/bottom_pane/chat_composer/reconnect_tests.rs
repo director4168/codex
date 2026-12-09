@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Offline edits retain the same attachment bookkeeping as ordinary text edits.
 
 use super::super::tests::new_test_composer;

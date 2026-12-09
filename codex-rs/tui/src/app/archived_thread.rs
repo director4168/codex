@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Archive notifications freeze cached threads; external unarchive resumes the displayed thread.
 //! Archive metadata is separate from attachment; archived channels only replay cached events.
 

@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Prompt browsing pages past a partial answer without losing its selection or exit origin.
 
 use super::pagination_completion_tests::completed_history_app;

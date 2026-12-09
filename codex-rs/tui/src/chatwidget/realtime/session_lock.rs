@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Owns one desktop observer across a call's startup retry and widget parking.
 //! Activation aborts local media before the TUI handles the wakeup; only current state may stop a call.
 

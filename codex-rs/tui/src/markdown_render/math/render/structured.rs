@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Small, bounded layouts for aligned equations, parenthesized matrices, and optimization notation.
 //! Cell parsing shares the parent parser's depth budget and preserves nested groups.
 //! Surrounding math aligns to the first row of an aligned block and the middle of a matrix.

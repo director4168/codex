@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 终端用户界面（TUI）底部面板（状态机（state machines））
 
 修改此文件夹中的粘贴突发（paste-burst）或聊天编辑器（chat-composer）状态机时，请同步更新文档：

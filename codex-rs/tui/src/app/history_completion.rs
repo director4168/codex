@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Split older items at turn boundaries so each terminal row is rendered on its owning page.
 //! Item IDs are unique only within their turn.
 

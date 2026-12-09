@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Archived-session recovery with shared picker rows and scoped terminal ownership.
 
 use crate::bottom_pane::picker_option_list;

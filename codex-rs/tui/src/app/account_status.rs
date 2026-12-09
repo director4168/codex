@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Refreshes identity details omitted by account-update notifications without blocking terminal input.
 //! Results carry a request ID so account changes and reconnects reject obsolete identities.
 

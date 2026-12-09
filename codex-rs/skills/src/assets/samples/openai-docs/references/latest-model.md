@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 最新模型备用参考（fallback）
 
 这是一份精简的、非权威性的备用参考，不可作为当前可用性、价格、别名或默认值的依据。请先搜索并获取 `https://developers.openai.com/api/docs/guides/latest-model` 上的最新官方模型指南，以及相关的官方模型页面。如果此快照与获取的官方文档存在出入，以官方文档为准。如使用此备用参考，须予以披露。

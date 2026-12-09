@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Random foreground-turn tips with separate working and completion frequency rules.
 //! A FIFO completion event anchors the tip after queued history; replay never creates tips.
 

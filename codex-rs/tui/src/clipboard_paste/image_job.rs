@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! One session-owned image reader survives chat switches, so an uninterruptible
 //! native read cannot start a backlog. The draft owns cancellation and the file
 //! to unlink, including while the worker still has it open for writing.

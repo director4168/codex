@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 沙箱完整性（Sandbox integrity）：范围与审查约定
 
 运行时完整性检查（runtime integrity checks）已在共享运行器（runner）入口点暂停。命令执行期间，不得

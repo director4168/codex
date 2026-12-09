@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # SSH 门户（portal）传输（transport）
 
 将 `codex tcp-tunnel --environment-id ENV` 用作 OpenSSH 的 `ProxyCommand`。辅助程序（helper）优先使用 QUIC/HTTP/3，在 250 ms 后启动 TLS/HTTP/2，并选择首个通过身份验证且被已验证网关（gateway）接受的 CONNECT。传输、凭据（credential）获取和准入（admission）共用一个十秒的连接建立时限。SSH 字节绝不会跨传输重放。

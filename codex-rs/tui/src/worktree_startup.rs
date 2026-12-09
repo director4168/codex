@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Resolves and allocates the destination before telemetry and login policy are initialized.
 //! Source distrust is never upgraded; ownership is bound before exposing the new thread.
 //! Failed startup retains the checkout and reports manual recovery until ownership is bound.

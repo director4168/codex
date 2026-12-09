@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # codex-rs 中的 Bazel
 
 本仓库使用 Bazel 构建 `codex-rs` 下的 Rust 工作区（workspace）。

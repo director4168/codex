@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Atomic ranges in the single-entry register. The composer resolves copied element IDs into
 //! rich payloads and attaches them to fresh IDs after each paste, before pruning deleted elements.
 

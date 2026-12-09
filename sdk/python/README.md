@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # OpenAI Codex Python 软件开发工具包（SDK）
 
 构建 Python 应用程序，启动 Codex 会话线程（thread）、执行轮次（turn）、流式传输进度，

@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Bounded, disposable previews of unterminated prose. Preview lines never enter scrollback;
 //! newline commitment and finalization render the original source independently. Math previews
 //! show wrapped source until closure, without interpreting TeX punctuation as Markdown.

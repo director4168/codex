@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 继续推进当前活动线程（active thread）的目标。
 
 将当前 goal_objective 上下文作为要执行的任务。如果目标缺失或被截断，请使用 get_goal 获取完整目标。

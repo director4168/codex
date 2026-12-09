@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Manual working tree diffs use the invoking session's Git runner. Selecting the tab is
 //! synchronous with the request, so a background completion only replaces its reader content.
 

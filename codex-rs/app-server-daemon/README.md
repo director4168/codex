@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # codex-app-server-daemon
 
 > `codex-app-server-daemon` 目前处于实验阶段，在远程管理（remote management）流程仍在开发期间，

@@ -4,3 +4,36 @@ Copyright 2025 OpenAI
 This project includes code derived from [Ratatui](https://github.com/ratatui/ratatui), licensed under the MIT license.
 Copyright (c) 2016-2022 Florian Dehau
 Copyright (c) 2023-2025 The Ratatui Developers
+
+Codex CLI Chinese distribution / Codex CLI 简体中文修改声明
+Modified by / 汉化及修改者: director_Carter
+Contact / 联系邮箱: director4168@163.com
+Modification record date / 修改记录日期: 2026-12-08
+Distribution revision / 交付修订: zh-CN r5 release (Linux x86_64 and ARM64)
+
+This is a modified distribution of OpenAI Codex. It is not an official OpenAI
+release and does not imply endorsement by OpenAI or the upstream contributors.
+The original copyright, attribution, and license notices above are retained.
+Codex and the modifications are distributed under Apache License 2.0; see
+LICENSE. Third-party components retain their respective licenses and notices.
+
+Modification summary / 修改摘要:
+- Localized the terminal UI: welcome screen, command menus, model/reasoning
+  descriptions, approvals, settings, status displays, and known diagnostics.
+- Localized standalone CLI --help, -h and -help output; preserved command names,
+  configuration keys, protocol identifiers, model IDs, URLs and paths.
+- Added the director_Carter welcome attribution and contact address.
+- Fixed the dynamic /fast description and known startup/runtime/deprecation
+  warnings; preserved unknown server/third-party text and warning identities.
+- Updated localization tests and snapshots. The source distribution also
+  retains Chinese documentation already present in this checkout.
+- Added per-file modification notices, a modification inventory, license
+  material, and optimized release packaging for Linux x86_64 and ARM64.
+- Expanded README with the Chinese distribution's scope and installation;
+  named the distribution Codex CLI while retaining upstream build target names.
+
+Runtime localization is scoped to the TUI; arbitrary model output and remote
+or third-party content are not automatically translated. Release packaging
+uses optimization level 3, Thin LTO, four codegen units, no debug information,
+and stripped symbols. See MODIFICATIONS.md and MODIFIED-FILES.txt for details.
+These additions are attribution records and do not change the license terms.

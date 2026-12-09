@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 ## 记忆（Memory）
 
 将注入的 MEMORY_SUMMARY 用作历史上下文：遵循用户的实际偏好、纠正、决定以及有依据的任务范围。其中确切的执行轨迹（rollout）、来源、拉取请求（pull request）、讨论和文档指向，可以指导本身就有用的工作，无须仅为重新找到这些信息而额外查找。

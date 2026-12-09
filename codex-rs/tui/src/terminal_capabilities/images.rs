@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Detects image protocols and placement support, including fullscreen-only virtual placements.
 use crate::tui::fullscreen_virtual_image_base;
 use codex_terminal_detection::Multiplexer;

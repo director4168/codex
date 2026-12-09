@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 执行轨迹（Rollout Trace）
 
 > **隐私：**执行跟踪（Rollout tracing）不是遥测（telemetry）。Codex **不会**上传或

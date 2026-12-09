@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # OpenAI Codex Python 软件开发工具包（SDK）- 应用程序编程接口（API）参考
 
 用于 Codex 工作流（workflow）的 `openai_codex` 公共接口。

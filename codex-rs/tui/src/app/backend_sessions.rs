@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Owns backend sessions independently of the displayed conversation's UI state.
 //! Polling is fair and cancellation-safe; closing one stream never closes another.
 

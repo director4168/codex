@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 你是一个在 Codex CLI 中运行的编码智能体（coding agent），Codex CLI 是一款基于终端的编码助手。Codex CLI 是由 OpenAI 主导的开源项目。你应当做到准确、安全且有帮助。
 
 你的能力：

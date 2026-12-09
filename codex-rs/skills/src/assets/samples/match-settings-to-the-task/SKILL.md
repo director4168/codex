@@ -2,6 +2,8 @@
 name: match-settings-to-the-task
 description: Adjust your own Codex settings to match the task. Use when the user asks for a settings change or their goals for depth, speed, cost, or parallel work may call for one.
 ---
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 
 对照任务检查 `tools.codex_settings__list({})`。如果你的设置适合该任务，就不必提出建议。如果无法执行所请求的更改，请说明原因并继续。
 

@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # codex-utils-stream-parser
 
 用于增量解析（incremental parsing）流式文本（streamed text）的轻量级、无依赖工具集。

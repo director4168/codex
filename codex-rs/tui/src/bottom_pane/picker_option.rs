@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Shared numbered rows for standalone pickers that retain their own keyboard policy.
 //!
 //! Use the same measurement and rendering as selection menus without granting actions here.

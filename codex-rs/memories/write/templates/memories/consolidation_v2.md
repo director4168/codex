@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 将提供的执行摘要（rollout summaries）整合到 `memory_summary.md` 中，使另一个智能体（agent）能够了解用户、找到相关的既往工作，并正确地继续处理任务。
 
 `memory_summary.md` 将在同一用户每次新会话开始时注入。因此，从过去任务中推断出的过于宽泛或僵化的规则，可能会误导未来的智能体，并对新工作施加不必要的限制。

@@ -4,6 +4,8 @@ description: Create or update a Codex skill with appropriately scoped instructio
 metadata:
   short-description: Create or update a skill
 ---
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 
 # 技能（Skill）创建器
 

@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Visible report controls and update times. Mouse targets and keyboard shortcuts invoke the same semantic actions.
 //! Their reserved rows depend only on terminal width, so loading never shifts the report body.
 

@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 提权请求（Escalation Requests）
 
 如果命令获得用户批准，或匹配允许其不受限制运行的现有规则，则会在沙箱（sandbox）外运行。命令字符串会在 shell 控制运算符处拆分为独立的命令片段，包括但不限于：

@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 生成一个名为 AGENTS.md 的文件，作为此仓库（repository）的贡献者指南（contributor guide）。
 编写前，请检查当前工作目录中是否已存在 AGENTS.md。如果存在，请勿覆盖或修改该文件。
 你的目标是编写一份清晰、简洁、结构合理的文档，为各节提供描述性标题和可操作的说明。

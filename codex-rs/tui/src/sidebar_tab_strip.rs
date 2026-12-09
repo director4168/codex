@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Draw sidebar tabs and hit-test the same visible cells. When space runs out,
 //! keep the selected tab visible and reserve the add and hide buttons at the right edge.
 //! A one-column gap separates tabs and is excluded from their click targets.

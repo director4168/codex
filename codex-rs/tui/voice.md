@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 桌面锁定时的语音行为
 
 文本用户界面（TUI）检测到操作系统（OS）会话已锁定时，会结束语音通话，即使通话正在连接或重试也不例外。屏幕保护程序运行期间，语音通话会保持开启，直到操作系统报告会话已锁定。解锁后，运行 `/voice` 即可开始新的通话。

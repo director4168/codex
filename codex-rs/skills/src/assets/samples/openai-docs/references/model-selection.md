@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 模型选择（Model selection）
 
 当用户需要模型推荐、比较，以及最新、当前或默认模型的选择，而非请求迁移（migration）或提示词编写（prompting）指导时，使用此路由（route）。

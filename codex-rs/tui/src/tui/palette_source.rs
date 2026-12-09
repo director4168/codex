@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Refresh colors on theme changes and focus regain through the broker's sole reader. On supported
 //! terminals, a mode status reply ends the preceding batch of OSC color replies.
 //! The subscription belongs to the broker across internal screen transitions.

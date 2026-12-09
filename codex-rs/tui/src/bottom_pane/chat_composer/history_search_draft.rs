@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Read and update the saved composer draft while history search owns the visible preview.
 //! Background edits are restored on cancellation and discarded when a history match is accepted.
 //! The unchanged fallback preview is copied only before the first background edit.

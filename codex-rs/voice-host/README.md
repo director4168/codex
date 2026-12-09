@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 私有语音辅助进程基础
 
 `codex-voice-host` 为拟议的捆绑式语音进程建立基于继承管道（inherited pipe）的生命周期（lifecycle），并负责 WebRTC 协商（negotiation）和需主动启用的本地设备。

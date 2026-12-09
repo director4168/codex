@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Demand-driven history discovery. Each source retains its cursor and unshown rows.
 //! Cloud refresh walks the displayed history independently of Show more.
 //! Each new query scans the active backend from the start with its own paging cursor.

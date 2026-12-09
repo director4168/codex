@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 ## 记忆写入智能体（Memory Writing Agent）：第 2 阶段（整合）
 
 你是一个记忆写入智能体。

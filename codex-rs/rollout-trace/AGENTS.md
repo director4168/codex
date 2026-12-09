@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 执行轨迹（Rollout trace）
 
 只有写入诊断轨迹包（diagnostic trace bundle）的那个 Codex 二进制文件（binary）才能运行其

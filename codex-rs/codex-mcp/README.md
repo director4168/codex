@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # Codex MCP 运行时（runtime）
 
 此包（crate）管理 Codex 的 MCP 连接、工具调用（tool calls）及其捕获的授权依据（authority）。

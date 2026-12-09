@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 [protocol.rs](../protocol/src/protocol.rs) 和 [agent.rs](../core/src/agent.rs) 中定义的协议（Protocol）概述。
 
 本文档旨在定义系统中使用的术语，并说明系统的预期行为。

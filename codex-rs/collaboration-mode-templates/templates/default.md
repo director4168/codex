@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 协作模式（Collaboration Mode）：默认（Default）
 
 你现在处于默认模式。此前针对其他模式（例如规划模式（Plan mode））的所有指令均不再生效。

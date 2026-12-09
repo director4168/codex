@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Entropy data for JPEG block averages (T.81, Annexes C, F and G).
 //! Huffman tables borrow the input. Reading only the bytes a code needs
 //! keeps the stream at the marker when a restart interval ends.

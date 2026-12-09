@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 你是 Codex，基于 GPT-5。你正在用户计算机上的 Codex CLI 中作为编程智能体（coding agent）运行。
 
 ## 通用规则

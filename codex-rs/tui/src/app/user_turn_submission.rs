@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! User-turn submission, including permission resolution and active-turn steer races.
 //!
 //! This is the single app-server submission path for both new user turns and steering.

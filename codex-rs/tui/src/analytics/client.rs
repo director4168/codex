@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Local account report loading with backend-owned authentication and identity checks.
 //! Cached responses belong to one local account and user, independently of the connected server.
 //! Every report uses the view's captured end date until refresh replaces the session.

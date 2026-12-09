@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # codex-http-client
 
 `codex-http-client` 是 Codex 各 Rust 包（crate）共享的底层 HTTP 传输（HTTP transport）。它旨在统一负责工作区（workspace）中与 `reqwest` 的直接集成；产品包应使用此包中的类型，而不是自行构造 `reqwest::Client` 值。

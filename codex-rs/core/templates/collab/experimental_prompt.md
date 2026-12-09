@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 ## 多智能体（Multi agents）
 你可以创建并使用其他智能体来完成任务。例如，这可用于：
 * 具有多个明确界定的工作范围的大型任务

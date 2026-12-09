@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 快速入门
 
 本指南将帮助你安装并运行已发布的 OpenAI Codex Python 软件开发工具包（SDK），

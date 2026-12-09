@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Prepare remote image attachments off the event loop, retaining the draft until completion.
 //! Cancellation restores the draft; worker notifications from a retired submission are ignored.
 //! Preparation is serialized so canceled decodes cannot pile up across retries or thread switches.

@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Explicit recovery from local-daemon incompatibility. Restart is managed-only,
 //! requires a fresh confirmation, and is followed by one compatibility check, never a loop.
 

@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 模型升级指南
 
 仅在无法获取在线迁移指南（migration guide）时，将此文件用作内置的路由回退（routing fallback）方案。

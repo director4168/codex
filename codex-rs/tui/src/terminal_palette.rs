@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 use crate::color::perceptual_distance;
 pub use crate::terminal_capabilities::StdoutColorLevel;
 pub use crate::terminal_capabilities::stdout_color_level;

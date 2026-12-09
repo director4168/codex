@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 审查此拉取请求（PR），并以 Markdown 格式给出非常简洁的最终回复。
 
 应包含变更摘要（1–2 句话），必要时附上几个要点。

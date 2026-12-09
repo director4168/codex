@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Keep a held activation key from triggering another action.
 //!
 //! Terminals with enhanced keyboard reporting distinguish a held `Repeat` from a fresh `Press`.

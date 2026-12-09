@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 受管人工命令检查点（Managed human command checkpoints）
 
 带有 `decision = "prompt-user"` 的受管 `requirements.toml` 前缀规则（prefix rules）已在

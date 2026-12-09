@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Retains overview membership for this TUI, independently of server subscriptions.
 //! Each backend owns its initialization and discovery cursor. A bounded recent seed runs
 //! at startup, after reconnect, and after event lag. Reopening also checks the

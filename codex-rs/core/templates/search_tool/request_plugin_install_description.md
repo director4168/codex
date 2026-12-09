@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 请求安装插件（plugin）/连接器（connector）
 
 仅使用此工具请求用户安装下方列表中的一个已知插件或连接器。该列表包含当前尚未安装的已知候选项。

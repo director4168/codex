@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 模型迁移与提示设计
 
 对于模型升级、迁移规划、模型专属提示设计（prompting），或最新／当前／默认提示设计指导，请使用此流程。首先在当前 OpenAI 官方文档中搜索用户请求的确切主题和模型，然后使用可用的文档访问能力或官方域名网页访问能力，打开或获取相关官方页面。在完成上述官方搜索并实际获取页面之前，不要运行解析器（resolver）、打开随附参考资料，也不要依赖指南 URL。

@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! A shortcut guide built from runtime bindings. It opens as a grouped action list.
 //! The optional tenkeyless keyboard highlights a modifier layer with action callouts.
 //! Keys outside the diagram remain available in the list. If the keyboard cannot

@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! One session-lived worker owns blocking clipboard operations and native leases.
 //! Setup has a five-second budget, but abandoning it cannot interrupt an OS call.
 //! There is no general backlog: the worker stays busy until that call returns. Only the

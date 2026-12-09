@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! One-eighth-scale fallback for JPEGs above the pixel budget.
 //! Each DC coefficient gives the average of an 8×8 block (T.81 F.2).
 //! Keep only these coefficients, including progressive refinements,

@@ -1,1 +1,3 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 文件系统沙箱隔离（Filesystem sandboxing）定义了哪些文件可以读取或写入。`sandbox_mode` 为 `workspace-write`：沙箱（sandbox）允许读取文件，以及编辑 `cwd` 和 `writable_roots` 中的文件。编辑其他目录中的文件需要批准。网络访问（Network access）为 {{ network_access }}。

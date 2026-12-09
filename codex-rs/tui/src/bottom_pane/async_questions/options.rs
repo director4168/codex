@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Scroll choices by visual line without changing the answer; only rendered content authorizes it.
 
 use ratatui::buffer::Buffer;

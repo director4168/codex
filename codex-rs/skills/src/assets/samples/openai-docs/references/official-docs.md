@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 官方文档、应用程序编程接口（API）参考和 ChatGPT Work
 
 将此路由用于 OpenAI 产品或 API 文档、示例、引用、ChatGPT Work、学习内容、Chat/Work/Codex 混合比较，以及范围明确的 Codex 产品文档。遵循根技能（root skill）规定的官方来源顺序和凭据边界（credential boundary）。

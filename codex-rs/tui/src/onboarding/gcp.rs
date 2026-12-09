@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Google Cloud setup collects provider settings and delegates validation and persistence to
 //! app-server. Setup stays in progress until the server finishes writing the configuration.
 

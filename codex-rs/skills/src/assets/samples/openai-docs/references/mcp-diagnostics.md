@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 本地文档 MCP 配置与诊断
 
 仅当用户明确要求在受支持的**本地 Codex 客户端（local Codex client）**中配置官方 OpenAI 文档 MCP 服务器（MCP server）或排查其问题时，才使用此流程。在普通文档请求中，缺少文档工具并不意味着用户请求进行配置：应使用根技能（root skill）的官方域名网页回退方案（web fallback）回答，不要进行安装、沙箱权限提升（sandbox escalation）、配置更改或重启。

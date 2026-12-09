@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # @openai/codex-responses-api-proxy
 
 <p align="center">使用 <code>npm i -g @openai/codex-responses-api-proxy</code> 安装 <code>codex-responses-api-proxy</code></p>

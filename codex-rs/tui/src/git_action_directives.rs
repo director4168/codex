@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Codex App directives embedded in assistant markdown.
 //!
 //! Preserve whitespace on unchanged lines: Markdown hard breaks and code can depend on it.

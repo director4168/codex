@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 原生硬件测试（Native hardware test）
 
 `tests/hardware.rs` 使用真实的持久化安全隔区（Secure Enclave）密钥测试 macOS 提供程序（provider）：创建并重新加载密钥、验证签名、取消认证请求，以及使用同一密钥为新的质询（challenge）签名。默认情况下会跳过此测试。

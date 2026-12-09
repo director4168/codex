@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # Codex 网络审批（network approvals）/ 沙盒（sandbox）说明
 
 本文件仅适用于回退命令行界面（fallback CLI）模式。请在用户明确要求使用 `scripts/image_gen.py` / CLI / 应用程序编程接口（API）/ 模型控制选项时阅读，或在用户明确确认透明输出请求应使用 `gpt-image-1.5` 真透明回退路径后阅读。

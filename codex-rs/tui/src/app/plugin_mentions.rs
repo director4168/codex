@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Plugin mention capability enrichment for the TUI.
 //!
 //! Mention inventory comes from app-server `plugin/installed` so loading

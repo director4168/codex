@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Creates empty sessions from the command center without interrupting other agents.
 //! Worktrees start at the repository default branch and bind only the new session.
 

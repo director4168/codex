@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 配置 JSON 模式（JSON Schema）
 
 我们根据 `ConfigToml` 类型为 `~/.codex/config.toml` 生成 JSON 模式，

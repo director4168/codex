@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Block ordinary input after a misalignment failure. Live findings can be reviewed and
 //! explicitly acknowledged; review identity prevents stale UI actions from authorizing a turn.
 

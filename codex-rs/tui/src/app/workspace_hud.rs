@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Present pending shortcuts with workspace-specific labels when pane controls are active.
 //! Dispatch stays with the originating control, including before the reveal delay elapses.
 

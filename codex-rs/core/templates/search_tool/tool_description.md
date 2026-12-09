@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 应用（Apps）（连接器（Connectors））工具发现（tool discovery）
 
 使用 BM25 搜索应用/连接器的工具元数据（tool metadata），并提供匹配的工具，供下一次模型调用（model call）使用。

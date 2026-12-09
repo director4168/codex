@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Empty-state decoration integration uses the actual owned-screen draw path.
 //! Startup content opts in; other history dismisses the logo independently of viewport space.
 

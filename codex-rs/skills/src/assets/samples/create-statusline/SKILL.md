@@ -2,6 +2,8 @@
 name: create-statusline
 description: Build and enable a custom MCP statusline for the Codex CLI. Use when someone wants a provider that displays information in the terminal footer.
 ---
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 
 帮助用户选择要显示的内容。如果现有的标准输入输出（stdio）MCP 服务器已掌握所需数据，并且已进行全局配置或由已安装的插件提供，则复用该服务器。对于新的提供程序（provider），复制 [Python 入门模板](assets/statusline.py) 并编辑 `render`。本技能随附的 [TypeScript 参考文档](references/statusline.d.ts) 描述了快照（snapshot）和用户界面树（UI tree）。如果这些文件与工作区不在同一台机器上，请使用下述协议在工作区中编写提供程序。
 

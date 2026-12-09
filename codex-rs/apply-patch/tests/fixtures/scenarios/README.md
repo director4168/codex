@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 概述
 此目录收集了针对 apply-patch 规范的端到端测试（end-to-end tests），旨在方便移植到其他语言或平台。
 

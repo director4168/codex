@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Startup warnings, model migration prompts, and bootstrap prompt helpers.
 //!
 //! These helpers run before or during `App::run` bootstrap. They translate configuration and model

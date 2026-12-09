@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Restores the active reasoning stream without treating its snapshot as a completed item.
 //!
 //! Buffered turn events must replay before the active item is restored. Its first retained

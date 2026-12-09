@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 动图（GIF）使用指南：
 - 仅使用 imagegen 生成包含 2–16 帧（frame）的简单动图。对于更复杂的动画或超过 16 帧的动画，请改用其他工具。
 - 设置 `gif` 以请求输出动图。使用 `{}` 采用默认值（9 帧，每帧 200 毫秒），或设置 `frame_count` 和 `frame_duration_ms`。

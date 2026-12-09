@@ -1,3 +1,5 @@
+<!-- Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained. -->
+
 # 升级到 GPT-6 模型系列
 
 当用户要求将现有的 OpenAI API 集成、代码仓库（repository）、提示词栈（prompt stack）、智能体（agent）、模型路由器（model router）或模型选择器（model picker）迁移到 GPT-6 Astra、GPT-6.1 Sol、GPT-6 Sol 或 GPT-6 Luna 时，请在验证目标模型的可用性后使用本指南。

@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Inventory files and links for the owning conversation without moving its history cursor.
 
 use super::thread_events::ThreadBufferedEvent;

@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Locally remembers separate bounded windows of confirmed mentions and slash commands.
 //!
 //! The active composer updates its window immediately and carries it across compatible widget

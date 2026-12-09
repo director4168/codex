@@ -1,3 +1,4 @@
+// Modification notice (2026-12-08): director_Carter <director4168@163.com>; Chinese TUI distribution, localization and/or attribution updates. See NOTICE and MODIFICATIONS.md. Original notices are retained.
 //! Retain one startup draft in memory until the intended session accepts the handoff.
 //!
 //! Recovery belongs to the startup task, never a process-global file, log, or session. After a
